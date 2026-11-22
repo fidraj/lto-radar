@@ -1,5 +1,5 @@
 {
-  "researched": "2026-11-21",
+  "researched": "2026-11-22",
   "items": [
     {
       "chain": "McDonald's",
@@ -747,7 +747,7 @@
       "status": "active",
       "source": "https://www.businesswire.com/news/home/20260601211848/en/SONIC-Debuts-the-$7-Big-Deal-Meal-Bringing-More-of-What-Guests-Want-for-Less",
       "image": "sonic-7-big-deal-meal.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Arby's",
@@ -1041,7 +1041,7 @@
       "status": "active",
       "source": "https://themusicuniverse.com/megan-moroney-teams-with-raising-canes-for-exclusive-cloud-9-collectors-cups/",
       "image": "raising-cane-s-megan-moroney-cloud-9-souvenir-cup.jpg",
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Zaxby's",
@@ -1303,7 +1303,7 @@
       "status": "active",
       "source": "https://www.businesswire.com/news/home/20260601211848/en/SONIC-Debuts-the-$7-Big-Deal-Meal-Bringing-More-of-What-Guests-Want-for-Less",
       "image": "sonic-1-99-value-menu.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Sonic",
@@ -1315,7 +1315,7 @@
       "status": "active",
       "source": "https://www.businesswire.com/news/home/20260518500381/en/SONIC-Expands-Its-Refreshers-Platform-Adding-Frozen-Refreshers-Featuring-a-Brand-New-Watermelon-Peach-Flavor",
       "image": "sonic-frozen-refreshers-incl-new-watermelon-peach.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Dunkin'",
@@ -1396,7 +1396,7 @@
       "status": "active",
       "source": "https://stories.inspirebrands.com/arbys-new-buffalo-ranch-chicken-sandwich/",
       "image": "arby-s-buffalo-ranch-chicken-sandwich.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Wingstop",
@@ -1489,7 +1489,7 @@
       "status": "active",
       "source": "https://www.fastfoodpost.com/jack-in-the-box-adds-new-sweet-reaper-mozzarella-sticks-as-classic-version-returns/",
       "image": "jack-in-the-box-sweet-reaper-mozzarella-sticks.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Popeyes",
@@ -1902,7 +1902,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/01/arbys-introduces-new-meat-3-box-meal.html",
       "image": "arby-s-meat-3-box-meal.jpg",
-      "lastConfirmed": "2026-10-30"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Arby's",
@@ -1925,7 +1925,7 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/arby-s-steak-nuggets-return-to-the-menu-paired-with-potatoes-in-a-new-bowl",
       "image": "arby-s-steak-nuggets.jpg",
-      "lastConfirmed": "2026-10-30"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Jack in the Box",
@@ -1933,7 +1933,7 @@
       "description": "First nationwide QSR matcha beverage lineup.",
       "category": "drink",
       "startDate": "2026-02-19",
-      "endDate": null,
+      "endDate": "2026-04-05",
       "status": "active",
       "source": "https://investors.jackinthebox.com/news/news-details/2026/A-Matcha-Made-in-Heaven-Jack-in-the-Box-Launches-Matcha-Beverage-Lineup-Nationwide/default.aspx",
       "image": "jack-in-the-box-matcha-beverage-platform-matcha-iced-latte-oreo-matcha-shake.jpg",
@@ -1949,7 +1949,7 @@
       "status": "active",
       "source": "https://investors.jackinthebox.com/news/news-details/2026/Jack-in-the-Box-Serves-Up-New-Protein-Bowl-Flavors-and-2-for-6-Jack-Wraps-Including-the-Best-Rated-Wrap-in-Fast-Food/default.aspx",
       "image": "jack-in-the-box-protein-bowls-teriyaki-fajita-and-2-for-6-jack-wraps.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Jack in the Box",
@@ -2652,7 +2652,7 @@
       "image": null,
       "imageUrl": null,
       "imageSkip": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Arby's",
@@ -2665,7 +2665,7 @@
       "source": "https://www.nrn.com/quick-service/arby-s-steak-nuggets-return-to-the-menu-paired-with-potatoes-in-a-new-bowl",
       "image": "arby-s-steak-n-mac-bowl-steak-nuggets.jpg",
       "imageUrl": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Chipotle",
@@ -3130,7 +3130,7 @@
       "source": "https://ktla.com/food/jack-in-the-box-marks-75th-anniversary-with-yearlong-celebration-featuring-new-foods-giveaways/",
       "image": null,
       "imageUrl": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Dairy Queen",
@@ -3624,7 +3624,7 @@
       "image": "raising-cane-s-raising-cane-s-x-gigapet.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-11-04",
+      "lastConfirmed": "2026-11-22",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2025-11-19",
@@ -3995,7 +3995,7 @@
       "source": "https://www.tastingtable.com/2236477/arbys-steak-nuggets-return-potato-bowl-new-sauce/",
       "image": "arby-s-horsey-ranch-dipping-sauce.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-10-30"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Pizza Hut",
@@ -4299,7 +4299,7 @@
       "description": "Six-piece vintage-inspired 30th Birthday merch collection (T-shirts, sweatshirts, hats) reviving early Cane's logos and graphics, sold exclusively at RaisingCanesGear.com.",
       "category": "event",
       "startDate": "2026-08-25",
-      "endDate": "while supplies last",
+      "endDate": "2026-09-22",
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/raising-canes-celebrates-30-years-with-pop-up-museum-and-50-million-in-giving/",
       "image": null,
@@ -4830,7 +4830,7 @@
       "description": "Limited-edition 10-piece global merch collection inspired by 'It's the Great Pumpkin, Charlie Brown' (60th anniversary of the special): a 24oz cold cup, 14oz ceramic mug, 16oz stainless tumbler with Woodstock charm, Snoopy plush, bag charm, mini tote, enamel pin set and a two-per-customer Snoopy glass cold cup.",
       "category": "event",
       "startDate": "2026-09-15",
-      "endDate": "while supplies last",
+      "endDate": "2026-11-04",
       "status": "active",
       "source": "https://about.starbucks.com/stories/2026/starbucks-and-peanuts-celebrate-fall-with-a-global-merch-collection-inspired-by-the-great-pumpkin/",
       "image": null,
@@ -5414,7 +5414,7 @@
       "status": "active",
       "source": "https://www.restaurantdive.com/news/raising-canes-chicken-fingers-london-piccadilly-first-uk/759229/",
       "image": null,
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Raising Cane's",
@@ -5642,7 +5642,7 @@
       "description": "Four-piece Halloween merch drop at select US coffeehouses: Black Cat Mug ($19.95, pumpkin-shaped ceramic mug with a black cat peering over the lip), Cauldron Mug ($16.95, 14oz black ceramic), Black Cat stainless steel cold cup with glow-in-the-dark artwork ($29.95), and Black Cat Bearista plush bag charm ($14.95). Distinct from the Black Cat Frappuccino and Venti Black Night Cookie, which are the same press release's food/drink items but launch separately on Oct 22 (already tracked).",
       "category": "event",
       "startDate": "2026-09-15",
-      "endDate": "while supplies last",
+      "endDate": "2026-11-04",
       "status": "active",
       "source": "https://about.starbucks.com/stories/2026/black-cat-frappuccino-blended-beverage-arrives-at-starbucks-oct-22-plus-a-new-halloween-cookie-and-merchandise/",
       "image": null,
@@ -5922,7 +5922,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/01/arbys-introduces-new-meat-3-box-meal.html",
       "image": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Taco Bell",
@@ -5956,7 +5956,7 @@
       "status": "active",
       "source": "https://stories.inspirebrands.com/introducing-the-new-all-american-sonic-smasher-lineup-and-6-all-american-smasher-meal/",
       "image": "sonic-all-american-smasher-lineup-6-all-american-smasher-meal.jpg",
-      "lastConfirmed": "2026-11-11",
+      "lastConfirmed": "2026-11-22",
       "imageAuto": true
     },
     {
@@ -6227,7 +6227,7 @@
       "description": "Blended beverage swirling pumpkin spice flavors with a sweet mocha ribbon, topped with pumpkin spice cold foam and mocha drizzle; part of the Starbucks x Peanuts \"Great Pumpkin\" 60th-anniversary fall collection, surfaced via the app's Trending Beverages.",
       "category": "drink",
       "startDate": "2026-09-15",
-      "endDate": "while supplies last",
+      "endDate": "2026-11-04",
       "status": "active",
       "source": "https://about.starbucks.com/stories/2026/do-a-happy-dance-see-the-new-starbucks-peanuts-fall-collection-inspired-by-the-great-pumpkin-and-pumpkin-spice-latte/",
       "image": null,
@@ -6239,7 +6239,7 @@
       "description": "Blended vanilla bean and white mocha beverage topped with pumpkin spice cold foam and crunchy cookie crumbles; companion drink to the Charlie Brown Mocha Frappuccino in the same Peanuts \"Great Pumpkin\" 60th-anniversary collection.",
       "category": "drink",
       "startDate": "2026-09-15",
-      "endDate": "while supplies last",
+      "endDate": "2026-11-04",
       "status": "active",
       "source": "https://about.starbucks.com/stories/2026/do-a-happy-dance-see-the-new-starbucks-peanuts-fall-collection-inspired-by-the-great-pumpkin-and-pumpkin-spice-latte/",
       "image": null,
@@ -8496,6 +8496,17 @@
       "endDate": "2026-11-10",
       "status": "ended",
       "source": "https://www.fastcasual.com/news/chipotle-uses-zipline-to-drop-burritos-on-pga-tours-18th-hole/",
+      "image": null
+    },
+    {
+      "chain": "KFC",
+      "item": "$20 Friendsgiving Feast",
+      "description": "KFC Rewards-exclusive bundle: 4 pieces of dark-meat fried chicken, 12 nuggets, 2 large sides and 2 dipping sauces for $20 before tax/tip/fees. Ordered via the KFC app or kfc.com at participating locations; part of the broader Nov 2026 Finger Lickin' Fan Fest rewards push.",
+      "category": "food",
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-29",
+      "status": "active",
+      "source": "https://www.qsrmagazine.com/news/kfc-offers-20-friendsgiving-feast-for-rewards-members/",
       "image": null
     }
   ]

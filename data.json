@@ -11,7 +11,7 @@
       "status": "active",
       "source": "https://www.thestreet.com/restaurants/mcdonalds-launches-four-new-menu-items-chicken-caesar",
       "image": "mcdonald-s-caesar-snack-wrap.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "McDonald's",
@@ -23,7 +23,7 @@
       "status": "active",
       "source": "https://www.primetimer.com/news/mcdonald-s-introduces-four-new-limited-time-menu-items-across-the-u-s",
       "image": "mcdonald-s-bacon-caesar-mccrispy.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "McDonald's",
@@ -399,7 +399,7 @@
       "description": "Vanilla Frosty blended with spiced apple syrup and oat crumble topping; Wendy's fall 2026 seasonal Frosty dessert, available throughout fall for a limited time.",
       "category": "dessert",
       "startDate": "2026-08-03",
-      "endDate": "while supplies last",
+      "endDate": "2026-11-16",
       "status": "active",
       "source": "https://www.brandeating.com/2026/08/wendys-new-apple-crumble-frosty-fusion.html",
       "image": "wendy-s-apple-crumble-frosty-fusion.jpg",
@@ -2233,7 +2233,7 @@
       "status": "active",
       "source": "https://ir.dominos.com/news-releases/news-release-details/after-more-65-years-dominosr-launch-first-pizza-worthy-its-name",
       "image": "domino-s-the-domino-detroit-style-personal-pizza.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Dunkin'",
@@ -2893,7 +2893,7 @@
       "image": "mcdonald-s-mcvalue-under-3-menu-4-breakfast-meal-deal.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "McDonald's",
@@ -5433,7 +5433,7 @@
       "description": "Two medium 1-topping pizzas, 5 breadsticks and 10 cinnamon sticks for $21.99 (optional 2L Pepsi add-on), part of the football-season Gameday push launched alongside the Pepsi/Josh Allen \"Gameday Starts with the Hut\" campaign.",
       "category": "food",
       "startDate": "2026-08-25",
-      "endDate": null,
+      "endDate": "2026-11-15",
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/pizza-hut-teams-up-with-pepsi-and-josh-allen-to-remind-fans-gameday-starts-with-the-hut-302858823.html",
       "image": "pizza-hut-triple-treat-box-gameday-edition.jpg",
@@ -6099,7 +6099,7 @@
       "source": "https://newsroom.subway.com/2026-09-21-Subway-R-Launches-New-Feed-Your-SUBconscious-TM-Brand-Platform-Starring-Will-Arnett-as-Americas-Inner-Voice,1",
       "image": "subway-feed-your-subconscious-brand-platform-will-arnett.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Wendy's",
@@ -6111,7 +6111,7 @@
       "status": "active",
       "source": "https://www.foxnews.com/food-drink/wendys-revives-nostalgic-yellow-packaging-decades-away",
       "image": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-22"
     },
     {
       "chain": "Taco Bell",

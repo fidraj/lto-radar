@@ -1,5 +1,5 @@
 {
-  "researched": "2026-11-22",
+  "researched": "2026-11-23",
   "items": [
     {
       "chain": "McDonald's",
@@ -11,7 +11,7 @@
       "status": "active",
       "source": "https://www.thestreet.com/restaurants/mcdonalds-launches-four-new-menu-items-chicken-caesar",
       "image": "mcdonald-s-caesar-snack-wrap.jpg",
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-11-23"
     },
     {
       "chain": "McDonald's",
@@ -23,7 +23,7 @@
       "status": "active",
       "source": "https://www.primetimer.com/news/mcdonald-s-introduces-four-new-limited-time-menu-items-across-the-u-s",
       "image": "mcdonald-s-bacon-caesar-mccrispy.jpg",
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-11-23"
     },
     {
       "chain": "McDonald's",
@@ -400,7 +400,7 @@
       "category": "dessert",
       "startDate": "2026-08-03",
       "endDate": "2026-11-16",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/08/wendys-new-apple-crumble-frosty-fusion.html",
       "image": "wendy-s-apple-crumble-frosty-fusion.jpg",
       "lastConfirmed": "2026-10-22"
@@ -575,7 +575,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/kfc-answers-fans-calls-and-comments-with-the-return-of-popcorn-chicken-reigniting-obsession-nationwide-302824021.html",
       "image": "kfc-popcorn-chicken-returning.jpg",
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-11-23"
     },
     {
       "chain": "KFC",
@@ -1216,7 +1216,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/mcdonalds-usa-enters-the-world-of-energy-with-red-bull-dragonberry-energizer-302847669.html",
       "image": "mcdonald-s-red-bull-dragonberry-energizer.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-11-23"
     },
     {
       "chain": "Taco Bell",
@@ -1934,7 +1934,7 @@
       "category": "drink",
       "startDate": "2026-02-19",
       "endDate": "2026-04-05",
-      "status": "active",
+      "status": "ended",
       "source": "https://investors.jackinthebox.com/news/news-details/2026/A-Matcha-Made-in-Heaven-Jack-in-the-Box-Launches-Matcha-Beverage-Lineup-Nationwide/default.aspx",
       "image": "jack-in-the-box-matcha-beverage-platform-matcha-iced-latte-oreo-matcha-shake.jpg",
       "lastConfirmed": "2026-11-11"
@@ -2430,8 +2430,8 @@
       "description": "Buttery biscuit with fresh-cracked egg, sausage or bacon, American cheese and sliced jalapeños. Part of the Apr 27, 2026 jalapeño spring menu, launched the same day as the already-tracked Watermelon Drinks Trio.",
       "category": "sandwich",
       "startDate": "2026-04-27",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-08-03",
+      "status": "ended",
       "source": "https://www.wendys.com/blog/New-Jalapeno-Menu-Items",
       "image": "wendy-s-jalape-o-breakfast-biscuit.jpg",
       "lastConfirmed": "2026-10-12"
@@ -2442,8 +2442,8 @@
       "description": "Seasoned breakfast potatoes topped with sliced jalapeños, Applewood bacon and Swiss cheese sauce; part of the Apr 27, 2026 jalapeño spring lineup.",
       "category": "food",
       "startDate": "2026-04-27",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-08-03",
+      "status": "ended",
       "source": "https://www.wendys.com/blog/New-Jalapeno-Menu-Items",
       "image": "wendy-s-jalape-o-bacon-breakfast-potatoes.jpg",
       "lastConfirmed": "2026-10-12"
@@ -3243,7 +3243,7 @@
       "source": "https://rollingout.com/2026/08/11/mcdonalds-unveils-bold-new-drink-menu-17/",
       "imageUrl": null,
       "image": null,
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-11-23"
     },
     {
       "chain": "Burger King",
@@ -4300,7 +4300,7 @@
       "category": "event",
       "startDate": "2026-08-25",
       "endDate": "2026-09-22",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.qsrmagazine.com/news/raising-canes-celebrates-30-years-with-pop-up-museum-and-50-million-in-giving/",
       "image": null,
       "lastConfirmed": "2026-11-04"
@@ -4831,7 +4831,7 @@
       "category": "event",
       "startDate": "2026-09-15",
       "endDate": "2026-11-04",
-      "status": "active",
+      "status": "ended",
       "source": "https://about.starbucks.com/stories/2026/starbucks-and-peanuts-celebrate-fall-with-a-global-merch-collection-inspired-by-the-great-pumpkin/",
       "image": null,
       "lastConfirmed": "2026-11-01"
@@ -5434,7 +5434,7 @@
       "category": "food",
       "startDate": "2026-08-25",
       "endDate": "2026-11-15",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.prnewswire.com/news-releases/pizza-hut-teams-up-with-pepsi-and-josh-allen-to-remind-fans-gameday-starts-with-the-hut-302858823.html",
       "image": "pizza-hut-triple-treat-box-gameday-edition.jpg",
       "lastConfirmed": "2026-11-11",
@@ -5643,7 +5643,7 @@
       "category": "event",
       "startDate": "2026-09-15",
       "endDate": "2026-11-04",
-      "status": "active",
+      "status": "ended",
       "source": "https://about.starbucks.com/stories/2026/black-cat-frappuccino-blended-beverage-arrives-at-starbucks-oct-22-plus-a-new-halloween-cookie-and-merchandise/",
       "image": null,
       "lastConfirmed": "2026-11-01"
@@ -6228,7 +6228,7 @@
       "category": "drink",
       "startDate": "2026-09-15",
       "endDate": "2026-11-04",
-      "status": "active",
+      "status": "ended",
       "source": "https://about.starbucks.com/stories/2026/do-a-happy-dance-see-the-new-starbucks-peanuts-fall-collection-inspired-by-the-great-pumpkin-and-pumpkin-spice-latte/",
       "image": null,
       "lastConfirmed": "2026-11-01"
@@ -6240,7 +6240,7 @@
       "category": "drink",
       "startDate": "2026-09-15",
       "endDate": "2026-11-04",
-      "status": "active",
+      "status": "ended",
       "source": "https://about.starbucks.com/stories/2026/do-a-happy-dance-see-the-new-starbucks-peanuts-fall-collection-inspired-by-the-great-pumpkin-and-pumpkin-spice-latte/",
       "image": null,
       "lastConfirmed": "2026-11-01"
@@ -7920,7 +7920,7 @@
       "category": "sandwich",
       "startDate": "2026-11-19",
       "endDate": "2026-11-22",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.nrn.com/quick-service/popeyes-new-sandwich-pays-homage-to-grand-theft-auto-vi",
       "image": "popeyes-spice-city-sandwich-grand-theft-auto-vi-tie-in.jpg",
       "imageAuto": true,
@@ -7980,7 +7980,7 @@
       "category": "event",
       "startDate": "2026-11-16",
       "endDate": "2026-11-20",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.dexerto.com/food/burger-king-reveals-2026-advent-calendar-that-lets-fans-build-their-own-mini-restaurant-3425551/",
       "image": "burger-king-2026-advent-calendar-online-exclusive-build-your-own-mini-restaurant.jpg",
       "imageAuto": true,
@@ -8198,7 +8198,7 @@
       "category": "event",
       "startDate": "2026-11-17",
       "endDate": "2026-11-18",
-      "status": "ending-soon",
+      "status": "ended",
       "source": "https://www.franchising.com/news/20261116_wendys_invites_fans_to_unfreeze_the_season_with_its_new_holiday_box.html",
       "image": null
     },
@@ -8330,7 +8330,7 @@
       "category": "event",
       "startDate": "2026-11-16",
       "endDate": "2026-11-22",
-      "status": "active",
+      "status": "ended",
       "source": "https://finviz.com/news/423057/chipotle-debuts-the-sneak-it-in-hoodie-designed-to-discreetly-bring-burritos-to-the-movies",
       "image": "chipotle-sneak-it-in-hoodie-sweepstakes-retail-launch.jpg",
       "imageAuto": true,
@@ -8507,6 +8507,17 @@
       "endDate": "2026-11-29",
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/kfc-offers-20-friendsgiving-feast-for-rewards-members/",
+      "image": null
+    },
+    {
+      "chain": "Wendy's",
+      "item": "Spicy Chicken Sandwich Upgrade (new breading/bun/sauce)",
+      "description": "Permanent reformulation of Wendy's Spicy Chicken Sandwich (and the Classic Chicken Sandwich, without the heat): new panko-style breading seasoned with nine spices, a new marinade, a soft potato bun, homestyle mayo, and pickles added for the first time. Rolled out nationwide as a permanent menu upgrade, not a rotating LTO.",
+      "category": "chicken",
+      "startDate": "2026-03-30",
+      "endDate": "2026-03-30",
+      "status": "ended",
+      "source": "https://www.irwendys.com/news/news-details/2026/Wendys-Iconic-Spicy-Chicken-Sandwich-Upgrade-Brings-the-Heat-That-Hits/default.aspx",
       "image": null
     }
   ]

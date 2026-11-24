@@ -1,5 +1,5 @@
 {
-  "researched": "2026-11-23",
+  "researched": "2026-11-24",
   "items": [
     {
       "chain": "McDonald's",
@@ -3211,7 +3211,7 @@
       "image": "pizza-hut-10-any-pizza-deal.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-24"
     },
     {
       "chain": "Pizza Hut",
@@ -8152,7 +8152,7 @@
       "category": "chicken",
       "startDate": "2026-11-24",
       "endDate": "while supplies last",
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.nrn.com/fast-casual/wingstop-launches-sizzlin-sichuan-flavor",
       "image": "wingstop-sizzlin-sichuan.jpg",
       "imageAuto": true,
@@ -8343,7 +8343,7 @@
       "category": "food",
       "startDate": "2026-11-23",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.nrn.com/quick-service/popeyes-adds-a-20-family-meal-deal",
       "image": "popeyes-20-family-style-meal-deal.jpg",
       "imageAuto": true

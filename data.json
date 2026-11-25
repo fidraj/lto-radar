@@ -1,5 +1,5 @@
 {
-  "researched": "2026-11-24",
+  "researched": "2026-11-25",
   "items": [
     {
       "chain": "McDonald's",
@@ -4230,7 +4230,7 @@
       "source": "https://www.thetakeout.com/2231719/mcdonalds-fan-favorite-sauce-return-mighty-hot-sauce/",
       "image": "mcdonald-s-spicy-chicken-mcnuggets-mighty-hot-sauce-2026-return.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-01"
+      "lastConfirmed": "2026-11-25"
     },
     {
       "chain": "Pizza Hut",
@@ -6533,7 +6533,7 @@
       "source": "https://www.atlantanewsfirst.com/2026/09/23/mcdonalds-roll-out-85-billion-overhaul-heres-what-is-changing-your-local-restaurant/",
       "image": "mcdonald-s-hand-breaded-chicken-wings-strips-sandwich-regional-test.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-11-25"
     },
     {
       "chain": "Starbucks",
@@ -8518,6 +8518,39 @@
       "endDate": "2026-03-30",
       "status": "ended",
       "source": "https://www.irwendys.com/news/news-details/2026/Wendys-Iconic-Spicy-Chicken-Sandwich-Upgrade-Brings-the-Heat-That-Hits/default.aspx",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Flamin' Hot Puffer Jacket Tuesday Drop",
+      "description": "One-hour Tuesday Drop giveaway (5-6pm ET / 2-3pm PT) for Taco Bell Rewards members: 200 limited-edition Taco Bell x Flamin' Hot puffer jackets, tied to the return of the Flamin' Hot Grilled Cheese Burrito and new Flamin' Hot Mini Taco Salad.",
+      "category": "event",
+      "startDate": "2026-11-17",
+      "endDate": "2026-11-17",
+      "status": "ended",
+      "source": "https://www.nrn.com/quick-service/taco-bell-brings-back-flamin-hot-burrito-tests-carne-asada",
+      "image": null
+    },
+    {
+      "chain": "Wendy's",
+      "item": "Thin Mints Frosty Fusion",
+      "description": "Vanilla Frosty blended with minty cookie-crumble sauce and pieces of Girl Scout Thin Mints cookies, launched nationwide alongside the returning Thin Mints Frosty Swirl for Girl Scout Cookie season; Wendy's hosted Girl Scout Cookie booths at 3,600+ locations. No official end date was announced; best-estimate endDate given before the next seasonal Frosty rollout (jalapeño spring menu) launched April 27, 2026.",
+      "category": "dessert",
+      "startDate": "2026-02-16",
+      "endDate": "2026-04-20",
+      "status": "ended",
+      "source": "https://www.irwendys.com/news/news-details/2026/The-Iconic-Duo-Returns-Wendys-Thin-Mints-Frosty-Is-Back-with-All-New-Frosty-Fusion/default.aspx",
+      "image": null
+    },
+    {
+      "chain": "Wendy's",
+      "item": "Thin Mints Frosty (returning)",
+      "description": "Returning sauce-topped Frosty variant (Thin Mints cookie crumble sauce over a Chocolate or Vanilla Frosty), brought back alongside the new Thin Mints Frosty Fusion for Girl Scout Cookie season. No official end date announced; best-estimate endDate given before the next seasonal Frosty rollout launched April 27, 2026.",
+      "category": "dessert",
+      "startDate": "2026-02-16",
+      "endDate": "2026-04-20",
+      "status": "ended",
+      "source": "https://www.irwendys.com/news/news-details/2026/The-Iconic-Duo-Returns-Wendys-Thin-Mints-Frosty-Is-Back-with-All-New-Frosty-Fusion/default.aspx",
       "image": null
     }
   ]

@@ -8273,7 +8273,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.nrn.com/quick-service/mcdonald-s-is-giving-out-socks-again-this-time-with-a-home-alone-meal",
-      "image": null
+      "image": "mcdonald-s-everything-sundae-mcflurry.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",

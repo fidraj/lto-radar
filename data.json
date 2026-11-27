@@ -5413,8 +5413,9 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.restaurantonline.co.uk/Article/2026/11/18/raising-canes-adds-four-more-sites-to-uk-pipeline/",
-      "image": null,
-      "lastConfirmed": "2026-11-27"
+      "image": "raising-cane-s-uk-expansion-announcement-piccadilly-circus-london.jpg",
+      "lastConfirmed": "2026-11-27",
+      "imageAuto": true
     },
     {
       "chain": "Raising Cane's",

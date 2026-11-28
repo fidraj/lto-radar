@@ -1,5 +1,5 @@
 {
-  "researched": "2026-11-27",
+  "researched": "2026-11-28",
   "items": [
     {
       "chain": "McDonald's",
@@ -5414,7 +5414,7 @@
       "status": "active",
       "source": "https://www.restaurantonline.co.uk/Article/2026/11/18/raising-canes-adds-four-more-sites-to-uk-pipeline/",
       "image": "raising-cane-s-uk-expansion-announcement-piccadilly-circus-london.jpg",
-      "lastConfirmed": "2026-11-27",
+      "lastConfirmed": "2026-11-28",
       "imageAuto": true
     },
     {
@@ -8276,6 +8276,18 @@
       "source": "https://www.nrn.com/quick-service/mcdonald-s-is-giving-out-socks-again-this-time-with-a-home-alone-meal",
       "image": "mcdonald-s-everything-sundae-mcflurry.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "McDonald's",
+      "item": "Home Alone Challenge Pop-Up (Los Angeles)",
+      "description": "Free immersive fan event at 1120 Seward St, LA, Dec 4-5 2026, 5-10pm PT, with Home Alone-inspired challenge rooms (ball pit, slingshot) tied to the Home Alone Meal launch; completing challenges earns a free meal. Reservations via Eventbrite, standby line also available.",
+      "category": "event",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-05",
+      "status": "upcoming",
+      "source": "https://www.licenseglobal.com/movies/mcdonalds-introduces-home-alone-meal-with-collectible-socks-pizza-fries-and-festive-mcflurry-treat",
+      "image": null,
+      "imageUrl": null
     },
     {
       "chain": "Taco Bell",

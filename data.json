@@ -8286,8 +8286,9 @@
       "endDate": "2026-12-05",
       "status": "upcoming",
       "source": "https://www.licenseglobal.com/movies/mcdonalds-introduces-home-alone-meal-with-collectible-socks-pizza-fries-and-festive-mcflurry-treat",
-      "image": null,
-      "imageUrl": null
+      "image": "mcdonald-s-home-alone-challenge-pop-up-los-angeles.jpg",
+      "imageUrl": null,
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",

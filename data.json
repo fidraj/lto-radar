@@ -1,5 +1,5 @@
 {
-  "researched": "2026-11-28",
+  "researched": "2026-11-29",
   "items": [
     {
       "chain": "McDonald's",
@@ -2953,7 +2953,8 @@
       "source": "https://www.pgatour.com/article/news/latest/2026/01/07/pga-tour-chipotle-announce-new-partnership-chipotle-real-food-for-real-athletes-official-mexican-restaurant-burrito-bowl-tacos-quesadilla",
       "image": "chipotle-pga-tour-hot-streak-presented-by-chipotle.jpg",
       "imageUrl": null,
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-11-29"
     },
     {
       "chain": "Taco Bell",
@@ -8210,11 +8211,11 @@
       "category": "event",
       "startDate": "2026-11-27",
       "endDate": "2026-11-30",
-      "status": "upcoming",
+      "status": "active",
       "source": "https://finviz.com/news/423057/chipotle-debuts-the-sneak-it-in-hoodie-designed-to-discreetly-bring-burritos-to-the-movies",
       "image": "chipotle-black-friday-gift-card-bonus-10-off-50-e-gift-card-unconfirmed.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-19"
+      "lastConfirmed": "2026-11-29"
     },
     {
       "chain": "Krispy Kreme",
@@ -8223,7 +8224,7 @@
       "category": "donut",
       "startDate": "2026-11-12",
       "endDate": "2026-11-26",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.webull.com/news/15904819459703808",
       "image": null
     },
@@ -8237,7 +8238,7 @@
       "status": "active",
       "source": "https://www.joplinglobe.com/region/national_business/glaze-the-halls-krispy-kreme-unwraps-three-new-holiday-doughnuts/article_de4f0c96-f436-5e8d-a70a-a7945fa740a9.html",
       "image": "krispy-kreme-holiday-seasonal-collection-hot-cocoa-sugar-cookie-caramel-toffee-c.jpg",
-      "lastConfirmed": "2026-11-21",
+      "lastConfirmed": "2026-11-29",
       "imageAuto": true
     },
     {
@@ -8250,7 +8251,7 @@
       "status": "active",
       "source": "https://www.joplinglobe.com/region/national_business/glaze-the-halls-krispy-kreme-unwraps-three-new-holiday-doughnuts/article_de4f0c96-f436-5e8d-a70a-a7945fa740a9.html",
       "image": "krispy-kreme-sugar-cookie-latte-returning.jpg",
-      "lastConfirmed": "2026-11-21",
+      "lastConfirmed": "2026-11-29",
       "imageAuto": true
     },
     {

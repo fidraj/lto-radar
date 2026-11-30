@@ -6964,14 +6964,14 @@
     {
       "chain": "Taco Bell",
       "item": "Carne Asada Cantina Test",
-      "description": "Lime-paprika marinated, sous-vide-then-seared steak protein tested across the Cantina menu line (Street Chalupa, Rolled Quesadilla, Crispy Taco, Soft Taco, Burrito), priced $3.69-$6.99. Regional test limited to Nashville, TN and Minneapolis-St. Paul, MN; could go nationwide if it performs well, per Taco Bell's newsroom.",
+      "description": "Lime-paprika marinated, sous-vide-then-seared carne asada steak protein tested across six Cantina-menu items (Crispy Taco, Street Chalupa, Soft Taco, Rolled Quesadilla, Burrito, and Chalupa Lime Bowl) with a Sonora-style flour tortilla and purple cabbage slaw, priced from $3.69. Regional test limited to Nashville, TN and Minneapolis-St. Paul, MN; could go nationwide if it performs well.",
       "category": "taco",
       "startDate": "2026-11-12",
       "endDate": null,
       "status": "active",
-      "source": "https://www.tacobell.com/newsroom",
+      "source": "https://www.qsrmagazine.com/news/taco-bell-tests-new-carne-asada-protein-in-nashville-and-minneapolis-st-paul-markets/",
       "image": null,
-      "lastConfirmed": "2026-11-19"
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Starbucks",
@@ -8578,14 +8578,25 @@
       "image": null
     },
     {
-      "chain": "Taco Bell",
-      "item": "Carne Asada Cantina Menu (regional test)",
-      "description": "Test of a new lime-paprika marinated, sous-vide-seared carne asada steak protein across six Cantina-menu items (crispy taco, street chalupa, soft taco, rolled quesadilla, burrito, Chalupa Lime Bowl) with a Sonora-style flour tortilla and purple cabbage slaw; from $3.69. Testing only in Nashville, TN and Minneapolis-St. Paul, MN markets; could become a permanent Cantina menu addition depending on results. Not a nationwide item.",
+      "chain": "Zaxby's",
+      "item": "Cookie Butter Shake",
+      "description": "Limited-time holiday milkshake with vanilla ice cream, cinnamon-spiced syrup, cookie pieces, whipped cream, cookie crumbles and a cherry. Launched alongside the already-tracked Giant Asian Zensation Wrap and Sweet Asian Glazed Chicken Finger Plate as part of Zaxby's November menu refresh (same Nov 3, 2025 launch, per Oct 2025-dated brandeating.com/williamsonsource.com/athensceo.com coverage - not a 2026 item). No confirmed end date found; estimated at the same ~10-week LTO cycle as its sibling items.",
+      "category": "dessert",
+      "startDate": "2025-11-03",
+      "endDate": "2026-01-11",
+      "status": "ended",
+      "source": "https://www.fastfoodpost.com/zaxbys-adds-new-giant-asian-zensation-wrap-sweet-asian-glazed-chicken-fingerz-and-cookie-butter-shake",
+      "image": null
+    },
+    {
+      "chain": "Domino's",
+      "item": "50% Off Pizza Deal (Ordering-Glitch Do-Over)",
+      "description": "After a third-party technology glitch disrupted Domino's original Apr 20-26, 2026 NFL Draft Week 50%-off promo on Fri Apr 24, Domino's reran all menu-priced pizzas (any size/crust, including Specialty, Handmade Pan and Parmesan Stuffed Crust) at 50% off for 4 extra days, online, by phone, or in-store - a makeup for customers affected by the glitch. Distinct from the already-tracked Apr 20-26 NFL Draft Week, Jun 1-7 Dairy Month, and Jul 27-Aug 2 Summer Savings 50%-off iterations.",
       "category": "food",
-      "startDate": "2026-11-12",
-      "endDate": null,
-      "status": "active",
-      "source": "https://www.qsrmagazine.com/news/taco-bell-tests-new-carne-asada-protein-in-nashville-and-minneapolis-st-paul-markets/",
+      "startDate": "2026-05-06",
+      "endDate": "2026-05-09",
+      "status": "ended",
+      "source": "https://www.prnewswire.com/news-releases/missed-out-dominos-is-giving-customers-a-second-chance-at-its-50-off-pizza-deal-after-online-ordering-glitch-302755273.html",
       "image": null
     }
   ]

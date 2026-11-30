@@ -1,5 +1,5 @@
 {
-  "researched": "2026-11-29",
+  "researched": "2026-11-30",
   "items": [
     {
       "chain": "McDonald's",
@@ -479,7 +479,8 @@
         "startDate": "2026-10-15",
         "endDate": null,
         "note": "Aug 19 2026 verification recorded null dates because no launch date had been announced yet; startDate filled in 2026-10-18 from Taco Bell's own newsroom once the Live Mas Cafe launch was announced -- this extends, not contradicts, the original verification. Verified block itself updated 2026-10-21 to match (it previously still said startDate: null), which is what was causing CI's overwrite-check to re-flag this item every run even though the underlying change was legitimate and already explained here."
-      }
+      },
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Starbucks",
@@ -6595,7 +6596,8 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/taco-bell-and-duolingo-take-national-taco-day-global-uniting-fans-around-one-word-the-world-already-speaks-taco-302895125.html",
       "image": "taco-bell-duo-habanero-sauce-taco-bell-x-duolingo-collab.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Taco Bell",
@@ -7213,7 +7215,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Taco Bell",
@@ -7224,7 +7227,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Taco Bell",
@@ -7235,7 +7239,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "McDonald's",
@@ -7315,7 +7320,8 @@
       "status": "active",
       "source": "https://www.fastfoodpost.com/taco-bell-launches-new-double-dipping-burritos-and-chicken-crunchadillas-nationwide/",
       "image": "taco-bell-crunchadilla-classic-sriracha-chicken.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Chick-fil-A",
@@ -7339,7 +7345,8 @@
       "status": "active",
       "source": "https://www.tastingtable.com/2288649/taco-bell-fall-2026-new-menu-items-review/",
       "image": "taco-bell-creamy-sriracha-chicken-nacho-fries.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Taco Bell",
@@ -7351,7 +7358,8 @@
       "status": "active",
       "source": "https://www.tastingtable.com/2288649/taco-bell-fall-2026-new-menu-items-review/",
       "image": "taco-bell-dream-refresca-lineup-strawberry-pineapple-dragonfruit-refresca-freeze.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-11-30"
     },
     {
       "chain": "Krispy Kreme",
@@ -8487,7 +8495,7 @@
       "category": "food",
       "startDate": "2026-11-24",
       "endDate": "2026-12-09",
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-make-it-flamin-hot",
       "image": null
     },
@@ -8567,6 +8575,17 @@
       "endDate": "2026-04-20",
       "status": "ended",
       "source": "https://www.irwendys.com/news/news-details/2026/The-Iconic-Duo-Returns-Wendys-Thin-Mints-Frosty-Is-Back-with-All-New-Frosty-Fusion/default.aspx",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Carne Asada Cantina Menu (regional test)",
+      "description": "Test of a new lime-paprika marinated, sous-vide-seared carne asada steak protein across six Cantina-menu items (crispy taco, street chalupa, soft taco, rolled quesadilla, burrito, Chalupa Lime Bowl) with a Sonora-style flour tortilla and purple cabbage slaw; from $3.69. Testing only in Nashville, TN and Minneapolis-St. Paul, MN markets; could become a permanent Cantina menu addition depending on results. Not a nationwide item.",
+      "category": "food",
+      "startDate": "2026-11-12",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.qsrmagazine.com/news/taco-bell-tests-new-carne-asada-protein-in-nashville-and-minneapolis-st-paul-markets/",
       "image": null
     }
   ]

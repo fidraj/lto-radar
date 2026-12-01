@@ -8608,7 +8608,8 @@
       "endDate": "2027-12-31",
       "status": "active",
       "source": "https://www.wendys.com/adoption/frosty-key-tags",
-      "image": null
+      "image": "wendy-s-frosty-key-tags-2027.jpg",
+      "imageAuto": true
     }
   ]
 }

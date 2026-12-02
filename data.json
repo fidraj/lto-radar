@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-01",
+  "researched": "2026-12-02",
   "items": [
     {
       "chain": "McDonald's",
@@ -7016,12 +7016,12 @@
       "description": "Seasoned, sous-vide-cooked chicken with melted Cooper American cheese and caramelized onions on a toasted sesame roll; part of a new Chicken Cheesesteak lineup following the Angus Cheesesteak's run. ~$7.49.",
       "category": "sandwich",
       "startDate": "2026-10-12",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.tastingtable.com/2282810/arbys-new-chicken-cheesesteak/",
       "image": "arby-s-chicken-cheesesteak-classic.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-10-18"
+      "lastConfirmed": "2026-12-02"
     },
     {
       "chain": "Arby's",
@@ -7029,12 +7029,12 @@
       "description": "Chicken Cheesesteak (seasoned, sous-vide-cooked chicken, melted Cooper American cheese, caramelized onions, toasted sesame roll) topped with shredded lettuce and sliced tomato. ~$8.49.",
       "category": "sandwich",
       "startDate": "2026-10-12",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.tastingtable.com/2282810/arbys-new-chicken-cheesesteak/",
       "image": "arby-s-chicken-deluxe-cheesesteak.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-10-18"
+      "lastConfirmed": "2026-12-02"
     },
     {
       "chain": "Arby's",
@@ -7042,12 +7042,12 @@
       "description": "Chicken Cheesesteak (seasoned, sous-vide-cooked chicken, melted Cooper American cheese, caramelized onions, toasted sesame roll) finished with a cayenne-based spicy glaze. ~$7.99.",
       "category": "sandwich",
       "startDate": "2026-10-12",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.tastingtable.com/2282810/arbys-new-chicken-cheesesteak/",
       "image": "arby-s-spicy-chicken-cheesesteak.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-10-18"
+      "lastConfirmed": "2026-12-02"
     },
     {
       "chain": "Subway",
@@ -8003,7 +8003,7 @@
       "category": "drink",
       "startDate": "2026-12-01",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://about.starbucks.com/?p=296333",
       "image": null,
       "lastConfirmed": "2026-11-19"
@@ -8092,7 +8092,7 @@
       "category": "event",
       "startDate": "2026-12-01",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.nrn.com/fast-casual/raising-cane-s-gets-into-the-holiday-spirit-with-elf-on-the-shelf",
       "image": "raising-cane-s-7th-annual-holiday-bike-giveaway.jpg",
       "imageAuto": true
@@ -8269,7 +8269,7 @@
       "category": "food",
       "startDate": "2026-12-01",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.nrn.com/quick-service/mcdonald-s-is-giving-out-socks-again-this-time-with-a-home-alone-meal",
       "image": "mcdonald-s-home-alone-meal-little-nero-s-pizza-mcshaker-fries.jpg",
       "imageAuto": true
@@ -8281,7 +8281,7 @@
       "category": "dessert",
       "startDate": "2026-12-01",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.nrn.com/quick-service/mcdonald-s-is-giving-out-socks-again-this-time-with-a-home-alone-meal",
       "image": "mcdonald-s-everything-sundae-mcflurry.jpg",
       "imageAuto": true
@@ -8449,7 +8449,7 @@
       "category": "event",
       "startDate": "2026-12-01",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.qsrmagazine.com/story/burger-king-brings-snoopy-and-the-peanuts-gang-to-its-menu/",
       "image": "burger-king-peanuts-snoopy-holiday-menu-peanuts-pack-peanuts-king-jr-meal.jpg",
       "imageAuto": true
@@ -8610,6 +8610,17 @@
       "source": "https://www.wendys.com/adoption/frosty-key-tags",
       "image": "wendy-s-frosty-key-tags-2027.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "BARK Dog Toy Collection (7th Annual, National Dog Day)",
+      "description": "Seventh annual Dunkin x BARK collaboration: menu-inspired dog toys (Wake-Up Wrap, Strawberry Dragonfruit Refresher & Donuts set, oversized iced latte with chocolate frosted donut) available via donation to the Joy in Childhood Foundation; tied to a first-ever Dunkin drive-thru event for dogs on National Dog Day (Aug 26, 2026). Sold in-restaurant and online while supplies lasted.",
+      "category": "event",
+      "startDate": "2026-08-24",
+      "endDate": "2026-09-07",
+      "status": "ended",
+      "source": "https://www.businesswire.com/news/home/20260824837860/en/BARK-and-Dunkin-Launch-Dunkins-First-Official-Dog-Drive-Thru-Experience-and-New-Dog-Toy-Collection",
+      "image": null
     }
   ]
 }

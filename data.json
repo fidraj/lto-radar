@@ -7677,7 +7677,7 @@
       "category": "event",
       "startDate": "2026-11-02",
       "endDate": "2026-11-30",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.nrn.com/fast-casual/raising-cane-s-plans-a-dozen-new-restaurants-in-november",
       "image": "raising-cane-s-november-2026-restaurant-expansion-wave.jpg",
       "imageAuto": true,
@@ -7833,7 +7833,7 @@
       "category": "dessert",
       "startDate": "2026-11-02",
       "endDate": "2026-11-29",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.complex.com/life/a/anne-erickson/dairy-queen-announced-new-blizzard",
       "image": null,
       "lastConfirmed": "2026-11-19"
@@ -7845,7 +7845,7 @@
       "category": "food",
       "startDate": "2026-11-02",
       "endDate": "2026-11-29",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.complex.com/life/a/anne-erickson/dairy-queen-announced-new-blizzard",
       "image": null,
       "lastConfirmed": "2026-11-19"
@@ -8127,7 +8127,7 @@
       "category": "event",
       "startDate": "2026-11-11",
       "endDate": "2026-11-30",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.qsrmagazine.com/news/kfc-launches-finger-lickin-fan-fest-with-double-rewards-points/",
       "image": null,
       "lastConfirmed": "2026-11-19"
@@ -8219,7 +8219,7 @@
       "category": "event",
       "startDate": "2026-11-27",
       "endDate": "2026-11-30",
-      "status": "active",
+      "status": "ended",
       "source": "https://finviz.com/news/423057/chipotle-debuts-the-sneak-it-in-hoodie-designed-to-discreetly-bring-burritos-to-the-movies",
       "image": "chipotle-black-friday-gift-card-bonus-10-off-50-e-gift-card-unconfirmed.jpg",
       "imageAuto": true,
@@ -8506,7 +8506,7 @@
       "category": "food",
       "startDate": "2026-11-06",
       "endDate": "2026-11-26",
-      "status": "ending-soon",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/11/kfc-cajun-deep-fried-turkey-thanksgiving-2026.html",
       "image": "kfc-cajun-deep-fried-turkey-thanksgiving-2026.jpg",
       "imageAuto": true
@@ -8529,7 +8529,7 @@
       "category": "food",
       "startDate": "2026-11-11",
       "endDate": "2026-11-29",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.qsrmagazine.com/news/kfc-offers-20-friendsgiving-feast-for-rewards-members/",
       "image": null
     },

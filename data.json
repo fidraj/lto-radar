@@ -8675,7 +8675,8 @@
       "endDate": "2026-12-24",
       "status": "active",
       "source": "https://www.qsrmagazine.com/uncategorized/krispy-kreme-unveils-rudolph-the-red-nosed-reindeer-doughnut-collection/",
-      "image": null
+      "image": "krispy-kreme-rudolph-the-red-nosed-reindeer-doughnut-collection.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",
@@ -8708,7 +8709,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.qsrmagazine.com/food/beverage/dunkin-to-celebrate-black-friday-with-free-donuts-and-limited-edition-merchandise/",
-      "image": null
+      "image": "dunkin-donutcracker-holiday-merchandise-collection-tumblers-ornaments-mugs.jpg",
+      "imageAuto": true
     }
   ]
 }

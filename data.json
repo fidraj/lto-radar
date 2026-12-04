@@ -8754,8 +8754,9 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/zaxbys-unwraps-the-spiciest-gift-of-the-holiday-season-with-limited-drop-of-nuclear-sauce-candy-canes-302953887.html",
-      "image": null,
-      "lastConfirmed": "2026-12-04"
+      "image": "zaxby-s-nuclear-sauce-candy-canes.jpg",
+      "lastConfirmed": "2026-12-04",
+      "imageAuto": true
     },
     {
       "chain": "Raising Cane's",
@@ -8766,8 +8767,9 @@
       "endDate": "2026-12-07",
       "status": "upcoming",
       "source": "https://www.qsrmagazine.com/news/raising-canes-to-finish-2026-with-92-openings/",
-      "image": null,
-      "lastConfirmed": "2026-12-04"
+      "image": "raising-cane-s-december-2026-restaurant-expansion-wave.jpg",
+      "lastConfirmed": "2026-12-04",
+      "imageAuto": true
     },
     {
       "chain": "Domino's",
@@ -8789,7 +8791,8 @@
       "endDate": "2027-01-10",
       "status": "active",
       "source": "https://finviz.com/news/403830/dominos-invites-customers-to-give-the-greatest-gift-time-through-st-jude-thanks-and-giving-campaign",
-      "image": null
+      "image": "domino-s-st-jude-thanks-and-giving-campaign-2026-the-greatest-gift-is-time.jpg",
+      "imageAuto": true
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-03",
+  "researched": "2026-12-04",
   "items": [
     {
       "chain": "McDonald's",
@@ -1466,7 +1466,7 @@
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/arbys-launches-lineup-of-1-99-sliders/",
       "image": "arby-s-1-99-sliders-lineup.jpg",
-      "lastConfirmed": "2026-10-30"
+      "lastConfirmed": "2026-11-26"
     },
     {
       "chain": "Jack in the Box",
@@ -1834,7 +1834,7 @@
       "status": "active",
       "source": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/what-are-the-chick-fil-a-iced-coffee-and-cream-cold-brew-beverages",
       "image": "chick-fil-a-cream-cold-brew.jpg",
-      "lastConfirmed": "2026-12-01"
+      "lastConfirmed": "2026-12-04"
     },
     {
       "chain": "Dunkin'",
@@ -3626,7 +3626,7 @@
       "image": "raising-cane-s-raising-cane-s-x-gigapet.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-12-01",
+      "lastConfirmed": "2026-12-04",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2025-11-19",
@@ -8064,12 +8064,12 @@
     {
       "chain": "Chick-fil-A",
       "item": "Chicken Tortilla Soup (winter return)",
-      "description": "Returning seasonal soup (shredded chicken, beans, vegetables in a creamy base). Confirmed for the US as part of the current holiday lineup by Chick-fil-A's own Nov 12, 2026 press release (the same one announcing the permanent Spicy Chick-fil-A Sauce); exact US launch day has some spread across secondary coverage (Nov 10-16, 2026), so Nov 16 is used here to match Chick-fil-A Canada's confirmed date for the same item.",
+      "description": "Returning seasonal soup (shredded chicken, beans, vegetables in a creamy base). Chick-fil-A's own US customer-support FAQ confirms availability at select US restaurants from October 12, 2026 through March 13, 2027, while supplies last - corrected from an earlier estimate that matched Canada's Nov 16 date.",
       "category": "food",
-      "startDate": "2026-11-16",
-      "endDate": null,
+      "startDate": "2026-10-12",
+      "endDate": "2027-03-13",
       "status": "active",
-      "source": "https://www.chick-fil-a.com/press-room/chick-fil-a-launches-new-spicy-chick-fil-a-sauce-and-peppermint-treats",
+      "source": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/when-and-where-is-the-chicken-tortilla-soup-available",
       "image": "chick-fil-a-chicken-tortilla-soup-winter-us-date-unconfirmed.jpg",
       "imageAuto": true
     },
@@ -8174,7 +8174,7 @@
       "description": "Limited-time holiday meal (Dave's Double or 10-pc Chicken Nuggets, small fries, small drink) with a surprise collectible retro knit hat (one of four designs: Frosty, Where's the Beef?, Biggie, or Wendy's logo).",
       "category": "food",
       "startDate": "2026-11-16",
-      "endDate": "while supplies last",
+      "endDate": "2027-01-11",
       "status": "active",
       "source": "https://www.franchising.com/news/20261116_wendys_invites_fans_to_unfreeze_the_season_with_its_new_holiday_box.html",
       "image": null
@@ -8711,6 +8711,85 @@
       "source": "https://www.qsrmagazine.com/food/beverage/dunkin-to-celebrate-black-friday-with-free-donuts-and-limited-edition-merchandise/",
       "image": "dunkin-donutcracker-holiday-merchandise-collection-tumblers-ornaments-mugs.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Spicy Sidekick Plush Collectibles",
+      "description": "Limited-edition $14.99 mystery-bag plushies (8-inch) shaped like Taco Bell sauce packets - Mild, Hot, Fire and Diablo - sold at participating restaurants while supplies last (limit 5/customer). A 5th design, an Avocado Verde Sidekick, is a Rewards-app-exclusive sweepstakes giveaway on Dec 1, 2026, not sold in stores.",
+      "category": "event",
+      "startDate": "2026-12-01",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.tacobell.com/newsroom/taco-bell-introduces-spicy-sidekick-plush-collectibles",
+      "image": null
+    },
+    {
+      "chain": "Jack in the Box",
+      "item": "Noggy or Nice Biscoff Shake (2026, LA-exclusive)",
+      "description": "Vanilla shake blended with eggnog flavor and Biscoff cookie crumbs; back for the first time since 2024 but sold exclusively at one Los Angeles restaurant (2120 W. Pico Blvd), with a free holiday pop-up giveaway event held there Dec 3, 2026. Not a nationwide item (unlike the original 2024 'Noggy or Nice' menu launch).",
+      "category": "drink",
+      "startDate": "2026-12-03",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://ktla.com/news/local-news/jack-box-noggy-nice-biscoff-shake-return/",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Sugar Cookie Lineup (Cloud Latte, Raspberry Cloud Latte, Milk Latte, Matcha & Munchkins)",
+      "description": "Second holiday-menu wave after the Nov 4, 2026 Cookie Butter/Toasted White Chocolate lineups: Sugar Cookie Cloud Latte (espresso + sugar cookie milk, Sweet Cold Foam, cinnamon-sugar topping), Raspberry Sugar Cookie Cloud Latte, Sugar Cookie Milk Latte, Sugar Cookie Matcha, and Sugar Cookie Munchkins.",
+      "category": "drink",
+      "startDate": "2026-12-02",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.foodnetwork.com/fn-dish/news/i-tried-dunkins-holiday-menu-2026",
+      "image": null
+    },
+    {
+      "chain": "Zaxby's",
+      "item": "Nuclear Sauce Candy Canes",
+      "description": "First-ever limited-edition candy canes flavored with Zaxby's hottest signature sauce (Nuclear), made with Doscher's Candy Co.; sweet at first, turning spicy. Part of Zaxby's 'Saucin' the Hallz' holiday campaign alongside other merch (Zax Sauce ornaments, water bottles, t-shirts, hats, key chains). Sold as a 5-count gift box for $9.99 exclusively through shop.zaxbys.com, nationwide while supplies last (order by Dec 15 for Christmas delivery).",
+      "category": "event",
+      "startDate": "2026-12-01",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.prnewswire.com/news-releases/zaxbys-unwraps-the-spiciest-gift-of-the-holiday-season-with-limited-drop-of-nuclear-sauce-candy-canes-302953887.html",
+      "image": null,
+      "lastConfirmed": "2026-12-04"
+    },
+    {
+      "chain": "Raising Cane's",
+      "item": "December 2026 Restaurant Expansion Wave",
+      "description": "Three new restaurant openings on Dec 7, 2026 (Watchung, NJ; Ventura, CA; Tallahassee, FL), closing out Raising Cane's 30th-anniversary growth push with 92 domestic openings for the year.",
+      "category": "event",
+      "startDate": "2026-12-07",
+      "endDate": "2026-12-07",
+      "status": "upcoming",
+      "source": "https://www.qsrmagazine.com/news/raising-canes-to-finish-2026-with-92-openings/",
+      "image": null,
+      "lastConfirmed": "2026-12-04"
+    },
+    {
+      "chain": "Domino's",
+      "item": "50% Off All Menu-Priced Pizzas (Cyber Monday / Early December)",
+      "description": "All menu-priced pizzas (any size/crust, including Specialty Pizzas such as ExtravaganZZa and the new Sweet Heat Smokehouse) 50% off for online orders placed via dominos.com or the Domino's app only (sides excluded). A later iteration of Domino's recurring 50%-off promo, distinct from the already-tracked Apr 20-26 NFL Draft Week, Jun 1-7 Dairy Month, and Jul 27-Aug 2 Summer Savings runs.",
+      "category": "food",
+      "startDate": "2026-11-30",
+      "endDate": "2026-12-09",
+      "status": "active",
+      "source": "https://www.nrn.com/quick-service/domino-s-cuts-pizza-prices-in-half-for-digital-orders",
+      "image": null
+    },
+    {
+      "chain": "Domino's",
+      "item": "St. Jude Thanks and Giving Campaign 2026 (\"The Greatest Gift is Time\")",
+      "description": "Domino's annual charity partnership with St. Jude Children's Research Hospital: customers can purchase the St. Jude Giving Combo, round up their order total, or add a donation via phone, in-store, dominos.com, or the app, with 2026's theme framed around 'The Greatest Gift is Time.' Domino's has raised over $165M for St. Jude since 2004.",
+      "category": "event",
+      "startDate": "2026-10-19",
+      "endDate": "2027-01-10",
+      "status": "active",
+      "source": "https://finviz.com/news/403830/dominos-invites-customers-to-give-the-greatest-gift-time-through-st-jude-thanks-and-giving-campaign",
+      "image": null
     }
   ]
 }

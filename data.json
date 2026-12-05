@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-04",
+  "researched": "2026-12-05",
   "items": [
     {
       "chain": "McDonald's",
@@ -7289,14 +7289,15 @@
     {
       "chain": "McDonald's",
       "item": "Disney Villains Boo Buckets Happy Meal",
-      "description": "Five Halloween Happy Meal pails themed on Disney villains -- Jafar (Aladdin), Ursula (The Little Mermaid), Scar (The Lion King), Cruella de Vil (101 Dalmatians) and Maleficent (Sleeping Beauty) -- each with a villain-inspired lid and stickers, offered in place of the standard Happy Meal box.",
+      "description": "Five Halloween Happy Meal pails themed on Disney villains -- Jafar (Aladdin), Ursula (The Little Mermaid), Scar (The Lion King), Cruella de Vil (101 Dalmatians) and Maleficent (Sleeping Beauty) -- each with a villain-inspired lid and stickers, offered in place of the standard Happy Meal box. Re-verified Dec 5, 2026: no official end date was announced, but McDonald's confirmed the next Happy Meal toy promotion (Pokémon TCG 30th Anniversary Happy Meal) launched Nov 10, 2026, and McDonald's US runs only one Happy Meal toy theme at a time -- endDate is an inference from that, not an independently confirmed discontinuation.",
       "category": "event",
       "startDate": "2026-10-20",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-11-09",
+      "status": "ended",
       "source": "https://www.fox10phoenix.com/news/mcdonalds-2026-halloween-boo-buckets-return-disney-villains-makeover",
       "image": "mcdonald-s-disney-villains-boo-buckets-happy-meal.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-11-09"
     },
     {
       "chain": "KFC",
@@ -7909,7 +7910,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.franchising.com/news/20261019_fresh_beef_fresh_deal_wendys_debuts_the_799_daves_single_combo_meal.html",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-11-21"
     },
     {
       "chain": "Popeyes",
@@ -8071,7 +8073,8 @@
       "status": "active",
       "source": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/when-and-where-is-the-chicken-tortilla-soup-available",
       "image": "chick-fil-a-chicken-tortilla-soup-winter-us-date-unconfirmed.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-05"
     },
     {
       "chain": "Raising Cane's",
@@ -8452,7 +8455,8 @@
       "status": "active",
       "source": "https://www.qsrmagazine.com/story/burger-king-brings-snoopy-and-the-peanuts-gang-to-its-menu/",
       "image": "burger-king-peanuts-snoopy-holiday-menu-peanuts-pack-peanuts-king-jr-meal.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-05"
     },
     {
       "chain": "Sonic",
@@ -8743,7 +8747,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.foodnetwork.com/fn-dish/news/i-tried-dunkins-holiday-menu-2026",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-05"
     },
     {
       "chain": "Zaxby's",
@@ -8793,6 +8798,50 @@
       "source": "https://finviz.com/news/403830/dominos-invites-customers-to-give-the-greatest-gift-time-through-st-jude-thanks-and-giving-campaign",
       "image": "domino-s-st-jude-thanks-and-giving-campaign-2026-the-greatest-gift-is-time.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Steakhouse Boss Burrito (2016 Steakhouse Burrito revival)",
+      "description": "Revival of Taco Bell's 2016 Steakhouse Burrito, chosen as the winning prize pick by Team Pink (incl. Sean Malto, Emira D'Spain, Serena Page) at Taco Bell's inaugural Live Más Open golf tournament. Flour tortilla with choice of grilled marinated steak or marinated all-white-meat chicken, warm queso, bacon, seasoned potatoes and reduced-fat sour cream. Taco Bell says it returns nationwide for a limited time in 2027; exact month, price and end date not yet announced.",
+      "category": "food",
+      "startDate": null,
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.dexerto.com/food/taco-bell-is-bringing-back-the-steakhouse-boss-burrito-after-fans-win-its-return-3430223/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Iced Caramel Brulée Cream Chai",
+      "description": "Chai tea with caramel brulée sauce and caramel brulée bits; new drink in Starbucks' 2026 holiday menu, launching Nov 5 nationwide.",
+      "category": "drink",
+      "startDate": "2026-11-05",
+      "endDate": null,
+      "status": "active",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-holiday-menu-is-coming-to-town-nov-5/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Iced Sugar Cookie Cream Matcha",
+      "description": "Matcha with sugar cookie cream cold foam and red and green sprinkles; new drink in Starbucks' 2026 holiday menu, launching Nov 5 nationwide.",
+      "category": "drink",
+      "startDate": "2026-11-05",
+      "endDate": null,
+      "status": "active",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-holiday-menu-is-coming-to-town-nov-5/",
+      "image": null
+    },
+    {
+      "chain": "Zaxby's",
+      "item": "12 Days of Saucemas",
+      "description": "Zax Rewardz app holiday promotion (3rd year running): exclusive deals, giveaways and surprises through the first half of December, plus a 'Sauce Boss' figurine scavenger hunt -- members who spot the in-store figurine can enter a deal code in the app for a free holiday treat (e.g. the Peppermint Cookies & Cream Shake).",
+      "category": "event",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-12",
+      "status": "active",
+      "source": "https://www.nrn.com/fast-casual/zaxbys-gets-into-the-holiday-spirit-with-merch-store-displays",
+      "image": null
     }
   ]
 }

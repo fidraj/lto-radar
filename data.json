@@ -8853,7 +8853,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.nrn.com/quick-service/kfc-adds-a-12th-spice-for-dune-partnership",
-      "image": null
+      "image": "kfc-dune-part-three-12th-spice-meal.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",
@@ -8875,7 +8876,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.nrn.com/quick-service/subway-launches-promotion-tied-to-marvel-rivals-video-game",
-      "image": null
+      "image": "subway-marvel-rivals-path-to-doomsday-costume-code-promotion.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",
@@ -8886,7 +8888,8 @@
       "endDate": "while supplies last",
       "status": "upcoming",
       "source": "https://www.licenseglobal.com/food-beverages/dunkin-partners-with-hasbro-on-play-doh-holiday-collection",
-      "image": null
+      "image": "dunkin-dunkin-x-play-doh-holiday-collection.jpg",
+      "imageAuto": true
     }
   ]
 }

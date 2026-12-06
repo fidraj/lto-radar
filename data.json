@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-05",
+  "researched": "2026-12-06",
   "items": [
     {
       "chain": "McDonald's",
@@ -748,7 +748,7 @@
       "status": "active",
       "source": "https://www.businesswire.com/news/home/20260601211848/en/SONIC-Debuts-the-$7-Big-Deal-Meal-Bringing-More-of-What-Guests-Want-for-Less",
       "image": "sonic-7-big-deal-meal.jpg",
-      "lastConfirmed": "2026-11-26"
+      "lastConfirmed": "2026-12-06"
     },
     {
       "chain": "Arby's",
@@ -1316,7 +1316,7 @@
       "status": "active",
       "source": "https://www.businesswire.com/news/home/20260518500381/en/SONIC-Expands-Its-Refreshers-Platform-Adding-Frozen-Refreshers-Featuring-a-Brand-New-Watermelon-Peach-Flavor",
       "image": "sonic-frozen-refreshers-incl-new-watermelon-peach.jpg",
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-06"
     },
     {
       "chain": "Dunkin'",
@@ -3213,7 +3213,7 @@
       "image": "pizza-hut-10-any-pizza-deal.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-11-24"
+      "lastConfirmed": "2026-12-06"
     },
     {
       "chain": "Pizza Hut",
@@ -3541,7 +3541,7 @@
       "image": "domino-s-perfect-combo-deal-19-99.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-10-30",
+      "lastConfirmed": "2026-12-06",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2012-06-18",
@@ -3626,7 +3626,7 @@
       "image": "raising-cane-s-raising-cane-s-x-gigapet.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-06",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2025-11-19",
@@ -4257,7 +4257,7 @@
       "source": "https://www.prnewswire.com/news-releases/burger-king-introduces-latest-innovation-inspired-by-guest-feedback--new-chicken-nuggets-and-sauces-302858841.html",
       "image": "burger-king-new-chicken-nuggets-sauces.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-12-06"
     },
     {
       "chain": "KFC",
@@ -5416,7 +5416,7 @@
       "status": "active",
       "source": "https://www.restaurantonline.co.uk/Article/2026/11/18/raising-canes-adds-four-more-sites-to-uk-pipeline/",
       "image": "raising-cane-s-uk-expansion-announcement-piccadilly-circus-london.jpg",
-      "lastConfirmed": "2026-11-28",
+      "lastConfirmed": "2026-12-06",
       "imageAuto": true
     },
     {
@@ -5464,7 +5464,7 @@
       "status": "active",
       "source": "https://news.popeyes.com/blog-posts/popeyes-introduces-that-chicken-from-popeyes-a-bold-new-brand-campaign-inspired-by-the-real-louisiana-kitchen",
       "image": "popeyes-that-chicken-from-popeyes-brand-campaign.jpg",
-      "lastConfirmed": "2026-10-30",
+      "lastConfirmed": "2026-12-06",
       "imageAuto": true
     },
     {
@@ -5491,15 +5491,15 @@
     },
     {
       "chain": "Taco Bell",
-      "item": "Butter Chicken Taco (Global Taco Vote winner)",
-      "description": "Shredded slow-roasted chicken in tomato cream sauce with onion, cilantro, lettuce and cheddar in a fried chalupa shell; won Taco Bell's global fan vote over Thailand's Kickin' Chicken Taco. No confirmed launch date yet.",
+      "item": "Butter Chicken Chalupa (Global Taco Vote winner)",
+      "description": "Shredded slow-roasted chicken in tomato cream sauce with onion, cilantro, lettuce and cheddar in a fried chalupa shell; won Taco Bell's global fan vote over Thailand's Kickin' Chicken Taco. Officially named Butter Chicken Chalupa; launches nationwide Dec 10, 2026 as part of Taco Bell's first Global Taco Exchange, alongside a companion Butter Chicken Quesadilla.",
       "category": "taco",
-      "startDate": null,
+      "startDate": "2026-12-10",
       "endDate": null,
       "status": "upcoming",
-      "source": "https://www.tacobell.com/newsroom/two-global-fan-favorite-tacos-one-fan-decision",
+      "source": "https://www.tacobell.com/newsroom/global-taco-exchange-butter-chicken-chalupa",
       "image": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-06"
     },
     {
       "chain": "Dunkin'",
@@ -6114,7 +6114,7 @@
       "status": "active",
       "source": "https://www.foxnews.com/food-drink/wendys-revives-nostalgic-yellow-packaging-decades-away",
       "image": null,
-      "lastConfirmed": "2026-12-01"
+      "lastConfirmed": "2026-12-06"
     },
     {
       "chain": "Taco Bell",
@@ -8451,12 +8451,12 @@
       "description": "Holiday tie-in with Peanuts/Snoopy: adult 'Peanuts Pack' served in a collectible Snoopy Doghouse Box with choice of flame-grilled Whopper with Cheese or 10-pc Chicken Nuggets (served with new Woodstock Golden Ranch dipping sauce), new Charlie Brown Loaded Potato Tots, a medium drink, and a collectible Snoopy beanie (brown doghouse design or red Santa-hat design); plus new Snoopy Cookies & Creme Pie dessert (chocolate cookie crust, vanilla creme filling, holiday sprinkles, chocolate cookie crumbles). Peanuts King Jr. Meal (hamburger, cheeseburger, or 4-pc nuggets with applesauce or fries) includes one of 8 collectible Peanuts toys. Announced Nov 19, 2026 for a Dec 1, 2026 nationwide launch at participating restaurants; pricing and end date not yet announced.",
       "category": "event",
       "startDate": "2026-12-01",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.qsrmagazine.com/story/burger-king-brings-snoopy-and-the-peanuts-gang-to-its-menu/",
       "image": "burger-king-peanuts-snoopy-holiday-menu-peanuts-pack-peanuts-king-jr-meal.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-05"
+      "lastConfirmed": "2026-12-06"
     },
     {
       "chain": "Sonic",
@@ -8842,6 +8842,50 @@
       "endDate": "2026-12-12",
       "status": "active",
       "source": "https://www.nrn.com/fast-casual/zaxbys-gets-into-the-holiday-spirit-with-merch-store-displays",
+      "image": null
+    },
+    {
+      "chain": "KFC",
+      "item": "Dune: Part Three \"12th Spice\" Meal",
+      "description": "KFC adds a 12th spice (inspired by the film's \"melange\") to its secret blend of 11 herbs & spices for a Warner Bros. Dune: Part Three tie-in; meal includes Original Recipe Tenders, Secret Recipe Fries, and a blue-raspberry Fremen Blue Lemonade in a collectible cup.",
+      "category": "chicken",
+      "startDate": "2026-11-30",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.nrn.com/quick-service/kfc-adds-a-12th-spice-for-dune-partnership",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Butter Chicken Quesadilla",
+      "description": "Companion item to the Butter Chicken Chalupa from Taco Bell's first Global Taco Exchange with Taco Bell India: a quesadilla filled with the same butter chicken mixture, a mozzarella/pepper jack/cheddar blend, and Creamy Jalapeño Sauce.",
+      "category": "food",
+      "startDate": "2026-12-10",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.tacobell.com/newsroom/global-taco-exchange-butter-chicken-chalupa",
+      "image": null
+    },
+    {
+      "chain": "Subway",
+      "item": "Marvel Rivals \"Path to Doomsday\" Costume Code Promotion",
+      "description": "Qualifying purchases via the Subway app/site earn a redeemable code for an exclusive in-game costume recolor (Thor, Black Panther, or Magneto) in NetEase's Marvel Rivals, tied to a Dec. 12 in-person \"Portal Echo\" event at a Los Angeles Subway.",
+      "category": "event",
+      "startDate": "2026-12-03",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.nrn.com/quick-service/subway-launches-promotion-tied-to-marvel-rivals-video-game",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Dunkin' x Play-Doh Holiday Collection",
+      "description": "Hasbro merch collab sold exclusively via DunkinRunsOnMerch.com: Play-Doh-branded MUNCHKINS Bucket, tumblers, storage tin, and donut play set, with $2 per item sold donated to Dunkin's Joy in Childhood Foundation.",
+      "category": "event",
+      "startDate": "2026-12-07",
+      "endDate": "while supplies last",
+      "status": "upcoming",
+      "source": "https://www.licenseglobal.com/food-beverages/dunkin-partners-with-hasbro-on-play-doh-holiday-collection",
       "image": null
     }
   ]

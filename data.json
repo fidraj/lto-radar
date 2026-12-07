@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-06",
+  "researched": "2026-12-07",
   "items": [
     {
       "chain": "McDonald's",
@@ -2885,11 +2885,11 @@
     {
       "chain": "McDonald's",
       "item": "McValue Under $3 Menu & $4 Breakfast Meal Deal",
-      "description": "Nationwide value platform: an Under $3 Menu (Sausage McMuffin, Sausage Biscuit, Sausage Burrito, Hash Browns, or medium McCafé coffee for breakfast; McChicken, McDouble, 4-pc Chicken McNuggets, small fries, or medium soft drink for lunch/dinner) plus a $4 Breakfast Meal Deal (Sausage McMuffin or Sausage Biscuit with hash browns and a small McCafé coffee). Launched nationwide and still running as of mid-August 2026.",
+      "description": "Nationwide value platform: an Under $3 Menu (Sausage McMuffin, Sausage Biscuit, Sausage Burrito, Hash Browns, or medium McCafé coffee for breakfast; McChicken, McDouble, 4-pc Chicken McNuggets, small fries, or medium soft drink for lunch/dinner) plus a $4 Breakfast Meal Deal (Sausage McMuffin or Sausage Biscuit with hash browns and a small McCafé coffee). Launched nationwide and still running as of mid-August 2026. Update: multiple outlets (Fox Business, Fortune, AP) describe this as a standing nationwide value menu rather than a rotating LTO, so its endDate is set to its own launch day per the board's LTO-only scope.",
       "category": "food",
       "startDate": "2026-04-21",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-04-21",
+      "status": "ended",
       "source": "https://www.today.com/food/restaurants/mcdonalds-3-dollar-and-less-value-menu-2026-rcna266383",
       "image": "mcdonald-s-mcvalue-under-3-menu-4-breakfast-meal-deal.jpg",
       "imageUrl": null,
@@ -6107,14 +6107,14 @@
     {
       "chain": "Wendy's",
       "item": "Nostalgic Yellow Packaging Return",
-      "description": "Wendy's is reintroducing its iconic 1960s-90s yellow color scheme across burger wrappers, fry cartons, cups, nugget boxes and other packaging, rolling out location-by-location starting Sept 28, 2026; the chain says the look will run through 2027, a response to years of fan requests for the throwback design (Wendy's switched to red-and-white branding in the early 1990s).",
+      "description": "Wendy's is reintroducing its iconic 1960s-90s yellow color scheme across burger wrappers, fry cartons, cups, nugget boxes and other packaging, rolling out location-by-location starting Sept 28, 2026; Nerdist and Stacker report the regular red-and-white packaging returns in early 2027 (estimated endDate used: end of Jan 2027); a response to years of fan requests for the throwback design (Wendy's switched to red-and-white branding in the early 1990s).",
       "category": "event",
       "startDate": "2026-09-28",
-      "endDate": null,
+      "endDate": "2027-01-31",
       "status": "active",
       "source": "https://www.foxnews.com/food-drink/wendys-revives-nostalgic-yellow-packaging-decades-away",
       "image": null,
-      "lastConfirmed": "2026-12-06"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Taco Bell",
@@ -6145,11 +6145,11 @@
     {
       "chain": "Taco Bell",
       "item": "Grilled Steak (or Chicken) Three Cheese Taco (regional test)",
-      "description": "'Sonoran-style' soft taco test: warm flour tortilla grilled with a three-cheese (mozzarella/pepper jack/cheddar) blend, filled with grilled marinated steak or slow-roasted chicken, Creamy Jalapeño Sauce, seasoned potato crispies, pico de gallo and chile-lime seasoning; $4.49. Testing only in select Nashville-area locations as of September 2026, no nationwide confirmation.",
+      "description": "'Sonoran-style' soft taco test: warm flour tortilla grilled with a three-cheese (mozzarella/pepper jack/cheddar) blend, filled with grilled marinated steak or slow-roasted chicken, Creamy Jalapeño Sauce, seasoned potato crispies, pico de gallo and chile-lime seasoning; $4.49. Testing only in select Nashville-area locations as of September 2026, no nationwide confirmation. Likely superseded/ended when Taco Bell launched its new Carne Asada Cantina protein test in the same Nashville market starting 2026-11-12 (estimated endDate).",
       "category": "taco",
       "startDate": "2026-09-01",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-11-12",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/09/taco-bell-tests-new-grilled-steak-three-cheese-taco.html",
       "image": "taco-bell-grilled-steak-or-chicken-three-cheese-taco-regional-test.jpg",
       "imageAuto": true,
@@ -6786,50 +6786,50 @@
     {
       "chain": "Starbucks",
       "item": "Tiramisu Velvet Latte & Tiramisu Velvet Cold Brew",
-      "description": "New holiday espresso drink (hot/iced) topped with mascarpone cold foam and a coffee-cocoa dusting, inspired by tiramisu; part of the 2026 holiday menu launch.",
+      "description": "New holiday espresso drink (hot/iced) topped with mascarpone cold foam and a coffee-cocoa dusting, inspired by tiramisu; part of the 2026 holiday menu launch. (estimated endDate: Starbucks' next seasonal Winter Menu launches 2027-01-06, which typically retires the prior holiday lineup.)",
       "category": "drink",
       "startDate": "2026-11-05",
-      "endDate": null,
+      "endDate": "2027-01-05",
       "status": "active",
       "source": "https://www.foodnetwork.com/fn-dish/news/starbucks-announces-2026-holiday-menu",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Starbucks",
       "item": "Apple Pomegranate Refresher (+ Snowy Apple coconutmilk variant)",
-      "description": "New non-coffee holiday Refresher with apple flavor and pomegranate-flavored pearls; part of the 2026 holiday menu launch.",
+      "description": "New non-coffee holiday Refresher with apple flavor and pomegranate-flavored pearls; part of the 2026 holiday menu launch. (estimated endDate: Starbucks' next seasonal Winter Menu launches 2027-01-06, which typically retires the prior holiday lineup.)",
       "category": "drink",
       "startDate": "2026-11-05",
-      "endDate": null,
+      "endDate": "2027-01-05",
       "status": "active",
       "source": "https://www.foodnetwork.com/fn-dish/news/starbucks-announces-2026-holiday-menu",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Starbucks",
       "item": "Braised Short Rib Grilled Cheese",
-      "description": "New savory bakery-case sandwich added for the 2026 holiday menu launch.",
+      "description": "New savory bakery-case sandwich added for the 2026 holiday menu launch. (estimated endDate: Starbucks' next seasonal Winter Menu launches 2027-01-06, which typically retires the prior holiday lineup.)",
       "category": "food",
       "startDate": "2026-11-05",
-      "endDate": null,
+      "endDate": "2027-01-05",
       "status": "active",
       "source": "https://www.foodnetwork.com/fn-dish/news/starbucks-announces-2026-holiday-menu",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Starbucks",
       "item": "Turkey & Stuffing Sandwich (updated recipe)",
-      "description": "Returning holiday sandwich with an updated recipe, part of the 2026 holiday menu launch.",
+      "description": "Returning holiday sandwich with an updated recipe, part of the 2026 holiday menu launch. (estimated endDate: Starbucks' next seasonal Winter Menu launches 2027-01-06, which typically retires the prior holiday lineup.)",
       "category": "food",
       "startDate": "2026-11-05",
-      "endDate": null,
+      "endDate": "2027-01-05",
       "status": "active",
       "source": "https://www.foodnetwork.com/fn-dish/news/starbucks-announces-2026-holiday-menu",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Chipotle",
@@ -6893,14 +6893,14 @@
     {
       "chain": "Starbucks",
       "item": "Bearista Cake Pop",
-      "description": "New fall/holiday bakery item shaped like the collectible Bearista character (from the viral Bearista Cold Cup); part of Starbucks' 2026 holiday menu launch.",
+      "description": "New fall/holiday bakery item shaped like the collectible Bearista character (from the viral Bearista Cold Cup); part of Starbucks' 2026 holiday menu launch. (estimated endDate: Starbucks' next seasonal Winter Menu launches 2027-01-06, which typically retires the prior holiday lineup.)",
       "category": "dessert",
       "startDate": "2026-11-05",
-      "endDate": null,
+      "endDate": "2027-01-05",
       "status": "active",
       "source": "https://about.starbucks.com/?p=292725",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Starbucks",
@@ -7606,7 +7606,7 @@
       "source": "https://news.dunkindonuts.com/news/dunkin-holiday-menu-november-2026",
       "image": "dunkin-cookie-butter-holiday-lineup.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Dunkin'",
@@ -7619,7 +7619,7 @@
       "source": "https://news.dunkindonuts.com/news/dunkin-holiday-menu-november-2026",
       "image": "dunkin-toasted-white-chocolate-holiday-lineup.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Dunkin'",
@@ -7738,11 +7738,11 @@
       "description": "Icy slush blending merry cherry and sweet vanilla flavors, layered with SONIC's creamy vanilla soft serve and topped with a cherry; part of SONIC's winter 2026 lineup (app-exclusive early access Oct 26, nationwide Nov 2).",
       "category": "drink",
       "startDate": "2026-11-02",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": "sonic-santa-slush-float.jpg",
-      "lastConfirmed": "2026-11-07",
+      "lastConfirmed": "2026-12-07",
       "imageAuto": true
     },
     {
@@ -7751,11 +7751,11 @@
       "description": "Hand-smashed Angus beef patty (double or triple) topped with melty smoked gouda, crispy bacon and black pepper aioli; new winter 2026 burger platform item (app-exclusive early access Oct 26, nationwide Nov 2).",
       "category": "burger",
       "startDate": "2026-11-02",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": "sonic-smoked-gouda-and-bacon-sonic-smasher.jpg",
-      "lastConfirmed": "2026-11-07",
+      "lastConfirmed": "2026-12-07",
       "imageAuto": true
     },
     {
@@ -7764,11 +7764,11 @@
       "description": "Holiday fountain drink made with Sprite/Sprite Zero and cranberry syrup, tied to Coca-Cola's seasonal releases; part of SONIC's winter 2026 lineup (app-exclusive early access Oct 26, nationwide Nov 2).",
       "category": "drink",
       "startDate": "2026-11-02",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": null,
-      "lastConfirmed": "2026-11-07"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Sonic",
@@ -7776,11 +7776,11 @@
       "description": "Holiday fountain drink made with Coke/Coke Zero, vanilla syrup and sweet cream, tied to Coca-Cola's seasonal releases; part of SONIC's winter 2026 lineup (app-exclusive early access Oct 26, nationwide Nov 2).",
       "category": "drink",
       "startDate": "2026-11-02",
-      "endDate": null,
+      "endDate": "while supplies last",
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": null,
-      "lastConfirmed": "2026-11-07"
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Taco Bell",
@@ -8031,7 +8031,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.moneytalksnews.com/starbucks-mcdonalds-dunkin-more-offering-new-holiday-menu-items/",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Dunkin'",
@@ -8814,24 +8815,26 @@
     {
       "chain": "Starbucks",
       "item": "Iced Caramel Brulée Cream Chai",
-      "description": "Chai tea with caramel brulée sauce and caramel brulée bits; new drink in Starbucks' 2026 holiday menu, launching Nov 5 nationwide.",
+      "description": "Chai tea with caramel brulée sauce and caramel brulée bits; new drink in Starbucks' 2026 holiday menu, launching Nov 5 nationwide. (estimated endDate: Starbucks' next seasonal Winter Menu launches 2027-01-06, which typically retires the prior holiday lineup.)",
       "category": "drink",
       "startDate": "2026-11-05",
-      "endDate": null,
+      "endDate": "2027-01-05",
       "status": "active",
       "source": "https://about.starbucks.com/stories/2026/starbucks-holiday-menu-is-coming-to-town-nov-5/",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Starbucks",
       "item": "Iced Sugar Cookie Cream Matcha",
-      "description": "Matcha with sugar cookie cream cold foam and red and green sprinkles; new drink in Starbucks' 2026 holiday menu, launching Nov 5 nationwide.",
+      "description": "Matcha with sugar cookie cream cold foam and red and green sprinkles; new drink in Starbucks' 2026 holiday menu, launching Nov 5 nationwide. (estimated endDate: Starbucks' next seasonal Winter Menu launches 2027-01-06, which typically retires the prior holiday lineup.)",
       "category": "drink",
       "startDate": "2026-11-05",
-      "endDate": null,
+      "endDate": "2027-01-05",
       "status": "active",
       "source": "https://about.starbucks.com/stories/2026/starbucks-holiday-menu-is-coming-to-town-nov-5/",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-07"
     },
     {
       "chain": "Zaxby's",
@@ -8870,10 +8873,10 @@
     {
       "chain": "Subway",
       "item": "Marvel Rivals \"Path to Doomsday\" Costume Code Promotion",
-      "description": "Qualifying purchases via the Subway app/site earn a redeemable code for an exclusive in-game costume recolor (Thor, Black Panther, or Magneto) in NetEase's Marvel Rivals, tied to a Dec. 12 in-person \"Portal Echo\" event at a Los Angeles Subway.",
+      "description": "Qualifying purchases via the Subway app/site earn a redeemable code for an exclusive in-game costume recolor (Thor, Black Panther, or Magneto) in NetEase's Marvel Rivals, tied to a Dec. 12 in-person \"Portal Echo\" event at a Los Angeles Subway. Runs through Jan. 20, 2027 (or while the 450,000 codes last); code redemption deadline is Feb. 4, 2027.",
       "category": "event",
       "startDate": "2026-12-03",
-      "endDate": "while supplies last",
+      "endDate": "2027-01-20",
       "status": "active",
       "source": "https://www.nrn.com/quick-service/subway-launches-promotion-tied-to-marvel-rivals-video-game",
       "image": "subway-marvel-rivals-path-to-doomsday-costume-code-promotion.jpg",
@@ -8890,6 +8893,28 @@
       "source": "https://www.licenseglobal.com/food-beverages/dunkin-partners-with-hasbro-on-play-doh-holiday-collection",
       "image": "dunkin-dunkin-x-play-doh-holiday-collection.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Domino's",
+      "item": "Spicy Chicken Bacon Ranch Pizza",
+      "description": "11th specialty pizza added to the lineup as part of Domino's \"Treat Yo Self\" campaign with Retta: spicy chicken, bacon and a ranch-drizzle finish. Launched 2025-11-10; still listed as an active specialty pizza in Domino's Nov 28-Dec 7, 2026 Cyber Monday promotion, so it appears to have become a permanent specialty-menu addition rather than a rotating LTO; endDate is set to its own launch day per the board's LTO-only scope.",
+      "category": "food",
+      "startDate": "2025-11-10",
+      "endDate": "2025-11-10",
+      "status": "ended",
+      "source": "https://ir.dominos.com/node/24066",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Free Holiday Tote Giveaway",
+      "description": "Free limited-edition holiday tote (one of three colors/designs) with purchase of a half-dozen or more donuts at participating locations, while supplies last. Single-day redemption event on Dec. 18, 2026.",
+      "category": "event",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-18",
+      "status": "active",
+      "source": "https://www.moneytalksnews.com/dunkin-launches-sugar-cookie-milk-more-holiday-drinks/",
+      "image": null
     }
   ]
 }

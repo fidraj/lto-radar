@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-07",
+  "researched": "2026-12-08",
   "items": [
     {
       "chain": "McDonald's",
@@ -1217,7 +1217,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/mcdonalds-usa-enters-the-world-of-energy-with-red-bull-dragonberry-energizer-302847669.html",
       "image": "mcdonald-s-red-bull-dragonberry-energizer.jpg",
-      "lastConfirmed": "2026-11-23"
+      "lastConfirmed": "2026-12-08"
     },
     {
       "chain": "Taco Bell",
@@ -1324,11 +1324,10 @@
       "description": "48-oz 'bucket' filled with a customer's choice of Dunkin' iced coffee or Refresher (e.g. Cherry Lime Rickey Refresher, Pink Pineapple Sparkling Refresher, Iced Coffee with Peanut Swirl), $12.99; companion cup-holder accessory available to Boosted Rewards members online.",
       "category": "drink",
       "startDate": "2026-08-07",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-08-18",
+      "status": "ended",
       "source": "https://news.dunkindonuts.com/blog/iced-beverage-buckets-august-2026",
-      "image": "dunkin-iced-beverage-buckets.jpg",
-      "lastConfirmed": "2026-10-22"
+      "image": "dunkin-iced-beverage-buckets.jpg"
     },
     {
       "chain": "Burger King",
@@ -2177,7 +2176,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/back-for-good-popeyes-makes-fan-favorite-chicken-wraps-a-permanent-menu-offering-and-debuts-new-blackened-ranch-flavor-302760814.html",
       "image": "popeyes-honey-bbq-chicken-sandwich-honey-bbq-bacon-cheese-sandwich.jpg",
-      "lastConfirmed": "2026-10-30"
+      "lastConfirmed": "2026-12-08"
     },
     {
       "chain": "Dairy Queen",
@@ -4252,12 +4251,11 @@
       "description": "Reformulated 100% white-meat chicken nuggets (crispier breading, juicier marinade, new box) plus a new Special Savory Sauce (creamy, mayo-forward with ketchup) and a refreshed dipping sauce lineup nationwide. Oct 2026 reviews (The Takeout, Tasting Table) confirm the nuggets and refreshed Honey Mustard/Buffalo/Sweet & Sour sauces are a permanent recipe change, not a rotating LTO; only the new Special Savory Sauce is explicitly called limited-time, with no discontinuation signal found for it as of Oct 22.",
       "category": "chicken",
       "startDate": "2026-09-01",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-09-01",
+      "status": "ended",
       "source": "https://www.prnewswire.com/news-releases/burger-king-introduces-latest-innovation-inspired-by-guest-feedback--new-chicken-nuggets-and-sauces-302858841.html",
       "image": "burger-king-new-chicken-nuggets-sauces.jpg",
-      "imageAuto": true,
-      "lastConfirmed": "2026-12-06"
+      "imageAuto": true
     },
     {
       "chain": "KFC",
@@ -4675,11 +4673,10 @@
       "description": "Three new fall bakery items debuting alongside the Aerocano: Apple Crumble Mini Pie (tender apples, buttery streusel), Pecan Mini Pie (toasted pecans, caramelized sweetness), and Pumpkin Mini Pie (creamy pumpkin, warm fall spices).",
       "category": "dessert",
       "startDate": "2026-09-29",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-11-26",
+      "status": "ended",
       "source": "https://about.starbucks.com/stories/2026/starbucks-to-add-the-aerocano-and-mini-pies-to-the-fall-lineup-sept-29/",
-      "image": null,
-      "lastConfirmed": "2026-10-31"
+      "image": null
     },
     {
       "chain": "Zaxby's",
@@ -5829,11 +5826,10 @@
       "description": "Limited-edition fall drinkware/merch drop tied to the Pumpkin Spice Latte's return: PSL-themed cups, mugs and a hat, sold at US coffeehouses while supplies last.",
       "category": "event",
       "startDate": "2026-08-25",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-11-04",
+      "status": "ended",
       "source": "https://about.starbucks.com/stories/2026/pumpkin-spice-latte-fans-this-ones-for-you-starbucks-unveils-psl-society-merchandise/",
-      "image": null,
-      "lastConfirmed": "2026-10-22"
+      "image": null
     },
     {
       "chain": "KFC",
@@ -6200,7 +6196,7 @@
       "source": "https://www.prnewswire.com/news-releases/kfc-debuts-open-house-in-mckinney-bringing-the-kentucky-fried-comeback-to-life-302888504.html",
       "image": "kfc-open-house-concept-restaurant-mckinney-tx.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-09"
+      "lastConfirmed": "2026-12-08"
     },
     {
       "chain": "Burger King",
@@ -6536,7 +6532,7 @@
       "source": "https://www.atlantanewsfirst.com/2026/09/23/mcdonalds-roll-out-85-billion-overhaul-heres-what-is-changing-your-local-restaurant/",
       "image": "mcdonald-s-hand-breaded-chicken-wings-strips-sandwich-regional-test.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-25"
+      "lastConfirmed": "2026-12-08"
     },
     {
       "chain": "Starbucks",
@@ -7322,7 +7318,7 @@
       "source": "https://www.fastfoodpost.com/taco-bell-launches-new-double-dipping-burritos-and-chicken-crunchadillas-nationwide/",
       "image": "taco-bell-crunchadilla-classic-sriracha-chicken.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-30"
+      "lastConfirmed": "2026-12-08"
     },
     {
       "chain": "Chick-fil-A",

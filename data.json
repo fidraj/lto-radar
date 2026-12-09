@@ -1348,7 +1348,7 @@
       "category": "food",
       "startDate": "2026-03-10",
       "endDate": null,
-      "status": "active",
+      "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
       "image": null
     },
@@ -1359,7 +1359,7 @@
       "category": "dessert",
       "startDate": "2026-03-10",
       "endDate": null,
-      "status": "active",
+      "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
       "image": null
     },
@@ -1575,7 +1575,7 @@
       "category": "food",
       "startDate": "2026-03-10",
       "endDate": null,
-      "status": "active",
+      "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
       "image": null
     },
@@ -2963,7 +2963,7 @@
       "category": "drink",
       "startDate": "2026-03-10",
       "endDate": null,
-      "status": "active",
+      "status": "upcoming",
       "source": "https://www.cookist.com/taco-bell-unveils-20-new-menu-items-for-2026-and-makes-nacho-fries-permanent/",
       "image": null,
       "imageUrl": null
@@ -4145,7 +4145,7 @@
       "category": "food",
       "startDate": "2026-03-10",
       "endDate": null,
-      "status": "active",
+      "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
       "image": null
     },
@@ -4807,17 +4807,17 @@
       "status": "active",
       "source": "https://news.dunkindonuts.com/news/dunkin-and-febreze-limited-edition-scent-collection-september-2026",
       "image": "dunkin-febreze-x-dunkin-scent-collection.jpg",
-      "lastConfirmed": "2026-10-22",
+      "lastConfirmed": "2026-12-09",
       "imageAuto": true
     },
     {
       "chain": "Dunkin'",
       "item": "HEAD x Dunkin' Tennis Merch Collection (\"Serve, Sip, Swing\")",
-      "description": "Limited-edition tennis-inspired merch collection centered on two HEAD x Dunkin' tennis bags ($99 each) in Dunkin's orange-and-pink colors, dropping exclusively on DunkinRunsOnMerch.com while supplies last. Part of the same Tennis Takeover campaign as the separately-tracked one-day Mini Tennis Can giveaway. Re-verified Oct 22, 2026: no news found of the collection selling out or being pulled from DunkinRunsOnMerch.com.",
+      "description": "Limited-edition tennis-inspired merch collection centered on two HEAD x Dunkin' tennis bags ($99 each) in Dunkin's orange-and-pink colors, dropping exclusively on DunkinRunsOnMerch.com while supplies last. Part of the same Tennis Takeover campaign as the separately-tracked one-day Mini Tennis Can giveaway. Re-verified Oct 22, 2026: no news found of the collection selling out or being pulled from DunkinRunsOnMerch.com. Best-estimate endDate: tied to Dunkin's tennis-season campaign (US Open final weekend); no official discontinuation date found for this while-supplies-last online merch drop, but the campaign window has clearly closed by Dec 2026.",
       "category": "event",
       "startDate": "2026-09-04",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-09-14",
+      "status": "ended",
       "source": "https://news.dunkindonuts.com/blog/serve-sip-swing-dunkin-tennis-merch-collection-september-2026",
       "image": "dunkin-head-x-dunkin-tennis-merch-collection-serve-sip-swing.jpg",
       "lastConfirmed": "2026-10-22",
@@ -6615,7 +6615,7 @@
       "category": "food",
       "startDate": "2026-03-10",
       "endDate": null,
-      "status": "active",
+      "status": "upcoming",
       "source": "https://www.13newsnow.com/article/news/nation-world/taco-bell-new-menu-items-2026/507-1d87630a-69a9-4159-b1a8-006e2684a3fc",
       "image": null
     },
@@ -6715,7 +6715,7 @@
       "category": "food",
       "startDate": "2026-03-10",
       "endDate": null,
-      "status": "active",
+      "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
       "image": null
     },
@@ -8886,7 +8886,7 @@
       "category": "event",
       "startDate": "2026-12-07",
       "endDate": "while supplies last",
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.licenseglobal.com/food-beverages/dunkin-partners-with-hasbro-on-play-doh-holiday-collection",
       "image": "dunkin-dunkin-x-play-doh-holiday-collection.jpg",
       "imageAuto": true

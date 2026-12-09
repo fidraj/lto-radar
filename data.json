@@ -8933,7 +8933,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.qsrweb.com/news/popeyes-introduces-cajun-dip-sandwich-and-gravy/",
-      "image": null
+      "image": "popeyes-cajun-gravy-by-the-pint.jpg",
+      "imageAuto": true
     }
   ]
 }

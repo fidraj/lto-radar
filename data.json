@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-09",
+  "researched": "2026-12-10",
   "items": [
     {
       "chain": "McDonald's",
@@ -5493,10 +5493,10 @@
       "category": "taco",
       "startDate": "2026-12-10",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.tacobell.com/newsroom/global-taco-exchange-butter-chicken-chalupa",
       "image": null,
-      "lastConfirmed": "2026-12-06"
+      "lastConfirmed": "2026-12-10"
     },
     {
       "chain": "Dunkin'",
@@ -8379,9 +8379,10 @@
       "category": "drink",
       "startDate": "2026-12-10",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-10"
     },
     {
       "chain": "Chick-fil-A",
@@ -8780,7 +8781,7 @@
       "category": "food",
       "startDate": "2026-11-30",
       "endDate": "2026-12-09",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.nrn.com/quick-service/domino-s-cuts-pizza-prices-in-half-for-digital-orders",
       "image": "domino-s-50-off-all-menu-priced-pizzas-cyber-monday-early-december.jpg",
       "imageAuto": true
@@ -8863,9 +8864,10 @@
       "category": "food",
       "startDate": "2026-12-10",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.tacobell.com/newsroom/global-taco-exchange-butter-chicken-chalupa",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-10"
     },
     {
       "chain": "Subway",
@@ -8935,6 +8937,28 @@
       "source": "https://www.qsrweb.com/news/popeyes-introduces-cajun-dip-sandwich-and-gravy/",
       "image": "popeyes-cajun-gravy-by-the-pint.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Winter 2027 Menu (Pistachio drinks, zero-sugar Refreshers, protein breakfast items)",
+      "description": "Starbucks' winter menu refresh arriving Jan. 4, 2027, led by pistachio-flavored drinks (including an Iced Pistachio Cream Shaken Espresso), new zero-sugar Refresher flavors, and new protein-forward breakfast food; accompanied by a Lunar New Year 'Year of the Goat' merch collection.",
+      "category": "drink",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Blue Cannon Ball Refresher",
+      "description": "New Refresher flavor joining Starbucks' Jan. 2027 winter lineup shortly after the main launch; follows an earlier MrBeast/Beast Games 'Cannon Ball' flavor tested in Latin America and the Caribbean in early 2026.",
+      "category": "drink",
+      "startDate": "2027-01-12",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
     }
   ]
 }

@@ -7714,8 +7714,9 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://sporked.com/?p=81012",
-      "image": null,
-      "lastConfirmed": "2026-11-07"
+      "image": "arby-s-deep-fried-turkey-club.jpg",
+      "lastConfirmed": "2026-11-07",
+      "imageAuto": true
     },
     {
       "chain": "Zaxby's",

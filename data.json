@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-10",
+  "researched": "2026-12-11",
   "items": [
     {
       "chain": "McDonald's",
@@ -869,11 +869,11 @@
     {
       "chain": "Dairy Queen",
       "item": "Toasted Marshmallow Mocha Coffee Cooler",
-      "description": "New fall sip: cold brew blended with DQ soft serve and ice, cupscaped with cocoa fudge, whipped topping garnish. Limited time starting Aug 31.",
+      "description": "New fall sip: cold brew blended with DQ soft serve and ice, cupscaped with cocoa fudge, whipped topping garnish. Limited time starting Aug 31. Ended 2026-11-01 (inferred: launched alongside the Pumpkin Pie Blizzard and French Silk Pie Blizzard in DQ's Aug 31 fall wave, both of which confirmed-ended 2026-11-01; no separate end-date source found for this specific item).",
       "category": "drink",
       "startDate": "2026-08-31",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-11-01",
+      "status": "ended",
       "source": "https://news.dairyqueen.com/announcements/details/2026/DQ-is-Kicking-Off-Fall-Flavor-Season-with-the-NEW-Caramel-Apple-Cheesecake-BLIZZARD-Treat-and-More-Seasonal-Treats-Coming-Soon-/default.aspx",
       "image": null,
       "lastConfirmed": "2026-11-11"
@@ -1217,7 +1217,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/mcdonalds-usa-enters-the-world-of-energy-with-red-bull-dragonberry-energizer-302847669.html",
       "image": "mcdonald-s-red-bull-dragonberry-energizer.jpg",
-      "lastConfirmed": "2026-12-08"
+      "lastConfirmed": "2026-12-11"
     },
     {
       "chain": "Taco Bell",
@@ -1344,9 +1344,9 @@
     {
       "chain": "Taco Bell",
       "item": "Cheesy G Sliders",
-      "description": "Smaller take on the Cheesy Gordita Crunch: soft flatbread wrapped around a fried corn shell with cheeses, lettuce, pico de gallo and chipotle sauce; choice of steak or chicken. Announced at Live Más Live 2026 reveal (March 10, 2026, Peacock special). Individual nationwide rollout date not independently confirmed as of Dec 2026.",
+      "description": "Smaller take on the Cheesy Gordita Crunch: soft flatbread wrapped around a fried corn shell with cheeses, lettuce, pico de gallo and chipotle sauce; choice of steak or chicken. Announced at Live Más Live 2026 reveal (March 10, 2026, Peacock special). Individual nationwide rollout date never confirmed despite repeated research passes through Dec 2026; startDate nulled since March 10, 2026 was only the group-reveal date at Live Mas Live, not a confirmed per-item launch.",
       "category": "food",
-      "startDate": "2026-03-10",
+      "startDate": null,
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
@@ -1355,9 +1355,9 @@
     {
       "chain": "Taco Bell",
       "item": "Mountain Dew Baja Midnight Pie",
-      "description": "Baja Blast-inspired dessert pie announced at Live Más Live 2026 reveal (March 10, 2026, Peacock special). Individual nationwide rollout date not independently confirmed as of Dec 2026.",
+      "description": "Baja Blast-inspired dessert pie announced at Live Más Live 2026 reveal (March 10, 2026, Peacock special). Individual nationwide rollout date never confirmed despite repeated research passes through Dec 2026; startDate nulled since March 10, 2026 was only the group-reveal date at Live Mas Live, not a confirmed per-item launch.",
       "category": "dessert",
-      "startDate": "2026-03-10",
+      "startDate": null,
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
@@ -1571,9 +1571,9 @@
     {
       "chain": "Taco Bell",
       "item": "Firecracker Burrito",
-      "description": "Part of the 2026 menu lineup announced at Live Más Live 2026 reveal (March 10, 2026); described by some coverage as an experimental item not necessarily confirmed for an immediate nationwide release. Individual rollout date not independently confirmed as of Dec 2026.",
+      "description": "Part of the 2026 menu lineup announced at Live Más Live 2026 reveal (March 10, 2026); described by some coverage as an experimental item not necessarily confirmed for an immediate nationwide release. Individual rollout date never confirmed despite repeated research passes through Dec 2026; startDate nulled since March 10, 2026 was only the group-reveal date at Live Mas Live, not a confirmed per-item launch.",
       "category": "food",
-      "startDate": "2026-03-10",
+      "startDate": null,
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
@@ -2256,7 +2256,7 @@
       "status": "active",
       "source": "https://about.starbucks.com/press/2026/exploring-the-future-of-refreshment-with-sparkling-refresher-and-spritz/",
       "image": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-11"
     },
     {
       "chain": "Sonic",
@@ -2297,7 +2297,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/burger-king-expands-its-iconic-original-chicken-sandwich-lineup-with-two-bold-new-flavors-302818370.html",
       "image": "burger-king-loaded-jalape-o-original-chicken-sandwich.jpg",
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-11"
     },
     {
       "chain": "Burger King",
@@ -2309,7 +2309,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/burger-king-expands-its-iconic-original-chicken-sandwich-lineup-with-two-bold-new-flavors-302818370.html",
       "image": "burger-king-club-original-chicken-sandwich.jpg",
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-11"
     },
     {
       "chain": "Domino's",
@@ -2959,9 +2959,9 @@
     {
       "chain": "Taco Bell",
       "item": "Salt & Straw Tacolate Chiller",
-      "description": "Salt & Straw collab chiller announced at Live Más Live 2026 reveal (March 10, 2026). Note: a related, separately-dated Salt & Straw Churro Ice Cream Taco + Choco-Waffle Chiller launched Sept 1, 2026 - may be the realized nationwide version of this announced item; kept as a distinct entry since not confirmed identical. Individual rollout date not independently confirmed as of Dec 2026.",
+      "description": "Salt & Straw collab chiller announced at Live Más Live 2026 reveal (March 10, 2026). Note: a related, separately-dated Salt & Straw Churro Ice Cream Taco + Choco-Waffle Chiller launched Sept 1, 2026 - may be the realized nationwide version of this announced item; kept as a distinct entry since not confirmed identical. Individual rollout date never confirmed despite repeated research passes through Dec 2026; startDate nulled since March 10, 2026 was only the group-reveal date at Live Mas Live, not a confirmed per-item launch.",
       "category": "drink",
-      "startDate": "2026-03-10",
+      "startDate": null,
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.cookist.com/taco-bell-unveils-20-new-menu-items-for-2026-and-makes-nacho-fries-permanent/",
@@ -3244,7 +3244,7 @@
       "source": "https://rollingout.com/2026/08/11/mcdonalds-unveils-bold-new-drink-menu-17/",
       "imageUrl": null,
       "image": null,
-      "lastConfirmed": "2026-11-23"
+      "lastConfirmed": "2026-12-11"
     },
     {
       "chain": "Burger King",
@@ -4141,9 +4141,9 @@
     {
       "chain": "Taco Bell",
       "item": "Queso Cracked Cantina Bowl",
-      "description": "Part of the 2026 menu lineup announced at Live Más Live 2026 reveal (March 10, 2026). Individual nationwide rollout date not independently confirmed as of Dec 2026.",
+      "description": "Part of the 2026 menu lineup announced at Live Más Live 2026 reveal (March 10, 2026). Individual nationwide rollout date never confirmed despite repeated research passes through Dec 2026; startDate nulled since March 10, 2026 was only the group-reveal date at Live Mas Live, not a confirmed per-item launch.",
       "category": "food",
-      "startDate": "2026-03-10",
+      "startDate": null,
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
@@ -5093,11 +5093,11 @@
     {
       "chain": "Wingstop",
       "item": "Lemon Pepper Trio (Chili Crunch & Chili Glaze)",
-      "description": "Two new variants join the Original Lemon Pepper: Lemon Pepper Chili Crunch (dry rub finished with crispy Korean chili crunch) and Lemon Pepper Chili Glaze (citrusy glaze with sweet heat, topped with chili crunch). Early access for Club Wingstop members Sept 10, nationwide Sept 15, tied to football season kickoff.",
+      "description": "Two new variants join the Original Lemon Pepper: Lemon Pepper Chili Crunch (dry rub finished with crispy Korean chili crunch) and Lemon Pepper Chili Glaze (citrusy glaze with sweet heat, topped with chili crunch). Early access for Club Wingstop members Sept 10, nationwide Sept 15, tied to football season kickoff. Estimated end ~2026-10-15 based on Wingstop's typical 4-5 week flavor-drop cadence seen elsewhere in this lineup (e.g. Carolina Gold, Sweet Heat Chamoy); no hard end-date source found, best estimate only.",
       "category": "chicken",
       "startDate": "2026-09-10",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-10-15",
+      "status": "ended",
       "source": "https://www.prnewswire.com/news-releases/wingstop-kicks-off-football-season-with-new-lemon-pepper-trio-and-its-first-ever-wing-pass-302872818.html",
       "image": "wingstop-lemon-pepper-trio-chili-crunch-chili-glaze.jpg",
       "imageAuto": true,
@@ -6532,7 +6532,7 @@
       "source": "https://www.atlantanewsfirst.com/2026/09/23/mcdonalds-roll-out-85-billion-overhaul-heres-what-is-changing-your-local-restaurant/",
       "image": "mcdonald-s-hand-breaded-chicken-wings-strips-sandwich-regional-test.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-08"
+      "lastConfirmed": "2026-12-11"
     },
     {
       "chain": "Starbucks",
@@ -6613,7 +6613,7 @@
       "item": "Flamin' Hot Nacho Fries variant & Doritos Cool Ranch/Flamin' Hot Dusted Nuggets",
       "description": "Officially announced (not leaked) at the Live Más Live 2026 reveal (March 10, 2026) as part of a chicken-nugget lineup alongside the already-tracked Diablo Dusted Crispy Chicken Nuggets: Flamin' Hot Nacho Fries paired with Flamin' Hot Nacho Cheese sauce, plus Doritos Cool Ranch Dusted and Flamin' Hot Dusted Crispy Chicken Nuggets. Individual nationwide rollout date not independently confirmed as of Dec 2026; some items in the lineup have already launched (see Diablo Dusted Crispy Chicken Nuggets, separately tracked) while others remain unconfirmed.",
       "category": "food",
-      "startDate": "2026-03-10",
+      "startDate": null,
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.13newsnow.com/article/news/nation-world/taco-bell-new-menu-items-2026/507-1d87630a-69a9-4159-b1a8-006e2684a3fc",
@@ -6711,9 +6711,9 @@
     {
       "chain": "Taco Bell",
       "item": "Fire Queso Sauce Packet",
-      "description": "Edible sauce packet announced at Live Más Live 2026 reveal (March 10, 2026) as part of a sauce-packet/dessert lineup. Individual rollout date not independently confirmed as of Dec 2026.",
+      "description": "Edible sauce packet announced at Live Más Live 2026 reveal (March 10, 2026) as part of a sauce-packet/dessert lineup. Individual rollout date never confirmed despite repeated research passes through Dec 2026; startDate nulled since March 10, 2026 was only the group-reveal date at Live Mas Live, not a confirmed per-item launch.",
       "category": "food",
-      "startDate": "2026-03-10",
+      "startDate": null,
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.tacobell.com/newsroom/live-mas-live-2026-reveal",
@@ -8941,8 +8941,8 @@
     },
     {
       "chain": "Starbucks",
-      "item": "Winter 2027 Menu (Pistachio drinks, zero-sugar Refreshers, protein breakfast items)",
-      "description": "Starbucks' winter menu refresh arriving Jan. 4, 2027, led by pistachio-flavored drinks (including an Iced Pistachio Cream Shaken Espresso), new zero-sugar Refresher flavors, and new protein-forward breakfast food; accompanied by a Lunar New Year 'Year of the Goat' merch collection.",
+      "item": "Winter 2027 Menu (Salted Maple Latte, Blueberry Cream drinks, Arctic Berry Refresher Zero)",
+      "description": "Starbucks' winter menu refresh arriving Jan. 4, 2027: Salted Maple Latte (hot/iced) and Iced Salted Maple Cream Matcha; Iced Blueberry Pancake Latte, Iced Blueberry Cream Chai and Iced Double Blueberry Cream Matcha; Arctic Berry Refresher Zero (blueberry-pomegranate, zero-sugar, in classic/energy/caffeine-free versions); plus food - Mini Maple Protein Pancakes, Three Cheese and Egg Sandwich, and Protein Oatmeal. (Corrected 2026-12-11: the prior description had mistakenly carried over pistachio drinks/zero-sugar Refreshers language from Starbucks' Winter 2026 menu a year earlier - same source, different year's lineup.)",
       "category": "drink",
       "startDate": "2027-01-04",
       "endDate": null,
@@ -8959,6 +8959,17 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Nacho Fries & Supreme Nacho Fries (made permanent)",
+      "description": "On \"Nacho Fries Forever Day,\" Taco Bell made the original Nacho Fries ($2.69) a permanent menu item nationwide and added a new permanent Supreme Nacho Fries ($3.69) topped with seasoned beef, nacho cheese sauce, spicy ranch, sour cream, diced tomatoes and a 3-cheese blend. Board tracks LTOs only, so closed out on its permanent-menu launch date.",
+      "category": "food",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-10",
+      "status": "ended",
+      "source": "https://www.qsrmagazine.com/news/taco-bell-makes-nacho-fries-a-permanent-menu-item/",
       "image": null
     }
   ]

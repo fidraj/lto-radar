@@ -7822,8 +7822,9 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://sporked.com/article/jack-in-the-box-is-launching-avengers-doomsday-meals-and-magnets-plus-returning-menu-favorites/",
-      "image": null,
-      "lastConfirmed": "2026-11-07"
+      "image": "jack-in-the-box-doomsday-dipping-box.jpg",
+      "lastConfirmed": "2026-11-07",
+      "imageAuto": true
     },
     {
       "chain": "Dairy Queen",

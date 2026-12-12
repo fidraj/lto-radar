@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-11",
+  "researched": "2026-12-12",
   "items": [
     {
       "chain": "McDonald's",
@@ -5401,7 +5401,8 @@
       "endDate": "2027-01-03",
       "status": "active",
       "source": "https://www.complex.com/life/a/anne-erickson/dairy-queen-announced-new-blizzard",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-12"
     },
     {
       "chain": "Raising Cane's",
@@ -8688,7 +8689,7 @@
       "category": "donut",
       "startDate": "2026-11-27",
       "endDate": "2026-12-11",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.qsrmagazine.com/food/beverage/dunkin-to-celebrate-black-friday-with-free-donuts-and-limited-edition-merchandise/",
       "image": null
     },
@@ -8970,6 +8971,28 @@
       "endDate": "2026-12-10",
       "status": "ended",
       "source": "https://www.qsrmagazine.com/news/taco-bell-makes-nacho-fries-a-permanent-menu-item/",
+      "image": null
+    },
+    {
+      "chain": "Krispy Kreme",
+      "item": "Day of the Dozens 2026",
+      "description": "Annual one-day offer: buy any dozen doughnuts at regular price and get a second Original Glazed dozen for $1, at participating US shops and drive-thrus (limit 2 dozen in shop, 1 dozen online with promo code \"12\").",
+      "category": "donut",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "status": "active",
+      "source": "https://investors.krispykreme.com/news-releases/news-release-details/more-merrier-krispy-kremer-brings-back-annual-day-dozens-offer",
+      "image": null
+    },
+    {
+      "chain": "Krispy Kreme",
+      "item": "Holiday Sweater Free Doughnut Day",
+      "description": "Guests who wear a holiday sweater to a participating US Krispy Kreme shop on Dec 18, 2026 get one free Original Glazed or Classic Assorted Ring doughnut, no purchase necessary, one per person while supplies last.",
+      "category": "donut",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "status": "upcoming",
+      "source": "https://parade.com/food/krispy-kreme-is-bringing-back-its-1-dozen-doughnut-deal-for-one-day-only-on-dec-12",
       "image": null
     }
   ]

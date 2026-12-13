@@ -9016,7 +9016,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/taco-bell-launches-birria-dipping-quesadilla-and-brings-back-shredded-beef-nacho-fries/",
-      "image": null
+      "image": "taco-bell-shredded-beef-nacho-fries-dec-2026-return.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",
@@ -9027,7 +9028,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.tastingtable.com/2342874/taco-bell-december-2026-new-items-review",
-      "image": null
+      "image": "taco-bell-chicken-enchilada-burrito.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",
@@ -9038,7 +9040,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.mashed.com/2342823/taco-bell-ghost-pepper-quesarito-birria-quesadilla-review/",
-      "image": null
+      "image": "taco-bell-ghost-pepper-quesarito.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Starbucks",

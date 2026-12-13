@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-12",
+  "researched": "2026-12-13",
   "items": [
     {
       "chain": "McDonald's",
@@ -1737,11 +1737,11 @@
       "description": "Crispy chicken, chipotle sauce, bacon and melted cheese in a warm burrito, nationwide.",
       "category": "food",
       "startDate": "2026-07-23",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-09-17",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/07/new-taco-bell-crispy-chicken-chipotle-bacon-melt-burrito.html",
       "image": "taco-bell-crispy-chicken-chipotle-bacon-melt-burrito.jpg",
-      "lastConfirmed": "2026-10-24"
+      "lastConfirmed": "2026-12-13"
     },
     {
       "chain": "Taco Bell",
@@ -8994,6 +8994,116 @@
       "endDate": "2026-12-18",
       "status": "upcoming",
       "source": "https://parade.com/food/krispy-kreme-is-bringing-back-its-1-dozen-doughnut-deal-for-one-day-only-on-dec-12",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Birria Dipping Quesadilla",
+      "description": "Rolled quesadilla with slow-braised shredded beef, melty cheese, onion, cilantro and Creamy Jalapeño sauce, served with a birria-inspired savory beef dipping broth; $5.49 standalone or in a $9 Discovery Luxe Box.",
+      "category": "food",
+      "startDate": "2026-12-10",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.tacobell.com/newsroom/birria-dipping-quesadilla",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Shredded Beef Nacho Fries (Dec 2026 return)",
+      "description": "Shredded Beef Nacho Fries return to the menu alongside the December 2026 Birria Dipping Quesadilla launch. Distinct from the earlier May 2026 run of the same item.",
+      "category": "food",
+      "startDate": "2026-12-10",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.qsrmagazine.com/news/taco-bell-launches-birria-dipping-quesadilla-and-brings-back-shredded-beef-nacho-fries/",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Chicken Enchilada Burrito",
+      "description": "New $3 item added to Taco Bell's Luxe Value Menu (10 items at $3 or less).",
+      "category": "food",
+      "startDate": "2026-12-10",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.tastingtable.com/2342874/taco-bell-december-2026-new-items-review",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Ghost Pepper Quesarito",
+      "description": "New spicy quesarito, part of Taco Bell's December 2026 menu drop alongside the Birria Dipping Quesadilla.",
+      "category": "food",
+      "startDate": "2026-12-10",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.mashed.com/2342823/taco-bell-ghost-pepper-quesarito-birria-quesadilla-review/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Iced Pistachio Cream Shaken Espresso",
+      "description": "Blonde Espresso with brown sugar, cinnamon, oat milk and pistachio cold foam; part of Starbucks' winter menu arriving Jan 4, 2027.",
+      "category": "drink",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Iced Salted Maple Cream Matcha",
+      "description": "New winter 2027 matcha drink paired with the Salted Maple Latte launch, arriving Jan 4, 2027.",
+      "category": "drink",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Snow Owl Cake Pop",
+      "description": "New winter-themed cake pop in Starbucks' Jan 4, 2027 winter lineup.",
+      "category": "dessert",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Cookie Butter Bite",
+      "description": "New limited-time bakery item in Starbucks' Jan 4, 2027 winter menu.",
+      "category": "dessert",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Egg White, Turkey Sausage & Swiss Egg Bites",
+      "description": "New limited-time breakfast egg bites accompanying Starbucks' Jan 4, 2027 winter menu, distinct from the 2026 Truffle Mushroom & Brie Egg Bites.",
+      "category": "food",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Peppermint Mocha Holiday Lineup (Cloud Latte, Coffee Chiller, returning Signature Latte)",
+      "description": "New Peppermint Mocha Cloud Latte (espresso, whole milk, Peppermint Mocha Swirl, Sweet Cold Foam and hot chocolate powder) and a frozen Peppermint Mocha Coffee Chiller, plus the return of the classic Peppermint Mocha Signature Latte, part of Dunkin's second 2026 holiday-menu wave.",
+      "category": "drink",
+      "startDate": "2026-12-01",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.foodnetwork.com/fn-dish/news/i-tried-dunkin-holiday-menu-2026",
       "image": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-13",
+  "researched": "2026-12-14",
   "items": [
     {
       "chain": "McDonald's",
@@ -2983,14 +2983,14 @@
     {
       "chain": "Taco Bell",
       "item": "Salt & Straw Churro Ice Cream Taco + Choco-Waffle Chiller",
-      "description": "New Churro Ice Cream in a crispy waffle-cone shell, finished with puffed rice and dark-chocolate coating (~$3.99), nationwide at Taco Bell restaurants starting Sept 1, 2026; a companion Choco-Waffle Chiller drink is exclusive to Live Más Café locations. Distinct from the still-unlaunched 'Salt & Straw Tacolate Chiller' teased at Live Más Live. Rewards members can enter a Tuesday Drops sweepstakes Sept 8 for a limited-edition cooler.",
+      "description": "New Churro Ice Cream in a crispy waffle-cone shell, finished with puffed rice and dark-chocolate coating (~$3.99), nationwide at Taco Bell restaurants starting Sept 1, 2026; a companion Choco-Waffle Chiller drink is exclusive to Live Más Café locations. Distinct from the still-unlaunched 'Salt & Straw Tacolate Chiller' teased at Live Más Live. Rewards members got a final-chance Tuesday Drops sweepstakes Sept 8 before it left the menu.",
       "category": "dessert",
       "startDate": "2026-09-01",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-09-08",
+      "status": "ended",
       "source": "https://www.tacobell.com/newsroom/salt-and-straw",
       "image": null,
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-12-14"
     },
     {
       "chain": "Dunkin'",
@@ -8615,6 +8615,17 @@
       "source": "https://www.wendys.com/adoption/frosty-key-tags",
       "image": "wendy-s-frosty-key-tags-2027.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Wendy's",
+      "item": "Wendy's Shop (official merch store launch)",
+      "description": "Wendy's first-ever official online merchandise store (shop.wendys.com): a 'Vintage Collection' of retro uniform- and packaging-inspired apparel plus a 'Core Collection' of hats, hoodies and tees featuring Frosty and Hot n' Crispy Fries branding, alongside collectibles like a Frosty ornament, a fries-shaped puzzle and a water bottle. Online-only, limited first drop, while supplies last.",
+      "category": "event",
+      "startDate": "2026-11-23",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.qsrmagazine.com/food/burgers/wendys-launches-its-first-merch-store/",
+      "image": null
     },
     {
       "chain": "Dunkin'",

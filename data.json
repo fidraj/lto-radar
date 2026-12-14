@@ -8625,7 +8625,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.qsrmagazine.com/food/burgers/wendys-launches-its-first-merch-store/",
-      "image": null
+      "image": "wendy-s-wendy-s-shop-official-merch-store-launch.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",

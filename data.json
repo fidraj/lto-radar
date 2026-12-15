@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-14",
+  "researched": "2026-12-15",
   "items": [
     {
       "chain": "McDonald's",
@@ -3540,7 +3540,7 @@
       "image": "domino-s-perfect-combo-deal-19-99.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-12-06",
+      "lastConfirmed": "2026-12-15",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2012-06-18",
@@ -4735,7 +4735,7 @@
       "status": "active",
       "source": "https://news.dairyqueen.com/announcements/details/2026/Sweet-Meets-Heat-DQ-Introduces-New-Swicy-Menu-Featuring-FlameThrower-Chicken-Strips-Soft-Serve-Dipping-Sauce--Refreshing-Lemonade-Beverages/default.aspx",
       "image": "dairy-queen-flamethrower-chicken-strip-basket-swicy-chicken-strip-sandwich.jpg",
-      "lastConfirmed": "2026-11-11",
+      "lastConfirmed": "2026-12-15",
       "imageAuto": true
     },
     {
@@ -4898,8 +4898,8 @@
       "description": "New dip trio (Strip Dip creamy tangy black-pepper dip, Ghost Pepper Dip, house-made Hidden Valley Ranch) served with a $6.99 four-piece Chicken Strip Basket (Original or FlameThrower strips), fries and a drink; tied to a college-football season ad push.",
       "category": "chicken",
       "startDate": "2026-08-31",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-11-01",
+      "status": "ended",
       "source": "https://www.businesswire.com/news/home/20260831819447/en/Dairy-Queen-Kicks-Off-Football-Season-with-$6.99-DQ-Chicken-Strip-Basket-Deal-and-NEW-MVP-Dip-Lineup",
       "image": null,
       "lastConfirmed": "2026-11-11"
@@ -6525,7 +6525,7 @@
     {
       "chain": "McDonald's",
       "item": "Hand-Breaded Chicken (wings, strips, sandwich) (regional test)",
-      "description": "McDonald's is quietly testing hand-breaded chicken wings, strips, and a sandwich at a handful of Chicago-area locations, part of an $8.5B modernization push; the company plans to expand the pilot to roughly 200 US/Ireland restaurants in early 2027.",
+      "description": "McDonald's is testing hand-breaded chicken wings, strips, and a sandwich at select U.S. markets, including Chicago-area locations and, per a late-Nov 2026 franchisee report, Baton Rouge, LA and the Tucson, AZ area; part of an $8.5B modernization push. McDonald's and franchisee coverage describe plans to expand the pilot to roughly 200 US/Ireland restaurants in early 2027.",
       "category": "chicken",
       "startDate": "2026-09-23",
       "endDate": null,
@@ -6533,7 +6533,7 @@
       "source": "https://www.atlantanewsfirst.com/2026/09/23/mcdonalds-roll-out-85-billion-overhaul-heres-what-is-changing-your-local-restaurant/",
       "image": "mcdonald-s-hand-breaded-chicken-wings-strips-sandwich-regional-test.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-11"
+      "lastConfirmed": "2026-12-15"
     },
     {
       "chain": "Starbucks",
@@ -7958,7 +7958,7 @@
       "status": "active",
       "source": "https://www.entrepreneur.com/buying-a-franchise/popeyes-sales-have-fallen-7-quarters-in-a-row-now-its-scaling-back-this-fan-favorite",
       "image": null,
-      "lastConfirmed": "2026-11-14"
+      "lastConfirmed": "2026-12-15"
     },
     {
       "chain": "Chipotle",
@@ -8180,7 +8180,8 @@
       "endDate": "2027-01-11",
       "status": "active",
       "source": "https://www.franchising.com/news/20261116_wendys_invites_fans_to_unfreeze_the_season_with_its_new_holiday_box.html",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-15"
     },
     {
       "chain": "Wendy's",
@@ -8275,7 +8276,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/mcdonald-s-is-giving-out-socks-again-this-time-with-a-home-alone-meal",
       "image": "mcdonald-s-home-alone-meal-little-nero-s-pizza-mcshaker-fries.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-15"
     },
     {
       "chain": "McDonald's",
@@ -8287,7 +8289,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/mcdonald-s-is-giving-out-socks-again-this-time-with-a-home-alone-meal",
       "image": "mcdonald-s-everything-sundae-mcflurry.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-15"
     },
     {
       "chain": "McDonald's",
@@ -8457,7 +8460,7 @@
       "source": "https://www.qsrmagazine.com/story/burger-king-brings-snoopy-and-the-peanuts-gang-to-its-menu/",
       "image": "burger-king-peanuts-snoopy-holiday-menu-peanuts-pack-peanuts-king-jr-meal.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-06"
+      "lastConfirmed": "2026-12-15"
     },
     {
       "chain": "Sonic",
@@ -9119,6 +9122,72 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.foodnetwork.com/fn-dish/news/i-tried-dunkin-holiday-menu-2026",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Loaded Steak & Jalapeño Nacho Fries",
+      "description": "Nacho Fries topped with grilled marinated steak, nacho cheese sauce, sliced jalapeños and creamy jalapeño sauce; returned nationwide for a limited time around Nov 12, 2026 alongside the Cheesy Street Chalupas. Reported price ~$5.49 (one outlet lists $4.99; may vary by location).",
+      "category": "food",
+      "startDate": "2026-11-12",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://sporked.com/article/taco-bell-just-brought-back-this-spicy-twist-on-nacho-fries/",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Cheesy Street Chalupas (Nov 2026 return)",
+      "description": "Second 2026 return of the Cheesy Street Chalupas franchise (distinct from the already-tracked Aug 14 - Oct 15, 2025 run): toasted cheddar Street Chalupa shells with slow-roasted chicken or steak. Relaunched nationwide around Nov 12, 2026 alongside the returning Loaded Steak & Jalapeño Nacho Fries; no confirmed end date found.",
+      "category": "taco",
+      "startDate": "2026-11-12",
+      "endDate": null,
+      "status": "active",
+      "source": "https://sporked.com/article/taco-bell-finally-brought-back-cheesy-street-chalupas/",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Fan Style Menu (fan-created items)",
+      "description": "Taco Bell handed menu creation to three fans in a collaborative partnership; their fan-created item(s) rolled out nationwide starting Nov 20, 2026. Per Taco Bell's own newsroom headline ('By the Fans, for the Fans: Taco Bell Launches the Fan Style Menu, Bringing Fan Creations Nationwide'); specific item names/prices not independently confirmed beyond the newsroom headline in this research pass.",
+      "category": "event",
+      "startDate": "2026-11-20",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.tacobell.com/newsroom/taco-bell-launches-the-fan-style-menu",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Banana Bread Donut, Banana Bread Munchkins & Banana Milk (regional/leaked, unconfirmed)",
+      "description": "Rumored banana-themed menu wave reported via content creator @markie_devo and picked up by food-news outlet Sporked: a Banana Bread Donut, Banana Bread Munchkins, a new Banana Milk drink, and the return of Sweet Black Pepper Seasoned Bacon. Rumored to launch nationwide Dec. 30, 2026. Not an official Dunkin' newsroom announcement as of this research pass -- treat as unconfirmed leak pending official confirmation.",
+      "category": "donut",
+      "startDate": "2026-12-30",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://sporked.com/article/get-a-sneak-peek-at-dunkins-january-2027-new-menu/",
+      "image": null
+    },
+    {
+      "chain": "Sonic",
+      "item": "Chocolate Peanut Butter Shake Made with Reese's",
+      "description": "Limited-time shake blending chocolate and peanut butter flavors with Reese's peanut butter, available nationwide at participating Sonic locations starting Feb. 2, 2026. No official end date was located in coverage; endDate is a best estimate based on Sonic's typical shake-LTO rotation length.",
+      "category": "drink",
+      "startDate": "2026-02-02",
+      "endDate": "2026-03-23",
+      "status": "ended",
+      "source": "https://www.fastfoodpost.com/sonic-introduces-new-chocolate-peanut-butter-shake-made-with-reeses",
+      "image": null
+    },
+    {
+      "chain": "Subway",
+      "item": "Sub Club Relaunch (Every Fourth Footlong Free)",
+      "description": "Subway revived its Sub Club loyalty program after ~20 years: members who bought any combination of 3 footlongs or 6 six-inch subs earned a free fourth footlong; existing MVP Rewards members were auto-migrated starting Dec 1, 2025. Early redeemers (by Dec 10, 2025) were also eligible for a sweepstakes ($10,000 or a full-size Subway oven). The free-footlong perk was discontinued and replaced by a 10-points-per-$1 system effective April 1, 2026.",
+      "category": "event",
+      "startDate": "2025-12-01",
+      "endDate": "2026-04-01",
+      "status": "ended",
+      "source": "https://newsroom.subway.com/2025-12-01-Sub-Club-Is-Back-and-Better-Than-Ever-at-Subway-R-,-Get-Every-Fourth-Footlong-Free",
       "image": null
     }
   ]

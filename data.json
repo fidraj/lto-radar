@@ -9144,7 +9144,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://sporked.com/article/taco-bell-finally-brought-back-cheesy-street-chalupas/",
-      "image": null
+      "image": "taco-bell-cheesy-street-chalupas-nov-2026-return.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",
@@ -9166,7 +9167,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://sporked.com/article/get-a-sneak-peek-at-dunkins-january-2027-new-menu/",
-      "image": null
+      "image": "dunkin-banana-bread-donut-banana-bread-munchkins-banana-milk-regional-leaked-unc.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Sonic",

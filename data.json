@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-15",
+  "researched": "2026-12-16",
   "items": [
     {
       "chain": "McDonald's",
@@ -1159,7 +1159,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/05/pizza-hut-new-crispy-parm-pan-pizza.html",
       "image": "pizza-hut-crispy-parm-pan-pizza.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-16"
     },
     {
       "chain": "Domino's",
@@ -3212,7 +3212,7 @@
       "image": "pizza-hut-10-any-pizza-deal.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-12-06"
+      "lastConfirmed": "2026-12-16"
     },
     {
       "chain": "Pizza Hut",
@@ -9190,6 +9190,50 @@
       "endDate": "2026-04-01",
       "status": "ended",
       "source": "https://newsroom.subway.com/2025-12-01-Sub-Club-Is-Back-and-Better-Than-Ever-at-Subway-R-,-Get-Every-Fourth-Footlong-Free",
+      "image": null
+    },
+    {
+      "chain": "McDonald's",
+      "item": "Disneyland Resort 70th Anniversary Happy Meal",
+      "description": "Collectible Happy Meal tie-in for Disneyland Resort's 70th anniversary: 70 total toys (Disney, Pixar, Marvel and Star Wars characters, one per year of the park's history), two toys per meal for 35 unique pairings. Nationwide at participating US restaurants Dec 2, 2025 - Jan 12, 2026, confirmed by ABC11, WDWNT, LaughingPlace and AllEars.",
+      "category": "event",
+      "startDate": "2025-12-02",
+      "endDate": "2026-01-12",
+      "status": "ended",
+      "source": "https://abc11.com/post/disney-mcdonalds-team-celebrate-disneylands-70th-anniversary-70-new-happy-meal-toys-available-december-2/18240786/",
+      "image": null
+    },
+    {
+      "chain": "Krispy Kreme",
+      "item": "Cozy Winter Seasonal Collection (Raspberry Cheesecake & 3 more)",
+      "description": "First of five planned 2026 seasonal doughnut lineups: four new \"cozy\" winter flavors including a Raspberry Cheesecake doughnut (raspberry icing, graham crunch, cheesecake-flavored buttercreme). Announced Jan 5, 2026, on sale nationwide at participating US shops starting Jan 6, 2026. No official end date found; endDate is a best estimate based on Krispy Kreme's typical 5-6 week seasonal-collection run.",
+      "category": "donut",
+      "startDate": "2026-01-06",
+      "endDate": "2026-02-16",
+      "status": "ended",
+      "source": "https://www.businesswire.com/news/home/20260105393225/en/KRISPY-KREME-Introduces-Cozy-Winter-Seasonal-Collection-Kicking-Off-Year-Round-Campaign-of-Limited-Time-Seasonal-Doughnuts",
+      "image": null
+    },
+    {
+      "chain": "Krispy Kreme",
+      "item": "Chocomania Collection (Hershey's, 2026 return)",
+      "description": "Returning collection of doughnuts glazed/filled with Hershey's chocolate, at participating US shops. Krispy Kreme's own Business Wire release gives a Jan 27 - Feb 1, 2026 window (six days), confirmed by multiple independent outlets.",
+      "category": "donut",
+      "startDate": "2026-01-27",
+      "endDate": "2026-02-01",
+      "status": "ended",
+      "source": "https://www.businesswire.com/news/home/20260126316595/en/KRISPY-KREME-Returns-Fan-Favorite-Chocomania-Collection-Featuring-All-New-Doughnuts-Glazed-with-HERSHEYS-Chocolate",
+      "image": null
+    },
+    {
+      "chain": "Krispy Kreme",
+      "item": "Krispy Kreme Boxed: Top 10 Doughnuts of 2026",
+      "description": "Year-end limited dozen bundling the 10 best-selling doughnuts from Krispy Kreme's US core menu (3x Original Glazed plus one each of the rest, including Chocolate Iced Glazed and Glazed Kreme Filled). Sold only Dec 3-6, 2026 at participating US shops.",
+      "category": "donut",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-06",
+      "status": "ended",
+      "source": "https://www.webull.com/news/16029390297179136",
       "image": null
     }
   ]

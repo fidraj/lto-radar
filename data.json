@@ -9149,11 +9149,11 @@
     },
     {
       "chain": "Taco Bell",
-      "item": "Fan Style Menu (fan-created items)",
-      "description": "Taco Bell handed menu creation to three fans in a collaborative partnership; their fan-created item(s) rolled out nationwide starting Nov 20, 2026. Per Taco Bell's own newsroom headline ('By the Fans, for the Fans: Taco Bell Launches the Fan Style Menu, Bringing Fan Creations Nationwide'); specific item names/prices not independently confirmed beyond the newsroom headline in this research pass.",
+      "item": "Fan Style Menu (California Crunchwrap, Cantina Craze, Burrito Bliss)",
+      "description": "Taco Bell handed menu creation to three fans; their fan-created items (California Crunchwrap, Cantina Craze, and Burrito Bliss) launched nationwide via app/kiosk on Nov 20, 2025 as a limited-time drop. Exact removal date not published; estimated end below.",
       "category": "event",
-      "startDate": "2026-11-20",
-      "endDate": null,
+      "startDate": "2025-11-20",
+      "endDate": "2026-01-15",
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-launches-the-fan-style-menu",
       "image": null

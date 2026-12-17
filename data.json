@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-16",
+  "researched": "2026-12-17",
   "items": [
     {
       "chain": "McDonald's",
@@ -55,8 +55,8 @@
       "description": "Seasonal fall pie with pumpkin and vanilla creme filling; tracked as returning in September, replacing the summer Blueberry & Creme Pie.",
       "category": "dessert",
       "startDate": "2026-08-29",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-11-15",
+      "status": "ended",
       "source": "https://pielocator.com/",
       "image": "mcdonald-s-pumpkin-creme-pie.jpg",
       "lastConfirmed": "2026-10-31"
@@ -94,7 +94,7 @@
       "status": "active",
       "source": "https://www.complex.com/life/a/anne-erickson/mcdonalds-popular-menu-item-returns",
       "image": "mcdonald-s-mcrib-phased-return.jpg",
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Burger King",
@@ -480,7 +480,7 @@
         "endDate": null,
         "note": "Aug 19 2026 verification recorded null dates because no launch date had been announced yet; startDate filled in 2026-10-18 from Taco Bell's own newsroom once the Live Mas Cafe launch was announced -- this extends, not contradicts, the original verification. Verified block itself updated 2026-10-21 to match (it previously still said startDate: null), which is what was causing CI's overwrite-check to re-flag this item every run even though the underlying change was legitimate and already explained here."
       },
-      "lastConfirmed": "2026-11-30"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Starbucks",
@@ -548,8 +548,8 @@
       "description": "Two new banana bread-inspired iced drinks with banana, cinnamon, and brown sugar flavors, launching with the fall 2026 menu. Re-verified Oct 22, 2026: unlike the rest of the Aug 25 fall lineup, QZ's fall-menu coverage specifically reports Starbucks confirming these two drinks remain available beyond the fall season, so no fall-end estimate is applied here (endDate left open).",
       "category": "drink",
       "startDate": "2026-08-25",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-08-25",
+      "status": "ended",
       "source": "https://about.starbucks.com/stories/2026/starbucks-announces-the-return-of-pumpkin-spice-latte-psl-aug-25-new-chaider-and-more-fall-favorites/",
       "image": "starbucks-iced-banana-bread-latte-iced-banana-bread-chai.jpg",
       "lastConfirmed": "2026-12-01"
@@ -1217,7 +1217,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/mcdonalds-usa-enters-the-world-of-energy-with-red-bull-dragonberry-energizer-302847669.html",
       "image": "mcdonald-s-red-bull-dragonberry-energizer.jpg",
-      "lastConfirmed": "2026-12-11"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Taco Bell",
@@ -1300,8 +1300,8 @@
       "description": "Refreshed value menu with four items at $1.99 each: Cheesy Baja Crispy Tender Wrap, Jr. Bacon Cheeseburger, Vanilla Soft Serve Cup, and Small Root Beer Float.",
       "category": "food",
       "startDate": "2026-06-01",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-06-01",
+      "status": "ended",
       "source": "https://www.businesswire.com/news/home/20260601211848/en/SONIC-Debuts-the-$7-Big-Deal-Meal-Bringing-More-of-What-Guests-Want-for-Less",
       "image": "sonic-1-99-value-menu.jpg",
       "lastConfirmed": "2026-11-22"
@@ -1369,8 +1369,8 @@
       "description": "Dessert collaboration with Milk Bar (3rd Taco Bell x Milk Bar collab): crispy empanada shell filled with cake-batter-flavored filling, topped with pink frosting and rainbow sprinkles; $3.49. Announced as part of Taco Bell's 2026 Live Más Live menu roadmap, launched nationwide Oct 15, 2026.",
       "category": "dessert",
       "startDate": "2026-10-15",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-10-28",
+      "status": "ended",
       "source": "https://www.tacobell.com/newsroom/taco-bell-milk-bar-reunite",
       "image": null,
       "lastConfirmed": "2026-10-31"
@@ -1415,8 +1415,8 @@
       "description": "First-ever limited-edition sauce: tangy, mayo-based Alabama-style white BBQ, joining Zaxby's signature sauce lineup as a side portion only (no bottles sold); promoted with Alabama native Rob Rausch. Small-batch release available in-restaurant, in the app, and on zaxbys.com — will not be restocked once sold out.",
       "category": "food",
       "startDate": "2026-08-04",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-10-15",
+      "status": "ended",
       "source": "https://www.prnewswire.com/news-releases/zaxbys-and-rob-rausch-bring-an-iconic-southern-flavor-to-fans-nationwide-with-limited-drop-of-alabama-white-bbq-sauce-302840598.html",
       "image": "zaxby-s-alabama-white-bbq-sauce-limited-drop.jpg",
       "lastConfirmed": "2026-11-11"
@@ -1671,7 +1671,7 @@
       "status": "active",
       "source": "https://parade.com/news/chipotle-just-started-testing-crispy-chicken-fans-want-it-nationwide",
       "image": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "McDonald's",
@@ -1729,7 +1729,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/07/taco-bell-new-pepper-jack-steak-nacho-fries.html",
       "image": "taco-bell-pepper-jack-steak-nacho-fries.jpg",
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Taco Bell",
@@ -1761,8 +1761,8 @@
       "description": "Sweet-chipotle-lime glazed crispy chicken offered in a taco, burrito or Crunchwrap; testing only near Salt Lake City, UT.",
       "category": "chicken",
       "startDate": "2026-06-01",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-11-15",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/06/taco-bell-tests-new-sweet-chipotle-lime-crispy-chicken.html",
       "image": "taco-bell-sweet-chipotle-lime-crispy-chicken-regional-test-unconfirmed.jpg",
       "lastConfirmed": "2026-11-05"
@@ -2148,8 +2148,8 @@
       "description": "Returning potato wedges in three varieties: Plain, Classic Sauced & Loaded (cheddar, cheese sauce, ranch, bacon), and a new Spicy Sauced & Loaded variety (cheddar, cheese sauce, bacon, Spicy Good Good Sauce, jalapeños); nationwide return confirmed around Aug 7, 2026.",
       "category": "food",
       "startDate": "2026-08-07",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-10-01",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/08/potato-wedges-are-back-at-jack-in-box.html",
       "image": "jack-in-the-box-sauced-loaded-potato-wedges-return.jpg",
       "lastConfirmed": "2026-11-11"
@@ -2176,7 +2176,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/back-for-good-popeyes-makes-fan-favorite-chicken-wraps-a-permanent-menu-offering-and-debuts-new-blackened-ranch-flavor-302760814.html",
       "image": "popeyes-honey-bbq-chicken-sandwich-honey-bbq-bacon-cheese-sandwich.jpg",
-      "lastConfirmed": "2026-12-08"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Dairy Queen",
@@ -2233,7 +2233,7 @@
       "status": "active",
       "source": "https://ir.dominos.com/news-releases/news-release-details/after-more-65-years-dominosr-launch-first-pizza-worthy-its-name",
       "image": "domino-s-the-domino-detroit-style-personal-pizza.jpg",
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Dunkin'",
@@ -2297,7 +2297,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/burger-king-expands-its-iconic-original-chicken-sandwich-lineup-with-two-bold-new-flavors-302818370.html",
       "image": "burger-king-loaded-jalape-o-original-chicken-sandwich.jpg",
-      "lastConfirmed": "2026-12-11"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Burger King",
@@ -2309,7 +2309,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/burger-king-expands-its-iconic-original-chicken-sandwich-lineup-with-two-bold-new-flavors-302818370.html",
       "image": "burger-king-club-original-chicken-sandwich.jpg",
-      "lastConfirmed": "2026-12-11"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Domino's",
@@ -2920,8 +2920,8 @@
       "description": "Officially confirmed Dragon Ball Super tie-in that launched in the US Sept 1, 2026 (already live internationally, e.g. Mongolia, in late Aug 2026). Confirmed elements: a Super Saiyan Sauce, Goku-themed cup, redesigned Dragon Ball crown, six kids'-meal collectible figures (base Goku, base Vegeta, Piccolo, Beerus, Super Saiyan Blue Goku, Super Saiyan Blue Vegeta), and a Dragon Ball Burst Lemonade (Mango Peach Lemonade with mango-flavored popping boba) as part of the Power Up Pack.",
       "category": "event",
       "startDate": "2026-09-01",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-10-15",
+      "status": "ended",
       "source": "https://www.cbr.com/dragon-ball-burger-king-super-saiyan-blue-goku-vegeta-collab/",
       "image": "burger-king-dragon-ball-super-collab-leaked-unconfirmed.jpg",
       "imageUrl": null,
@@ -3244,7 +3244,7 @@
       "source": "https://rollingout.com/2026/08/11/mcdonalds-unveils-bold-new-drink-menu-17/",
       "imageUrl": null,
       "image": null,
-      "lastConfirmed": "2026-12-11"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Burger King",
@@ -3414,7 +3414,7 @@
       "image": "taco-bell-melty-pepper-jack-steak-burrito.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Taco Bell",
@@ -3428,7 +3428,7 @@
       "image": "taco-bell-fresca-pepper-jack-steak-burrito.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Wingstop",
@@ -3758,7 +3758,7 @@
       "status": "active",
       "source": "https://www.foodbeast.com/news/pizza-huts-3-personal-pan-pizza-might-be-the-best-value-move-in-fast-food-right-now/",
       "image": "pizza-hut-3-tuesday-personal-pan-pizza.jpg",
-      "lastConfirmed": "2026-12-01",
+      "lastConfirmed": "2026-12-17",
       "imageAuto": true
     },
     {
@@ -4231,7 +4231,7 @@
       "source": "https://www.thetakeout.com/2231719/mcdonalds-fan-favorite-sauce-return-mighty-hot-sauce/",
       "image": "mcdonald-s-spicy-chicken-mcnuggets-mighty-hot-sauce-2026-return.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-25"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Pizza Hut",
@@ -4268,7 +4268,7 @@
       "source": "https://www.prnewswire.com/news-releases/kfc-debuts-new-hot-ranch-big-dip-taps-ishowspeed-to-bring-big-dip-energy-nationwide-302858454.html",
       "image": "kfc-hot-ranch-big-dip-double-crispy-hot-wings-returning.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Krispy Kreme",
@@ -4555,8 +4555,8 @@
       "description": "Potato wedges topped with cheddar sauce, bacon crumbles, Spicy Good Good Sauce and jalapenos; launched alongside a Plain Potato Wedges option as part of the Sauced & Loaded Potato Wedges return.",
       "category": "food",
       "startDate": "2026-08-07",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-10-01",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/08/potato-wedges-are-back-at-jack-in-box.html",
       "image": "jack-in-the-box-spicy-sauced-loaded-potato-wedges.jpg",
       "imageAuto": true,
@@ -4636,8 +4636,8 @@
       "description": "Brand-first new chip flavor made with real ingredients, no artificial colors/flavors/preservatives; Rewards-members-only early access Aug 31, all guests from Sept 4. Note: a $0-delivery-fee promo bundled in the same press release ran through Sept 13, 2026, but the chip itself remains on the menu with no announced end date (confirmed via multiple Sept-2026 sources).",
       "category": "food",
       "startDate": "2026-08-31",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-09-13",
+      "status": "ended",
       "source": "https://www.prnewswire.com/news-releases/chipotle-marks-a-brand-first-with-all-new-pollo-asado-and-the-debut-of-chili-lime-chips-302863254.html",
       "image": "chipotle-chili-lime-chips.jpg",
       "lastConfirmed": "2026-11-11",
@@ -5052,7 +5052,7 @@
       "source": "https://www.brandeating.com/2026/01/kfc-tests-new-zinger-sandwich.html",
       "image": "kfc-zinger-sandwich-regional-test-return.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-01"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Zaxby's",
@@ -5414,7 +5414,7 @@
       "status": "active",
       "source": "https://www.restaurantonline.co.uk/Article/2026/11/18/raising-canes-adds-four-more-sites-to-uk-pipeline/",
       "image": "raising-cane-s-uk-expansion-announcement-piccadilly-circus-london.jpg",
-      "lastConfirmed": "2026-12-06",
+      "lastConfirmed": "2026-12-17",
       "imageAuto": true
     },
     {
@@ -5462,7 +5462,7 @@
       "status": "active",
       "source": "https://news.popeyes.com/blog-posts/popeyes-introduces-that-chicken-from-popeyes-a-bold-new-brand-campaign-inspired-by-the-real-louisiana-kitchen",
       "image": "popeyes-that-chicken-from-popeyes-brand-campaign.jpg",
-      "lastConfirmed": "2026-12-06",
+      "lastConfirmed": "2026-12-17",
       "imageAuto": true
     },
     {
@@ -5791,8 +5791,8 @@
       "description": "King Jr. Meal blind-box toys featuring Hello Kitty, My Melody, Kuromi, Cinnamoroll and Keroppi, plus a limited golden Hello Kitty variant, at participating restaurants nationwide while supplies last. A one-day \"Golden Claw Machine\" event ran at a Downey, CA location Oct 23. Officially announced by Burger King Oct 19, 2026 (previously tracked as an unconfirmed leak before the official announcement).",
       "category": "event",
       "startDate": "2026-10-20",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-11-30",
+      "status": "ended",
       "source": "https://www.qsrmagazine.com/news/burger-king-and-hello-kitty-friends-partner-on-special-kids-meal/",
       "image": "burger-king-hello-kitty-friends-king-jr-meal-leaked-unconfirmed.jpg",
       "imageAuto": true,
@@ -5838,8 +5838,8 @@
       "description": "Test-market item: KFC's classic chicken pot pie reworked into a flaky handheld crust instead of a pie tin, ~$3.99, or $7.99 as a combo. Testing since late January 2026 in select SC/GA/AL/RI locations; no nationwide rollout announced.",
       "category": "food",
       "startDate": "2026-01-27",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-03-31",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/01/kfc-tests-new-handheld-pot-pie.html",
       "image": "kfc-handheld-pot-pie-regional-test-unconfirmed.jpg",
       "imageAuto": true,
@@ -5956,7 +5956,7 @@
       "status": "active",
       "source": "https://stories.inspirebrands.com/introducing-the-new-all-american-sonic-smasher-lineup-and-6-all-american-smasher-meal/",
       "image": "sonic-all-american-smasher-lineup-6-all-american-smasher-meal.jpg",
-      "lastConfirmed": "2026-11-22",
+      "lastConfirmed": "2026-12-17",
       "imageAuto": true
     },
     {
@@ -5981,7 +5981,7 @@
       "source": "https://www.tacobell.com/food/specialties/diablo-ranch-steak-nacho-fries",
       "image": "taco-bell-diablo-ranch-steak-nacho-fries.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-01"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Taco Bell",
@@ -6099,7 +6099,7 @@
       "source": "https://newsroom.subway.com/2026-09-21-Subway-R-Launches-New-Feed-Your-SUBconscious-TM-Brand-Platform-Starring-Will-Arnett-as-Americas-Inner-Voice,1",
       "image": "subway-feed-your-subconscious-brand-platform-will-arnett.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-01"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Wendy's",
@@ -6197,7 +6197,7 @@
       "source": "https://www.prnewswire.com/news-releases/kfc-debuts-open-house-in-mckinney-bringing-the-kentucky-fried-comeback-to-life-302888504.html",
       "image": "kfc-open-house-concept-restaurant-mckinney-tx.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-08"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Burger King",
@@ -6399,7 +6399,7 @@
       "status": "active",
       "source": "https://sporked.com/article/burger-king-texas-whopper-lineup/",
       "image": null,
-      "lastConfirmed": "2026-11-14"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Burger King",
@@ -6849,7 +6849,7 @@
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/kfc-satisfies-snacking-crazy-with-new-go-buckets-starting-at-3-49/",
       "image": null,
-      "lastConfirmed": "2026-11-26"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Krispy Kreme",
@@ -7213,7 +7213,7 @@
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion",
       "image": null,
-      "lastConfirmed": "2026-11-30"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Taco Bell",
@@ -7225,7 +7225,7 @@
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion",
       "image": null,
-      "lastConfirmed": "2026-11-30"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Taco Bell",
@@ -7237,7 +7237,7 @@
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-new-horchata-live-mas-cafe-expansion",
       "image": null,
-      "lastConfirmed": "2026-11-30"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "McDonald's",
@@ -7654,7 +7654,7 @@
       "source": "https://thecoconutmama.com/how-is-that-a-deal-mcdonalds-8-quarter-pounder-meal-divides-fans/",
       "image": "mcdonald-s-8-quarter-pounder-with-cheese-meal.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Zaxby's",
@@ -7699,8 +7699,8 @@
       "description": "Annual Thanksgiving-season return of Arby's deep-fried turkey line: thick-sliced deep-fried turkey breast piled with crispy onions, everything seasoning, Swiss cheese, Herb Spread, lettuce and tomato on a toasted brioche bun.",
       "category": "sandwich",
       "startDate": "2026-10-29",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-11-27",
+      "status": "ended",
       "source": "https://dexerto.com/food/arbys-brings-back-infuriatingly-good-deep-fried-turkey-gobbler-sandwich-for-thanksgiving-3422708",
       "image": "arby-s-deep-fried-turkey-gobbler.jpg",
       "imageAuto": true,
@@ -7712,8 +7712,8 @@
       "description": "Annual Thanksgiving-season companion to the Deep-Fried Turkey Gobbler: deep-fried turkey breast with a BLT-style treatment on a toasted bun.",
       "category": "sandwich",
       "startDate": "2026-10-29",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-11-27",
+      "status": "ended",
       "source": "https://sporked.com/?p=81012",
       "image": "arby-s-deep-fried-turkey-club.jpg",
       "lastConfirmed": "2026-11-07",
@@ -7740,7 +7740,7 @@
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": "sonic-santa-slush-float.jpg",
-      "lastConfirmed": "2026-12-07",
+      "lastConfirmed": "2026-12-17",
       "imageAuto": true
     },
     {
@@ -7753,7 +7753,7 @@
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": "sonic-smoked-gouda-and-bacon-sonic-smasher.jpg",
-      "lastConfirmed": "2026-12-07",
+      "lastConfirmed": "2026-12-17",
       "imageAuto": true
     },
     {
@@ -7766,7 +7766,7 @@
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": null,
-      "lastConfirmed": "2026-12-07"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Sonic",
@@ -7778,7 +7778,7 @@
       "status": "active",
       "source": "https://sporked.com/?p=80937",
       "image": null,
-      "lastConfirmed": "2026-12-07"
+      "lastConfirmed": "2026-12-17"
     },
     {
       "chain": "Taco Bell",
@@ -9234,6 +9234,17 @@
       "endDate": "2026-12-06",
       "status": "ended",
       "source": "https://www.webull.com/news/16029390297179136",
+      "image": null
+    },
+    {
+      "chain": "Sonic",
+      "item": "'Tis the Season to SONIC Holiday Campaign (w/ Chad Michael Murray)",
+      "description": "Holiday marketing campaign tied to Sonic's Nov 2 winter menu launch, fronted by actor Chad Michael Murray.",
+      "category": "event",
+      "startDate": "2026-11-02",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.qsrmagazine.com/food/beverage/sonic-teams-up-with-actor-chad-michael-murray-for-new-holiday-campaign/",
       "image": null
     }
   ]

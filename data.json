@@ -9258,7 +9258,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.nrn.com/quick-service/popeyes-tenders-back-in-the-spotlight-with-winter-residency",
-      "image": null
+      "image": "popeyes-chicken-tender-tower-winter-residency-at-the-snow-lodge-aspen.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",
@@ -9269,7 +9270,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.dexerto.com/food/dunkin-reveals-free-donut-giveaway-15-foot-tall-nutcracker-statue-3431099/",
-      "image": null
+      "image": "dunkin-donutcracker-statue-at-christmas-at-the-fort-steubenville-oh.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",

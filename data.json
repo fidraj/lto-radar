@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-17",
+  "researched": "2026-12-18",
   "items": [
     {
       "chain": "McDonald's",
@@ -1159,7 +1159,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/05/pizza-hut-new-crispy-parm-pan-pizza.html",
       "image": "pizza-hut-crispy-parm-pan-pizza.jpg",
-      "lastConfirmed": "2026-12-16"
+      "lastConfirmed": "2026-12-18"
     },
     {
       "chain": "Domino's",
@@ -1833,7 +1833,7 @@
       "status": "active",
       "source": "https://www.chick-fil-a.com/customer-support/our-food/our-menu/what-are-the-chick-fil-a-iced-coffee-and-cream-cold-brew-beverages",
       "image": "chick-fil-a-cream-cold-brew.jpg",
-      "lastConfirmed": "2026-12-04"
+      "lastConfirmed": "2026-12-18"
     },
     {
       "chain": "Dunkin'",
@@ -3212,7 +3212,7 @@
       "image": "pizza-hut-10-any-pizza-deal.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-12-16"
+      "lastConfirmed": "2026-12-18"
     },
     {
       "chain": "Pizza Hut",
@@ -5804,10 +5804,11 @@
       "description": "Recurring value bundle: 30-piece classic or boneless wings (up to 3 flavors) for $30, in-store/carryout/delivery via Wingstop.com or the app. Requires Club Wingstop enrollment.",
       "category": "chicken",
       "startDate": "2026-09-09",
-      "endDate": "2026-12-31",
+      "endDate": "2027-01-03",
       "status": "active",
       "source": "https://www.wingstop.com/offers",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-18"
     },
     {
       "chain": "Popeyes",
@@ -9247,6 +9248,39 @@
       "source": "https://www.qsrmagazine.com/food/beverage/sonic-teams-up-with-actor-chad-michael-murray-for-new-holiday-campaign/",
       "image": "sonic-tis-the-season-to-sonic-holiday-campaign-w-chad-michael-murray.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Popeyes",
+      "item": "Chicken Tender Tower Winter Residency at The Snow Lodge (Aspen)",
+      "description": "Popeyes is the Official Chicken Tender for The Snow Lodge's 2026-2027 winter season at The St. Regis Aspen Resort, serving its viral Chicken Tender Tower at every dinner and apres-ski service across The Snow Lodge Courtyard and The Jade Room, following its summer residency at The Surf Lodge in Montauk.",
+      "category": "event",
+      "startDate": "2026-12-18",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.nrn.com/quick-service/popeyes-tenders-back-in-the-spotlight-with-winter-residency",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Donutcracker Statue at Christmas at the Fort (Steubenville, OH)",
+      "description": "Dunkin' installed a 15-foot-tall 'Donutcracker' statue at Historic Fort Steuben's Christmas at the Fort holiday display in Steubenville, Ohio, joining 200+ life-size nutcrackers. Limited-edition local merch sold at the Steubenville Dunkin' location while supplies last. Regional/local promotion, not nationwide.",
+      "category": "event",
+      "startDate": "2026-11-27",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.dexerto.com/food/dunkin-reveals-free-donut-giveaway-15-foot-tall-nutcracker-statue-3431099/",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Rewards 5 Days of Holiday Offers (Dec 20-24)",
+      "description": "Dunkin' Rewards members get a new daily offer each day Dec. 20-24, 2026: 4X points on beverages ordered ahead (Dec. 20), a free Classic Donut with any beverage purchase (Dec. 21), and 4X points on donuts & MUNCHKINS (Dec. 24), among others.",
+      "category": "event",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-24",
+      "status": "upcoming",
+      "source": "https://www.hercampus.com/life/dunkin-holiday-2026-freebies-deals-totes-rewards/",
+      "image": null
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-18",
+  "researched": "2026-12-19",
   "items": [
     {
       "chain": "McDonald's",
@@ -462,7 +462,7 @@
       "status": "active",
       "source": "https://www.tastingtable.com/2222624/new-taco-bell-creme-brulee-crunchwrap-treat-michigan/",
       "image": "taco-bell-cr-me-br-l-e-crunchwrap-slider.jpg",
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Taco Bell",
@@ -1458,14 +1458,14 @@
     {
       "chain": "Arby's",
       "item": "$1.99 Sliders Lineup",
-      "description": "Four new value sliders under $2 each: Roast Beef Slider (Swiss), Buffalo Chicken Slider (crispy tender, buffalo sauce, ranch), Chicken Slider (crispy tender, Swiss), and Ham Slider (Swiss); promoted with Harry Jowsey and Malin Akerman. Pricing may run slightly higher in CA, CT, NY, OR, WA.",
+      "description": "Four new value sliders under $2 each: Roast Beef Slider (Swiss), Buffalo Chicken Slider (crispy tender, buffalo sauce, ranch), Chicken Slider (crispy tender, Swiss), and Ham Slider (Swiss); promoted with Harry Jowsey and Malin Akerman. Pricing may run slightly higher in CA, CT, NY, OR, WA. Update (Dec 19, 2026): a Nov 26, 2026 menu price check shows sliders priced $1.99-$4.19 (not uniformly $1.99), indicating the promotional price has ended even though sliders remain on the menu. Best-estimate end date applied.",
       "category": "sandwich",
       "startDate": "2026-06-08",
-      "endDate": null,
-      "status": "active",
+      "endDate": "2026-11-26",
+      "status": "ended",
       "source": "https://www.qsrmagazine.com/news/arbys-launches-lineup-of-1-99-sliders/",
       "image": "arby-s-1-99-sliders-lineup.jpg",
-      "lastConfirmed": "2026-11-26"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Jack in the Box",
@@ -1526,7 +1526,7 @@
       "status": "active",
       "source": "https://sporked.com/article/burger-king-bacon-cheddar-hash-whopper-news/",
       "image": "burger-king-bacon-cheddar-hash-whopper-regional-test.jpg",
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Arby's",
@@ -1659,7 +1659,7 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/popeyes-brings-back-a-cult-favorite-menu-item",
       "image": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Chipotle",
@@ -1671,7 +1671,7 @@
       "status": "active",
       "source": "https://parade.com/news/chipotle-just-started-testing-crispy-chicken-fans-want-it-nationwide",
       "image": null,
-      "lastConfirmed": "2026-12-17"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "McDonald's",
@@ -1902,7 +1902,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/01/arbys-introduces-new-meat-3-box-meal.html",
       "image": "arby-s-meat-3-box-meal.jpg",
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Arby's",
@@ -1925,7 +1925,7 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/arby-s-steak-nuggets-return-to-the-menu-paired-with-potatoes-in-a-new-bowl",
       "image": "arby-s-steak-nuggets.jpg",
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Jack in the Box",
@@ -2314,14 +2314,14 @@
     {
       "chain": "Domino's",
       "item": "S'mores Lava Cakes",
-      "description": "New baked graham cracker lava cake dessert with a chocolate chip and gooey marshmallow-flavored filling, dusted with powdered sugar; sold 3 per order. Rewards members got early access July 20; rolled out nationwide July 27, 2026.",
+      "description": "New baked graham cracker lava cake dessert with a chocolate chip and gooey marshmallow-flavored filling, dusted with powdered sugar; sold 3 per order. Rewards members got early access July 20; rolled out nationwide July 27, 2026. Update (Dec 19, 2026): consistently described as a summer LTO; no evidence found of it still being offered by December. Best-estimate end date applied.",
       "category": "dessert",
       "startDate": "2026-07-27",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-09-30",
+      "status": "ended",
       "source": "https://ir.dominos.com/news-releases/news-release-details/dominosr-fires-summer-new-smores-lava-cakes",
       "image": "domino-s-s-mores-lava-cakes.jpg",
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Popeyes",
@@ -2652,7 +2652,7 @@
       "image": null,
       "imageUrl": null,
       "imageSkip": true,
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Arby's",
@@ -2665,7 +2665,7 @@
       "source": "https://www.nrn.com/quick-service/arby-s-steak-nuggets-return-to-the-menu-paired-with-potatoes-in-a-new-bowl",
       "image": "arby-s-steak-n-mac-bowl-steak-nuggets.jpg",
       "imageUrl": null,
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Chipotle",
@@ -2940,7 +2940,7 @@
       "image": "chipotle-cilantro-lime-sauce.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Chipotle",
@@ -3674,7 +3674,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/kfc-has-an-answer-to-the-value-wars-a-value-feast-fit-for-the-moment-302728926.html",
       "image": "kfc-value-feast-7-9-11-box-feasts-featuring-the-kfc-snacker.jpg",
-      "lastConfirmed": "2026-11-05",
+      "lastConfirmed": "2026-12-19",
       "imageAuto": true
     },
     {
@@ -3996,7 +3996,7 @@
       "source": "https://www.tastingtable.com/2236477/arbys-steak-nuggets-return-potato-bowl-new-sauce/",
       "image": "arby-s-horsey-ranch-dipping-sauce.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Pizza Hut",
@@ -5759,7 +5759,7 @@
       "source": "https://www.tacobell.com/food/specialties/steak-gordita-crunch-duos-2pk",
       "image": "taco-bell-gordita-crunch-duos-steak-chicken.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-01"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Taco Bell",
@@ -5923,7 +5923,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/01/arbys-introduces-new-meat-3-box-meal.html",
       "image": null,
-      "lastConfirmed": "2026-11-22"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Taco Bell",
@@ -6067,15 +6067,15 @@
     {
       "chain": "Dunkin'",
       "item": "Dunkin' x L.L.Bean \"Ultimate Fall Blend\" Collection",
-      "description": "First-ever Dunkin' x L.L.Bean collab: Dunkin'-branded Birdseye Sweater and Boat and Tote Bag apparel plus a limited-edition L.L.Bean Coffee Tote, backed by a Bootmobile Tour from Maine to Massachusetts (Sept 21-29) and a Boston Seaport launch event; full apparel line drops Sept 29 to coincide with National Coffee Day.",
+      "description": "First-ever Dunkin' x L.L.Bean collab: Dunkin'-branded Birdseye Sweater and Boat and Tote Bag apparel plus a limited-edition L.L.Bean Coffee Tote, backed by a Bootmobile Tour from Maine to Massachusetts (Sept 21-29) and a Boston Seaport launch event; full apparel line drops Sept 29 to coincide with National Coffee Day. Update (Dec 19, 2026): this was a one-time fall merch collab tied to National Coffee Day (launched online Sept 29, in stores ~Sept 21-27); coverage notes the collection may already be sold out, and no listing or promotion of it was found by December. Best-estimate end date applied.",
       "category": "event",
       "startDate": "2026-09-21",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-10-31",
+      "status": "ended",
       "source": "https://news.dunkindonuts.com/news/dunkin-llbean-collab-2026",
       "image": "dunkin-dunkin-x-l-l-bean-ultimate-fall-blend-collection.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Sonic",
@@ -7426,7 +7426,7 @@
       "status": "active",
       "source": "https://sporked.com/article/arbys-is-testing-4-new-loaded-sandwiches/",
       "image": null,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Dunkin'",
@@ -7507,7 +7507,7 @@
       "source": "https://www.dexerto.com/food/subway-brings-back-fritos-sub-after-12-years-alongside-bogo-footlongs-3420858/",
       "image": "subway-fritos-chicken-enchilada-sub-returning-last-sold-2014.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Subway",
@@ -7520,7 +7520,7 @@
       "source": "https://www.dexerto.com/food/subway-brings-back-fritos-sub-after-12-years-alongside-bogo-footlongs-3420858/",
       "image": "subway-caramel-apple-cookie-returning-last-sold-2021.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-11"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Subway",
@@ -7544,7 +7544,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.nrn.com/quick-service/mcdonald-s-gets-into-the-holiday-spirit-early-with-festive-new-drinks",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "McDonald's",
@@ -7556,7 +7557,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/mcdonald-s-gets-into-the-holiday-spirit-early-with-festive-new-drinks",
       "image": "mcdonald-s-cookie-butter-frapp-latte-iced-coffee.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Starbucks",
@@ -7911,7 +7913,7 @@
       "status": "active",
       "source": "https://www.franchising.com/news/20261019_fresh_beef_fresh_deal_wendys_debuts_the_799_daves_single_combo_meal.html",
       "image": null,
-      "lastConfirmed": "2026-11-21"
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Popeyes",
@@ -9161,13 +9163,13 @@
     },
     {
       "chain": "Dunkin'",
-      "item": "Banana Bread Donut, Banana Bread Munchkins & Banana Milk (regional/leaked, unconfirmed)",
-      "description": "Rumored banana-themed menu wave reported via content creator @markie_devo and picked up by food-news outlet Sporked: a Banana Bread Donut, Banana Bread Munchkins, a new Banana Milk drink, and the return of Sweet Black Pepper Seasoned Bacon. Rumored to launch nationwide Dec. 30, 2026. Not an official Dunkin' newsroom announcement as of this research pass -- treat as unconfirmed leak pending official confirmation.",
+      "item": "Banana Milk Menu (Banana Bread Donut, Munchkins & Banana Milk drinks)",
+      "description": "New year's lineup built around real banana puree: Banana Milk across lattes, matchas and Refreshers, plus a Banana Brulee Cloud Latte, Banana Milk Iced Latte, Banana Milk Iced Matcha, Banana Bread Donuts and Banana Bread MUNCHKINS. Update (Dec 19, 2026): upgraded from unconfirmed leak -- now corroborated by trade press citing Dunkin's own release, confirming a Dec 30, 2026 nationwide launch.",
       "category": "donut",
       "startDate": "2026-12-30",
       "endDate": null,
       "status": "upcoming",
-      "source": "https://sporked.com/article/get-a-sneak-peek-at-dunkins-january-2027-new-menu/",
+      "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
       "image": "dunkin-banana-bread-donut-banana-bread-munchkins-banana-milk-regional-leaked-unc.jpg",
       "imageAuto": true
     },
@@ -9247,7 +9249,8 @@
       "status": "active",
       "source": "https://www.qsrmagazine.com/food/beverage/sonic-teams-up-with-actor-chad-michael-murray-for-new-holiday-campaign/",
       "image": "sonic-tis-the-season-to-sonic-holiday-campaign-w-chad-michael-murray.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-19"
     },
     {
       "chain": "Popeyes",

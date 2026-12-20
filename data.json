@@ -9297,8 +9297,9 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.dexerto.com/food/mcdonalds-launches-new-honey-brown-butter-bec-breakfast-biscuit-sandwich-3389233/",
-      "image": null,
-      "lastConfirmed": "2026-12-20"
+      "image": "mcdonald-s-honey-brown-butter-chicken-biscuit.jpg",
+      "lastConfirmed": "2026-12-20",
+      "imageAuto": true
     },
     {
       "chain": "Wendy's",
@@ -9331,7 +9332,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
-      "image": null
+      "image": "dunkin-protein-dairy-new-protein-drinks-lineup.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",
@@ -9342,7 +9344,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
-      "image": null
+      "image": "dunkin-strawberry-lychee-dunkin-energy.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Starbucks",
@@ -9364,7 +9367,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.nrn.com/quick-service/kfc-u-s-switches-from-pepsi-to-coke",
-      "image": null
+      "image": "kfc-switch-from-pepsi-to-coca-cola-beverage-partner-change.jpg",
+      "imageAuto": true
     }
   ]
 }

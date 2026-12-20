@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-19",
+  "researched": "2026-12-20",
   "items": [
     {
       "chain": "McDonald's",
@@ -35,7 +35,7 @@
       "status": "active",
       "source": "https://www.foodie.com/2230390/fast-food-best-new-menu-items-august-2026/",
       "image": "mcdonald-s-honey-brown-butter-bacon-egg-cheese-biscuit.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "McDonald's",
@@ -367,7 +367,7 @@
       "status": "active",
       "source": "https://www.irwendys.com/news/news-details/2026/Crisp-Days-Meet-Cozy-Bites-Wendys-Brings-Pub-Worthy-Fall-Flavor-with-New-and-Returning-Seasonal-Favorites/default.aspx",
       "image": "wendy-s-pretzel-bacon-pub-cheeseburger.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Wendy's",
@@ -379,7 +379,7 @@
       "status": "active",
       "source": "https://www.irwendys.com/news/news-details/2026/Crisp-Days-Meet-Cozy-Bites-Wendys-Brings-Pub-Worthy-Fall-Flavor-with-New-and-Returning-Seasonal-Favorites/default.aspx",
       "image": "wendy-s-pretzel-bacon-pub-chicken-sandwich.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Wendy's",
@@ -391,7 +391,7 @@
       "status": "active",
       "source": "https://www.irwendys.com/news/news-details/2026/Crisp-Days-Meet-Cozy-Bites-Wendys-Brings-Pub-Worthy-Fall-Flavor-with-New-and-Returning-Seasonal-Favorites/default.aspx",
       "image": "wendy-s-bacon-pub-fries.jpg",
-      "lastConfirmed": "2026-10-22"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Wendy's",
@@ -917,11 +917,11 @@
     {
       "chain": "Popeyes",
       "item": "Cheese Bites",
-      "description": "Lightly breaded, deep-fried cheese curds served with Blackened Ranch or a dipping sauce of choice; limited-time side for about $3.99.",
+      "description": "Lightly breaded, deep-fried cheese curds served with Blackened Ranch or a dipping sauce of choice; limited-time side for about $3.99. (Best-estimate end date -- no official discontinuation announcement found; a Mashed.com piece from around that time described it as no longer on the U.S. menu, consistent with Popeyes' fall 2026 pullback on add-on items per its Oct 29, 2026 earnings call. Exact pull date unconfirmed.)",
       "category": "food",
       "startDate": "2026-07-16",
-      "endDate": "while supplies last",
-      "status": "active",
+      "endDate": "2026-11-01",
+      "status": "ended",
       "source": "https://www.brandeating.com/2026/07/popeyes-launches-new-cheese-bites.html",
       "image": "popeyes-cheese-bites.jpg",
       "lastConfirmed": "2026-10-30"
@@ -1159,7 +1159,7 @@
       "status": "active",
       "source": "https://www.brandeating.com/2026/05/pizza-hut-new-crispy-parm-pan-pizza.html",
       "image": "pizza-hut-crispy-parm-pan-pizza.jpg",
-      "lastConfirmed": "2026-12-18"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Domino's",
@@ -1589,7 +1589,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/kfc-answers-fans-calls-and-comments-with-the-return-of-popcorn-chicken-reigniting-obsession-nationwide-302824021.html",
       "image": null,
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "KFC",
@@ -1671,7 +1671,7 @@
       "status": "active",
       "source": "https://parade.com/news/chipotle-just-started-testing-crispy-chicken-fans-want-it-nationwide",
       "image": null,
-      "lastConfirmed": "2026-12-19"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "McDonald's",
@@ -2233,7 +2233,7 @@
       "status": "active",
       "source": "https://ir.dominos.com/news-releases/news-release-details/after-more-65-years-dominosr-launch-first-pizza-worthy-its-name",
       "image": "domino-s-the-domino-detroit-style-personal-pizza.jpg",
-      "lastConfirmed": "2026-12-17"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Dunkin'",
@@ -3212,7 +3212,7 @@
       "image": "pizza-hut-10-any-pizza-deal.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-12-18"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Pizza Hut",
@@ -3625,7 +3625,7 @@
       "image": "raising-cane-s-raising-cane-s-x-gigapet.jpg",
       "imageUrl": null,
       "imageAuto": true,
-      "lastConfirmed": "2026-12-06",
+      "lastConfirmed": "2026-12-20",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2025-11-19",
@@ -3758,7 +3758,7 @@
       "status": "active",
       "source": "https://www.foodbeast.com/news/pizza-huts-3-personal-pan-pizza-might-be-the-best-value-move-in-fast-food-right-now/",
       "image": "pizza-hut-3-tuesday-personal-pan-pizza.jpg",
-      "lastConfirmed": "2026-12-17",
+      "lastConfirmed": "2026-12-20",
       "imageAuto": true
     },
     {
@@ -5414,7 +5414,7 @@
       "status": "active",
       "source": "https://www.restaurantonline.co.uk/Article/2026/11/18/raising-canes-adds-four-more-sites-to-uk-pipeline/",
       "image": "raising-cane-s-uk-expansion-announcement-piccadilly-circus-london.jpg",
-      "lastConfirmed": "2026-12-17",
+      "lastConfirmed": "2026-12-20",
       "imageAuto": true
     },
     {
@@ -5995,7 +5995,7 @@
       "source": "https://www.tacobell.com/food/burritos/diablo-ranch-crispy-chicken-crunchwrap-slider",
       "image": "taco-bell-diablo-ranch-crispy-chicken-crunchwrap-slider.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-01"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Taco Bell",
@@ -6100,7 +6100,7 @@
       "source": "https://newsroom.subway.com/2026-09-21-Subway-R-Launches-New-Feed-Your-SUBconscious-TM-Brand-Platform-Starring-Will-Arnett-as-Americas-Inner-Voice,1",
       "image": "subway-feed-your-subconscious-brand-platform-will-arnett.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-17"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Wendy's",
@@ -6125,7 +6125,7 @@
       "source": "https://www.nrn.com/quick-service/taco-bell-expands-beverage-lineup-with-new-energy-drinks",
       "image": "taco-bell-chicken-enchilada-nacho-fries.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-10-21"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Taco Bell",
@@ -6460,7 +6460,7 @@
       "category": "event",
       "startDate": "2026-11-10",
       "endDate": "2026-12-14",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.dexerto.com/food/mcdonalds-announces-pokemon-happy-meal-return-with-15-toys-and-trading-cards-3422744/",
       "image": "mcdonald-s-pok-mon-tcg-30th-anniversary-happy-meal.jpg",
       "imageAuto": true
@@ -7153,7 +7153,7 @@
       "source": "https://www.qsrmagazine.com/news/dunkin-announces-new-lineup-inspired-by-upcoming-avengers-doomsday-movie/",
       "image": "dunkin-avengers-doomsday-drinks-lineup.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Dunkin'",
@@ -7166,7 +7166,7 @@
       "source": "https://www.qsrmagazine.com/news/dunkin-announces-new-lineup-inspired-by-upcoming-avengers-doomsday-movie/",
       "image": "dunkin-avengers-doomsday-donuts-munchkins.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Dunkin'",
@@ -7179,7 +7179,7 @@
       "source": "https://www.qsrmagazine.com/news/dunkin-announces-new-lineup-inspired-by-upcoming-avengers-doomsday-movie/",
       "image": "dunkin-avengers-doomsday-collectible-merch.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Krispy Kreme",
@@ -7507,7 +7507,7 @@
       "source": "https://www.dexerto.com/food/subway-brings-back-fritos-sub-after-12-years-alongside-bogo-footlongs-3420858/",
       "image": "subway-fritos-chicken-enchilada-sub-returning-last-sold-2014.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-19"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Subway",
@@ -7520,7 +7520,7 @@
       "source": "https://www.dexerto.com/food/subway-brings-back-fritos-sub-after-12-years-alongside-bogo-footlongs-3420858/",
       "image": "subway-caramel-apple-cookie-returning-last-sold-2021.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-19"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Subway",
@@ -7632,7 +7632,7 @@
       "source": "https://news.dunkindonuts.com/news/dunkin-holiday-menu-november-2026",
       "image": "dunkin-the-donutcracker-holiday-packaging.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-04"
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Zaxby's",
@@ -7925,7 +7925,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/popeyes-brings-back-a-cult-favorite-menu-item",
       "image": "popeyes-10-six-piece-signature-bone-in-chicken-deal.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-20"
     },
     {
       "chain": "Popeyes",
@@ -8302,7 +8303,7 @@
       "category": "event",
       "startDate": "2026-12-04",
       "endDate": "2026-12-05",
-      "status": "upcoming",
+      "status": "ended",
       "source": "https://www.licenseglobal.com/movies/mcdonalds-introduces-home-alone-meal-with-collectible-socks-pizza-fries-and-festive-mcflurry-treat",
       "image": "mcdonald-s-home-alone-challenge-pop-up-los-angeles.jpg",
       "imageUrl": null,
@@ -8506,7 +8507,7 @@
       "category": "food",
       "startDate": "2026-11-24",
       "endDate": "2026-12-09",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.tacobell.com/newsroom/taco-bell-make-it-flamin-hot",
       "image": null
     },
@@ -8789,7 +8790,7 @@
       "category": "event",
       "startDate": "2026-12-07",
       "endDate": "2026-12-07",
-      "status": "upcoming",
+      "status": "ended",
       "source": "https://www.qsrmagazine.com/news/raising-canes-to-finish-2026-with-92-openings/",
       "image": "raising-cane-s-december-2026-restaurant-expansion-wave.jpg",
       "lastConfirmed": "2026-12-04",
@@ -8862,7 +8863,7 @@
       "category": "event",
       "startDate": "2026-12-01",
       "endDate": "2026-12-12",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.nrn.com/fast-casual/zaxbys-gets-into-the-holiday-spirit-with-merch-store-displays",
       "image": null
     },
@@ -8932,7 +8933,7 @@
       "category": "event",
       "startDate": "2026-12-02",
       "endDate": "2026-12-18",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.moneytalksnews.com/dunkin-launches-sugar-cookie-milk-more-holiday-drinks/",
       "image": null
     },
@@ -8999,7 +9000,7 @@
       "category": "donut",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
-      "status": "active",
+      "status": "ended",
       "source": "https://investors.krispykreme.com/news-releases/news-release-details/more-merrier-krispy-kremer-brings-back-annual-day-dozens-offer",
       "image": null
     },
@@ -9010,7 +9011,7 @@
       "category": "donut",
       "startDate": "2026-12-18",
       "endDate": "2026-12-18",
-      "status": "upcoming",
+      "status": "ended",
       "source": "https://parade.com/food/krispy-kreme-is-bringing-back-its-1-dozen-doughnut-deal-for-one-day-only-on-dec-12",
       "image": null
     },
@@ -9157,7 +9158,7 @@
       "category": "event",
       "startDate": "2025-11-20",
       "endDate": "2026-01-15",
-      "status": "active",
+      "status": "ended",
       "source": "https://www.tacobell.com/newsroom/taco-bell-launches-the-fan-style-menu",
       "image": null
     },
@@ -9285,6 +9286,84 @@
       "endDate": "2026-12-24",
       "status": "upcoming",
       "source": "https://www.hercampus.com/life/dunkin-holiday-2026-freebies-deals-totes-rewards/",
+      "image": null
+    },
+    {
+      "chain": "McDonald's",
+      "item": "Honey Brown Butter Chicken Biscuit",
+      "description": "Companion item to the Honey Brown Butter Bacon Egg & Cheese Biscuit: a crispy chicken filet biscuit sandwich topped with the same sweet-and-creamy honey brown butter sauce. Available nationwide for a limited time.",
+      "category": "chicken",
+      "startDate": "2026-07-21",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://www.dexerto.com/food/mcdonalds-launches-new-honey-brown-butter-bec-breakfast-biscuit-sandwich-3389233/",
+      "image": null,
+      "lastConfirmed": "2026-12-20"
+    },
+    {
+      "chain": "Wendy's",
+      "item": "Dave's Double Combo ($9.99)",
+      "description": "Value combo: a Dave's Double (two fresh-beef patties), small Hot & Crispy Fries, and a small soft drink for $9.99 at participating U.S. Wendy's, continuing the value push that began with the $7.99 Dave's Single Combo (Oct 19, 2026).",
+      "category": "burger",
+      "startDate": "2026-12-17",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.qsrmagazine.com/news/wendys-introduces-9-99-daves-double-combo/",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Cookies N' Creme Donut (holiday)",
+      "description": "Yeast shell doughnut filled with vanilla buttercream, frosted with chocolate and topped with chocolate crunchies; part of Dunkin's December 2026 holiday-menu second wave.",
+      "category": "donut",
+      "startDate": "2026-12-02",
+      "endDate": null,
+      "status": "active",
+      "source": "https://www.foodnetwork.com/fn-dish/news/i-tried-dunkin-holiday-menu-2026",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Protein Dairy & New Protein Drinks Lineup",
+      "description": "New 'Protein Dairy' add-in delivering 20g of protein in a medium latte, Refresher or matcha (Brown Sugar Protein Matcha Latte, Strawberry/Mango Protein Refreshers, Butter Pecan Vanilla Iced Coffee with Protein, Neapolitan Protein Latte), headlining Dunkin's Jan-2027 menu wave alongside Banana Milk items. Launches nationwide Dec 30, 2026; Dunkin' Rewards members get a free Protein Dairy add-in Jan 6-12.",
+      "category": "drink",
+      "startDate": "2026-12-30",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Strawberry Lychee Dunkin' Energy",
+      "description": "New energy-drink flavor launching alongside the Dec 30, 2026 Banana Milk/Protein Dairy menu wave.",
+      "category": "drink",
+      "startDate": "2026-12-30",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
+      "image": null
+    },
+    {
+      "chain": "Starbucks",
+      "item": "Lunar New Year 2027 Merchandise Collection (Year of the Goat)",
+      "description": "New Lunar New Year merch collection (Year of the Goat theme) plus matcha-inspired pieces and Valentine's Day-themed designs, debuting alongside the Jan 4, 2027 winter menu/merch drop. Food/drink specifics for Lunar New Year and Valentine's are still to come separately.",
+      "category": "event",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://about.starbucks.com/stories/2026/starbucks-winter-menu-arrives-jan-4-with-new-drinks-and-food/",
+      "image": null
+    },
+    {
+      "chain": "KFC",
+      "item": "Switch from Pepsi to Coca-Cola (beverage partner change)",
+      "description": "KFC U.S. ends a ~40-year exclusive partnership with Pepsi; Coca-Cola becomes the new beverage partner across roughly 3,600-3,700 U.S. restaurants, transition beginning January 2027 with full rollout by spring 2027 (international KFC markets keep PepsiCo). Exact calendar start date not announced beyond \"January 2027\".",
+      "category": "event",
+      "startDate": "2027-01-01",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.nrn.com/quick-service/kfc-u-s-switches-from-pepsi-to-coke",
       "image": null
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-20",
+  "researched": "2026-12-21",
   "items": [
     {
       "chain": "McDonald's",
@@ -6910,7 +6910,7 @@
       "status": "active",
       "source": "https://about.starbucks.com/?p=292725",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-21"
     },
     {
       "chain": "McDonald's",
@@ -6981,7 +6981,7 @@
       "status": "active",
       "source": "https://www.foodnetwork.com/fn-dish/news/starbucks-announces-2026-holiday-menu",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-21"
     },
     {
       "chain": "Dunkin'",
@@ -7070,7 +7070,7 @@
       "status": "active",
       "source": "https://about.starbucks.com/?p=292725",
       "image": null,
-      "lastConfirmed": "2026-10-31"
+      "lastConfirmed": "2026-12-21"
     },
     {
       "chain": "Wingstop",
@@ -9369,6 +9369,39 @@
       "source": "https://www.nrn.com/quick-service/kfc-u-s-switches-from-pepsi-to-coke",
       "image": "kfc-switch-from-pepsi-to-coca-cola-beverage-partner-change.jpg",
       "imageAuto": true
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Luxe Value Menu (launch, made permanent)",
+      "description": "Nationwide launch of a restructured value menu: five new elevated items plus five returning fan-favorites, all priced at $3 or less. Rewards members got early access Jan 16; a $1 Tuesday Drop ran Jan 27. Coverage describes it as a permanent menu change rather than a limited-time promotion, so it is logged as an event rather than left open-ended.",
+      "category": "food",
+      "startDate": "2026-01-22",
+      "endDate": "2026-01-22",
+      "status": "ended",
+      "source": "https://www.tacobell.com/newsroom/taco-bell-launches-the-new-luxe-value-menu",
+      "image": null
+    },
+    {
+      "chain": "Jack in the Box",
+      "item": "Sprite Smashberry (Coca-Cola Freestyle flavor, permanent fountain addition)",
+      "description": "Exclusive new Sprite flavor combining lemon-lime Sprite with a bold berry twist and cooling sensation, debuting nationwide at Jack in the Box. Per the company's own release, this joins the permanent fountain beverage lineup rather than running as a limited-time flavor drop, so it is logged as a launch event.",
+      "category": "drink",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-08",
+      "status": "upcoming",
+      "source": "https://finviz.com/news/434350/jack-in-the-box-and-sprite-are-bringing-the-chill-with-an-exclusive-new-smashberry-flavor",
+      "image": null
+    },
+    {
+      "chain": "Chipotle",
+      "item": "Chipotle x Nathan Fielder \"You Can See Every Gift Card\" Promotion",
+      "description": "Holiday gift-card campaign tied to filmmaker Nathan Fielder's 2013 social-media request for videos of people reacting to receiving Chipotle gift cards. Chipotle gave away 156 free gift cards via X/Instagram comments for fans to film reactions, and will release a short film, \"You Can See Every Gift Card,\" on its X account Dec. 24, 2026. Separately, the first 15,000 customers to buy a $50+ Chipotle gift card on chipotle.com starting Dec. 22, 2026 receive a $10 bonus promotional code. Sourced from secondary coverage (Marketing Dive, Tubefilter, Her Campus) - no Chipotle newsroom/IR release was found for this specific campaign despite searching.",
+      "category": "event",
+      "startDate": "2026-12-22",
+      "endDate": "while supplies last",
+      "status": "upcoming",
+      "source": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
+      "image": null
     }
   ]
 }

@@ -1561,7 +1561,7 @@
       "status": "active",
       "source": "https://www.tacobell.com/food/drinks/pineapple-freeze",
       "image": "taco-bell-pineapple-freeze-pineapple-whip-freeze.jpg",
-      "lastConfirmed": "2026-11-05",
+      "lastConfirmed": "2026-12-21",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2026-07-27",
@@ -8020,7 +8020,7 @@
       "category": "drink",
       "startDate": "2026-12-17",
       "endDate": null,
-      "status": "upcoming",
+      "status": "active",
       "source": "https://about.starbucks.com/?p=296333",
       "image": null,
       "lastConfirmed": "2026-11-19"
@@ -9401,6 +9401,17 @@
       "endDate": "while supplies last",
       "status": "upcoming",
       "source": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
+      "image": null
+    },
+    {
+      "chain": "Popeyes",
+      "item": "Free Six-Piece Wings Mondays ($10+ Online/App Order)",
+      "description": "Popeyes Rewards members get a free six-piece order of bone-in wings with a $10+ online or in-app purchase, valid every Monday through January 4, 2027.",
+      "category": "chicken",
+      "startDate": "2026-12-01",
+      "endDate": "2027-01-04",
+      "status": "active",
+      "source": "https://www.nerdwallet.com/finance/news/december-restaurant-deals",
       "image": null
     }
   ]

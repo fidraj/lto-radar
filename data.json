@@ -9445,7 +9445,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
-      "image": null
+      "image": "dunkin-pink-tango-dunkin-energy.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",
@@ -9456,7 +9457,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
-      "image": null
+      "image": "dunkin-frosted-berry-dunkin-energy.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dunkin'",
@@ -9467,7 +9469,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
-      "image": null
+      "image": "dunkin-lush-bloom-dunkin-energy.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Dairy Queen",
@@ -9478,7 +9481,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://sporked.com/article/this-fan-favorite-oreo-blizzard-is-coming-back-to-dairy-queen/",
-      "image": null
+      "image": "dairy-queen-oreo-snowdrift-blizzard-returning-january-2027.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Popeyes",

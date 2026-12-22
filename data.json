@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-21",
+  "researched": "2026-12-22",
   "items": [
     {
       "chain": "McDonald's",
@@ -9412,6 +9412,83 @@
       "endDate": "2027-01-04",
       "status": "active",
       "source": "https://www.nerdwallet.com/finance/news/december-restaurant-deals",
+      "image": null
+    },
+    {
+      "chain": "Chick-fil-A",
+      "item": "Heart-Shaped Trays (Valentine's Day 2026)",
+      "description": "Seasonal Valentine's Day offering sold at participating restaurants, in-store and via the app, while supplies last: five tray options including a 30-count Chicken Nugget tray, a 10-count Chick-n-Minis tray (breakfast hours only), a 10-count Chick-n-Strips tray, a 12-piece brownie-half tray, and a 6-count Chocolate Chunk Cookie tray; also offered on the catering menu.",
+      "category": "event",
+      "startDate": "2026-01-26",
+      "endDate": "2026-02-14",
+      "status": "ended",
+      "source": "https://www.fox5atlanta.com/news/chick-fil-a-heart-shaped-trays-nuggets-valentines-day",
+      "image": null
+    },
+    {
+      "chain": "Krispy Kreme",
+      "item": "Krispy Kreme x OREO Cookie Collection (Golden Oreo & Chocolate Oreo Dream Doughnuts)",
+      "description": "Limited-time collaboration: two new doughnuts (Golden Oreo Doughnut, and Chocolate Oreo Dream Doughnut - an Original Glazed doughnut dipped in chocolate icing and crushed Oreo cookie pieces, topped with chocolate-flavored Kreme and an Oreo wafer) joined the returning Oreo Cookies & Kreme Doughnut. Available in-shop, drive-thru, and via app/website at participating US and Canadian shops; also sold as a Krispy Kreme x OREO Cookie Dozen.",
+      "category": "donut",
+      "startDate": "2026-02-24",
+      "endDate": "2026-03-09",
+      "status": "ended",
+      "source": "https://www.businesswire.com/news/home/20260223376555/en/An-Iconic-Duo-KRISPY-KREME%C2%AE-Partners-with-OREO%C2%AE-Cookie-for-New-Limited-Time-Doughnut-Collection/",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Pink Tango Dunkin' Energy",
+      "description": "New sparkling Dunkin' Energy flavor combining strawberry lychee with tropical mango and sparkling water; ~20 calories, 0g sugar, 145mg caffeine in a medium. One of four energy flavors (alongside Strawberry Lychee, Frosted Berry and Lush Bloom) headlining Dunkin's New Year's menu wave together with Banana Milk and Protein Dairy.",
+      "category": "drink",
+      "startDate": "2026-12-30",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Frosted Berry Dunkin' Energy",
+      "description": "New sparkling Dunkin' Energy flavor combining strawberry lychee with blackberry tangerine for a bolder berry taste. One of four energy flavors (alongside Strawberry Lychee, Pink Tango and Lush Bloom) headlining Dunkin's New Year's menu wave.",
+      "category": "drink",
+      "startDate": "2026-12-30",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
+      "image": null
+    },
+    {
+      "chain": "Dunkin'",
+      "item": "Lush Bloom Dunkin' Energy",
+      "description": "New sparkling Dunkin' Energy flavor combining strawberry lychee with juicy peach, blended with sparkling water. One of four energy flavors (alongside Strawberry Lychee, Pink Tango and Frosted Berry) headlining Dunkin's New Year's menu wave.",
+      "category": "drink",
+      "startDate": "2026-12-30",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.bevindustry.com/articles/98911-dunkin-rings-in-2027-with-banana-milk-protein-dairy",
+      "image": null
+    },
+    {
+      "chain": "Dairy Queen",
+      "item": "Oreo Snowdrift Blizzard (returning, January 2027)",
+      "description": "DQ soft serve blended with crunchy Oreo cookie pieces, cake batter syrup, and a marshmallow swirl; a return of January 2026's Blizzard of the Month. Secondary food-news coverage reports it returning January 4, 2027; no official Dairy Queen press release found confirming the exact date as of this writing -- treat as likely but not yet officially DQ-confirmed.",
+      "category": "dessert",
+      "startDate": "2027-01-04",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://sporked.com/article/this-fan-favorite-oreo-blizzard-is-coming-back-to-dairy-queen/",
+      "image": null
+    },
+    {
+      "chain": "Popeyes",
+      "item": "UK Festive \"Cheesy Collection\" Menu (Big Cheesy Superstack Sandwich, Mega Cheese Melts, Ultimate Cheesy Sharer)",
+      "description": "Popeyes UK's expanded Christmas 2026 festive menu, including the return of the Big Cheesy Sandwich plus new additions: the Big Cheesy Superstack Sandwich (adds a crispy hash brown to the original), Mega Cheese Melts, and the Ultimate Cheesy Sharer. Available nationwide at Popeyes UK restaurants, via the Popeyes UK app, and through delivery partners. No announced end date found.",
+      "category": "sandwich",
+      "startDate": "2026-11-04",
+      "endDate": "while supplies last",
+      "status": "active",
+      "source": "https://retailtimes.co.uk/popeyes-launches-festive-menu-with-new-products-for-christmas-2026/",
       "image": null
     }
   ]

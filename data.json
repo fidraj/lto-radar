@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-22",
+  "researched": "2026-12-23",
   "items": [
     {
       "chain": "McDonald's",
@@ -9379,6 +9379,39 @@
       "endDate": "2026-01-22",
       "status": "ended",
       "source": "https://www.tacobell.com/newsroom/taco-bell-launches-the-new-luxe-value-menu",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Crispy Chicken Rollup",
+      "description": "New $2.29 addition to Taco Bell's refreshed $3 Luxe Value Menu: crispy chicken coated in tortilla-chip breading, three-cheese blend and Avocado Ranch sauce -- the first time Crispy Chicken has joined the Luxe Value Menu. Part of a 3-item refresh (alongside the Crunchwrap Dipper and a returning Chicken Crunchadilla) bringing the Luxe lineup to 10 items at $3 or less.",
+      "category": "chicken",
+      "startDate": "2027-01-07",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.nrn.com/quick-service/taco-bell-will-kick-off-2027-with-new-3-luxe-value-offerings",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "Crunchwrap Dipper",
+      "description": "New $1.79 snackable twist on the Crunchwrap, served with warm nacho cheese dipping sauce; one of three new items joining Taco Bell's refreshed $3 Luxe Value Menu on Jan 7, 2027.",
+      "category": "taco",
+      "startDate": "2027-01-07",
+      "endDate": null,
+      "status": "upcoming",
+      "source": "https://www.nrn.com/quick-service/taco-bell-will-kick-off-2027-with-new-3-luxe-value-offerings",
+      "image": null
+    },
+    {
+      "chain": "Taco Bell",
+      "item": "$3 Luxe Fest (El Rey Theatre, Los Angeles)",
+      "description": "Three-night music festival at LA's El Rey Theatre, Jan 5-7, 2027, tied to the Luxe Value Menu refresh, with a different new item served each night (Jan 5: Destroy Boys / Crunchwrap Dipper; Jan 6: Levity / Chicken Crunchadilla; RØZ also performing). Rewards members reportedly got early access to the new items Dec 22, 2026.",
+      "category": "event",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-07",
+      "status": "upcoming",
+      "source": "https://dexerto.com/food/taco-bell-reveals-new-3-luxe-menu-items-including-a-1-79-crunchwrap-3438502",
       "image": null
     },
     {

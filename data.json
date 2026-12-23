@@ -9390,7 +9390,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.nrn.com/quick-service/taco-bell-will-kick-off-2027-with-new-3-luxe-value-offerings",
-      "image": null
+      "image": "taco-bell-crispy-chicken-rollup.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",
@@ -9412,7 +9413,8 @@
       "endDate": "2027-01-07",
       "status": "upcoming",
       "source": "https://dexerto.com/food/taco-bell-reveals-new-3-luxe-menu-items-including-a-1-79-crunchwrap-3438502",
-      "image": null
+      "image": "taco-bell-3-luxe-fest-el-rey-theatre-los-angeles.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Jack in the Box",

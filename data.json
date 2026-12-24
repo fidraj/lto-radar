@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-23",
+  "researched": "2026-12-24",
   "items": [
     {
       "chain": "McDonald's",
@@ -1746,14 +1746,13 @@
     {
       "chain": "Taco Bell",
       "item": "Cheesy Enchilada Dipping Taco (regional test, unconfirmed)",
-      "description": "White-corn taco with a three-cheese blend and grilled-cheese exterior, served with enchilada dipping sauce; testing only in the Tampa Bay, FL area.",
+      "description": "White-corn taco shell fried daily in-restaurant, filled with a three-cheese blend, served with an enchilada dipping sauce; was tested only in the Milwaukee, WI area.",
       "category": "taco",
-      "startDate": "2026-08-01",
-      "endDate": null,
-      "status": "active",
-      "source": "https://www.brandeating.com/2026/08/taco-bell-tests-new-cheesy-enchilada-dipping-taco.html",
-      "image": "taco-bell-cheesy-enchilada-dipping-taco-regional-test-unconfirmed.jpg",
-      "lastConfirmed": "2026-11-05"
+      "startDate": "2024-03-10",
+      "endDate": "2024-06-01",
+      "status": "ended",
+      "source": "https://brandeating.com/2024/03/taco-bell-tests-new-cheesy-enchilada-dipping-taco.html",
+      "image": "taco-bell-cheesy-enchilada-dipping-taco-regional-test-unconfirmed.jpg"
     },
     {
       "chain": "Taco Bell",
@@ -3258,7 +3257,7 @@
       "imageUrl": null,
       "image": "burger-king-flame-grilled-chicken-sandwiches-wraps-regional-test.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-05",
+      "lastConfirmed": "2026-12-24",
       "verified": {
         "on": "2026-08-19",
         "startDate": "2026-07-08",
@@ -4499,7 +4498,7 @@
       "source": "https://www.prnewswire.com/news-releases/kfc-debuts-new-hot-ranch-big-dip-taps-ishowspeed-to-bring-big-dip-energy-nationwide-302858454.html",
       "image": "kfc-hot-ranch-loaded-wedges.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-05"
+      "lastConfirmed": "2026-12-24"
     },
     {
       "chain": "Wendy's",
@@ -5782,7 +5781,7 @@
       "status": "active",
       "source": "https://www.tacobell.com/food/drinks/pink-passionfruit-refresca-freeze",
       "image": "taco-bell-pink-passionfruit-refresca-freeze.jpg",
-      "lastConfirmed": "2026-11-08",
+      "lastConfirmed": "2026-12-24",
       "imageAuto": true
     },
     {
@@ -7876,7 +7875,7 @@
       "status": "active",
       "source": "https://sporked.com/article/jack-in-the-box-is-launching-avengers-doomsday-meals-and-magnets-plus-returning-menu-favorites/",
       "image": "jack-in-the-box-popcorn-chicken-return.jpg",
-      "lastConfirmed": "2026-11-07",
+      "lastConfirmed": "2026-12-24",
       "imageAuto": true
     },
     {
@@ -9284,7 +9283,7 @@
       "category": "event",
       "startDate": "2026-12-20",
       "endDate": "2026-12-24",
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.hercampus.com/life/dunkin-holiday-2026-freebies-deals-totes-rewards/",
       "image": null
     },
@@ -9434,7 +9433,7 @@
       "category": "event",
       "startDate": "2026-12-22",
       "endDate": "while supplies last",
-      "status": "upcoming",
+      "status": "active",
       "source": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
       "image": null
     },

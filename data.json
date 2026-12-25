@@ -9539,7 +9539,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.thetakeout.com/2321690/burger-king-peanuts-menu-review/",
-      "image": null
+      "image": "burger-king-charlie-brown-loaded-potato-tots.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Burger King",
@@ -9550,7 +9551,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.thetakeout.com/2321690/burger-king-peanuts-menu-review/",
-      "image": null
+      "image": "burger-king-woodstock-golden-ranch-dipping-sauce.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Burger King",
@@ -9561,7 +9563,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.thetakeout.com/2321690/burger-king-peanuts-menu-review/",
-      "image": null
+      "image": "burger-king-snoopy-cookies-cr-me-pie.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Taco Bell",
@@ -9572,7 +9575,8 @@
       "endDate": null,
       "status": "upcoming",
       "source": "https://www.nrn.com/quick-service/taco-bell-will-kick-off-2027-with-new-3-luxe-value-offerings",
-      "image": null
+      "image": "taco-bell-chicken-crunchadilla-luxe-value-menu.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Subway",
@@ -9583,7 +9587,8 @@
       "endDate": "2026-12-31",
       "status": "active",
       "source": "https://retailtimes.co.uk/subway-reveals-festive-menu/",
-      "image": null
+      "image": "subway-festive-menu-2026-ultimate-festive-sub-ultimate-festive-spud-gravy-mayo-c.jpg",
+      "imageAuto": true
     },
     {
       "chain": "Subway",

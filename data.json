@@ -1,5 +1,5 @@
 {
-  "researched": "2026-12-25",
+  "researched": "2026-12-26",
   "items": [
     {
       "chain": "McDonald's",
@@ -94,7 +94,7 @@
       "status": "active",
       "source": "https://www.complex.com/life/a/anne-erickson/mcdonalds-popular-menu-item-returns",
       "image": "mcdonald-s-mcrib-phased-return.jpg",
-      "lastConfirmed": "2026-12-17"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Burger King",
@@ -5304,7 +5304,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/kfc-is-giving-your-january-food-choices-a-glow-up-with-a-comfort-first-value-lineup-302654011.html",
       "image": "kfc-5-bowls-matty-s-cheesy-nuggy-gravy-bowl-mac-cheese-bowl-cheese-curds.jpg",
-      "lastConfirmed": "2026-11-05",
+      "lastConfirmed": "2026-12-26",
       "imageAuto": true
     },
     {
@@ -5401,7 +5401,7 @@
       "status": "active",
       "source": "https://www.complex.com/life/a/anne-erickson/dairy-queen-announced-new-blizzard",
       "image": null,
-      "lastConfirmed": "2026-12-12"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Raising Cane's",
@@ -5807,7 +5807,7 @@
       "status": "active",
       "source": "https://www.wingstop.com/offers",
       "image": null,
-      "lastConfirmed": "2026-12-18"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Popeyes",
@@ -6968,7 +6968,7 @@
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/taco-bell-expands-cantina-menu-with-carne-asada-test",
       "image": null,
-      "lastConfirmed": "2026-11-30"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Starbucks",
@@ -7152,7 +7152,7 @@
       "source": "https://www.qsrmagazine.com/news/dunkin-announces-new-lineup-inspired-by-upcoming-avengers-doomsday-movie/",
       "image": "dunkin-avengers-doomsday-drinks-lineup.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-20"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Dunkin'",
@@ -7165,7 +7165,7 @@
       "source": "https://www.qsrmagazine.com/news/dunkin-announces-new-lineup-inspired-by-upcoming-avengers-doomsday-movie/",
       "image": "dunkin-avengers-doomsday-donuts-munchkins.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-20"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Dunkin'",
@@ -7178,7 +7178,7 @@
       "source": "https://www.qsrmagazine.com/news/dunkin-announces-new-lineup-inspired-by-upcoming-avengers-doomsday-movie/",
       "image": "dunkin-avengers-doomsday-collectible-merch.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-20"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Krispy Kreme",
@@ -7557,7 +7557,7 @@
       "source": "https://www.nrn.com/quick-service/mcdonald-s-gets-into-the-holiday-spirit-early-with-festive-new-drinks",
       "image": "mcdonald-s-cookie-butter-frapp-latte-iced-coffee.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-19"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Starbucks",
@@ -7656,7 +7656,7 @@
       "source": "https://thecoconutmama.com/how-is-that-a-deal-mcdonalds-8-quarter-pounder-meal-divides-fans/",
       "image": "mcdonald-s-8-quarter-pounder-with-cheese-meal.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-17"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Zaxby's",
@@ -7693,7 +7693,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/domino-s-teams-up-with-minecraft-dungeon-to-promote-the-domino",
       "image": "domino-s-domino-s-x-minecraft-dungeons-ii-collab.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Arby's",
@@ -8101,7 +8102,8 @@
       "status": "active",
       "source": "https://www.nrn.com/fast-casual/raising-cane-s-gets-into-the-holiday-spirit-with-elf-on-the-shelf",
       "image": "raising-cane-s-7th-annual-holiday-bike-giveaway.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Chipotle",
@@ -8172,7 +8174,7 @@
       "source": "https://www.nrn.com/fast-casual/wingstop-launches-sizzlin-sichuan-flavor",
       "image": "wingstop-sizzlin-sichuan.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-11-19"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Wendy's",
@@ -8280,7 +8282,7 @@
       "source": "https://www.nrn.com/quick-service/mcdonald-s-is-giving-out-socks-again-this-time-with-a-home-alone-meal",
       "image": "mcdonald-s-home-alone-meal-little-nero-s-pizza-mcshaker-fries.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-15"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "McDonald's",
@@ -8318,7 +8320,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/taco-bell-brings-back-flamin-hot-burrito-tests-carne-asada",
       "image": "taco-bell-flamin-hot-grilled-cheese-burrito-2026-return.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -8330,7 +8333,8 @@
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/taco-bell-brings-back-flamin-hot-grilled-cheese-burrito-introduces-new-mini-taco-salad/",
       "image": "taco-bell-flamin-hot-mini-taco-salad.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -8354,7 +8358,8 @@
       "status": "active",
       "source": "https://sporked.com/?p=83575",
       "image": "taco-bell-naked-chicken-chalupa-2026-return-date-unconfirmed.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Chipotle",
@@ -8379,7 +8384,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/popeyes-adds-a-20-family-meal-deal",
       "image": "popeyes-20-family-style-meal-deal.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -8402,7 +8408,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://sporked.com/?p=83092",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Chick-fil-A",
@@ -8426,7 +8433,8 @@
       "status": "active",
       "source": "https://www.chick-fil-a.com/cow-calendar",
       "image": "chick-fil-a-2027-cow-calendar-udderly-wacky.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Chick-fil-A",
@@ -8463,7 +8471,7 @@
       "source": "https://www.qsrmagazine.com/story/burger-king-brings-snoopy-and-the-peanuts-gang-to-its-menu/",
       "image": "burger-king-peanuts-snoopy-holiday-menu-peanuts-pack-peanuts-king-jr-meal.jpg",
       "imageAuto": true,
-      "lastConfirmed": "2026-12-15"
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Sonic",
@@ -8632,7 +8640,8 @@
       "status": "active",
       "source": "https://www.qsrmagazine.com/food/burgers/wendys-launches-its-first-merch-store/",
       "image": "wendy-s-wendy-s-shop-official-merch-store-launch.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Dunkin'",
@@ -8654,7 +8663,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.dexerto.com/food/mcdonalds-reveals-home-alone-meal-with-pizza-flavored-fries-and-collectible-socks-3428779/",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Burger King",
@@ -8779,7 +8789,7 @@
       "status": "active",
       "source": "https://www.prnewswire.com/news-releases/zaxbys-unwraps-the-spiciest-gift-of-the-holiday-season-with-limited-drop-of-nuclear-sauce-candy-canes-302953887.html",
       "image": "zaxby-s-nuclear-sauce-candy-canes.jpg",
-      "lastConfirmed": "2026-12-04",
+      "lastConfirmed": "2026-12-26",
       "imageAuto": true
     },
     {
@@ -8817,7 +8827,8 @@
       "status": "active",
       "source": "https://finviz.com/news/403830/dominos-invites-customers-to-give-the-greatest-gift-time-through-st-jude-thanks-and-giving-campaign",
       "image": "domino-s-st-jude-thanks-and-giving-campaign-2026-the-greatest-gift-is-time.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -8876,7 +8887,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/kfc-adds-a-12th-spice-for-dune-partnership",
       "image": "kfc-dune-part-three-12th-spice-meal.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -8900,7 +8912,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/subway-launches-promotion-tied-to-marvel-rivals-video-game",
       "image": "subway-marvel-rivals-path-to-doomsday-costume-code-promotion.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Dunkin'",
@@ -8912,7 +8925,8 @@
       "status": "active",
       "source": "https://www.licenseglobal.com/food-beverages/dunkin-partners-with-hasbro-on-play-doh-holiday-collection",
       "image": "dunkin-dunkin-x-play-doh-holiday-collection.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Domino's",
@@ -8945,7 +8959,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.qsrweb.com/news/popeyes-introduces-cajun-dip-sandwich-and-gravy/",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Popeyes",
@@ -8957,7 +8972,8 @@
       "status": "active",
       "source": "https://www.qsrweb.com/news/popeyes-introduces-cajun-dip-sandwich-and-gravy/",
       "image": "popeyes-cajun-gravy-by-the-pint.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Starbucks",
@@ -9023,7 +9039,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.tacobell.com/newsroom/birria-dipping-quesadilla",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -9035,7 +9052,8 @@
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/taco-bell-launches-birria-dipping-quesadilla-and-brings-back-shredded-beef-nacho-fries/",
       "image": "taco-bell-shredded-beef-nacho-fries-dec-2026-return.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -9047,7 +9065,8 @@
       "status": "active",
       "source": "https://www.tastingtable.com/2342874/taco-bell-december-2026-new-items-review",
       "image": "taco-bell-chicken-enchilada-burrito.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -9059,7 +9078,8 @@
       "status": "active",
       "source": "https://www.mashed.com/2342823/taco-bell-ghost-pepper-quesarito-birria-quesadilla-review/",
       "image": "taco-bell-ghost-pepper-quesarito.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Starbucks",
@@ -9262,7 +9282,8 @@
       "status": "active",
       "source": "https://www.nrn.com/quick-service/popeyes-tenders-back-in-the-spotlight-with-winter-residency",
       "image": "popeyes-chicken-tender-tower-winter-residency-at-the-snow-lodge-aspen.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Dunkin'",
@@ -9309,7 +9330,8 @@
       "endDate": null,
       "status": "active",
       "source": "https://www.qsrmagazine.com/news/wendys-introduces-9-99-daves-double-combo/",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Dunkin'",
@@ -9417,8 +9439,8 @@
     },
     {
       "chain": "Jack in the Box",
-      "item": "Sprite Smashberry (Coca-Cola Freestyle flavor, permanent fountain addition)",
-      "description": "Exclusive new Sprite flavor combining lemon-lime Sprite with a bold berry twist and cooling sensation, debuting nationwide at Jack in the Box. Per the company's own release, this joins the permanent fountain beverage lineup rather than running as a limited-time flavor drop, so it is logged as a launch event.",
+      "item": "Sprite Chill Smashberry (permanent Coca-Cola Freestyle fountain addition)",
+      "description": "New permanent Sprite-brand fountain flavor dispensed via Coca-Cola Freestyle machines; nationwide availability starting Jan 8, 2027, per Jack in the Box/Sprite announcement.",
       "category": "drink",
       "startDate": "2027-01-08",
       "endDate": "2027-01-08",
@@ -9435,7 +9457,8 @@
       "endDate": "while supplies last",
       "status": "active",
       "source": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
-      "image": null
+      "image": null,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Popeyes",
@@ -9540,7 +9563,8 @@
       "status": "active",
       "source": "https://www.thetakeout.com/2321690/burger-king-peanuts-menu-review/",
       "image": "burger-king-charlie-brown-loaded-potato-tots.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Burger King",
@@ -9552,7 +9576,8 @@
       "status": "active",
       "source": "https://www.thetakeout.com/2321690/burger-king-peanuts-menu-review/",
       "image": "burger-king-woodstock-golden-ranch-dipping-sauce.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Burger King",
@@ -9564,7 +9589,8 @@
       "status": "active",
       "source": "https://www.thetakeout.com/2321690/burger-king-peanuts-menu-review/",
       "image": "burger-king-snoopy-cookies-cr-me-pie.jpg",
-      "imageAuto": true
+      "imageAuto": true,
+      "lastConfirmed": "2026-12-26"
     },
     {
       "chain": "Taco Bell",
@@ -9599,6 +9625,18 @@
       "endDate": "2026-12-31",
       "status": "active",
       "source": "https://www.techlicious.com/blog/subway-free-footlong-50-gift-card-holiday-2026/",
+      "image": null,
+      "lastConfirmed": "2026-12-26"
+    },
+    {
+      "chain": "McDonald's",
+      "item": "\"Dreamers' Menu\" (leaked, unconfirmed)",
+      "description": "Rumored nostalgia-themed menu said to revive discontinued items, including three Chicken Legend sandwich varieties and a Rolo Milkshake. Reported via a food-insider leak; McDonald's has not officially confirmed this menu, its dates, or pricing.",
+      "category": "event",
+      "startDate": "2027-01-05",
+      "endDate": "2027-02-08",
+      "status": "upcoming",
+      "source": "https://dexerto.com/food/leaked-mcdonalds-dreamers-menu-reveals-return-of-chicken-legend-rolo-milkshake-more-discontinued-items-3436643",
       "image": null
     }
   ]
